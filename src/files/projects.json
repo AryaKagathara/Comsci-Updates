@@ -8,16 +8,46 @@
         "alt": "NuAI AI Healthcare App user interface design by Comsci",
         "image": "/images/projects/NuAI-0.webp",
         "images": [
-            "/images/projects/NuAI-1.webp",
-            "/images/projects/NuAI-2.webp",
-            "/images/projects/NuAI-3.webp",
-            "/images/projects/NuAI-4.webp",
-            "/images/projects/NuAI-5.webp",
-            "/images/projects/NuAI-6.webp",
-            "/images/projects/NuAI-7.webp",
-            "/images/projects/NuAI-8.webp",
-            "/images/projects/NuAI-9.webp",
-            "/images/projects/NuAI-10.webp"
+            {
+                "src": "/images/projects/NuAI-1.webp",
+                "alt": "Senior woman checking the Nuverse NuAI health app on her smartphone."
+            },
+            {
+                "src": "/images/projects/NuAI-2.webp",
+                "alt": "Nuverse & NuAI brand logos with Midnight green, Lime, Wisteria & Emerald swatches."
+            },
+            {
+                "src": "/images/projects/NuAI-3.webp",
+                "alt": "Four color variation tiles displaying the NuAI health app logo mark."
+            },
+            {
+                "src": "/images/projects/NuAI-4.webp",
+                "alt": "Satoshi font typography specimen sheet displaying light to black font weights."
+            },
+            {
+                "src": "/images/projects/NuAI-5.webp",
+                "alt": "Grid of green line icons for health parameter tracking and app navigation."
+            },
+            {
+                "src": "/images/projects/NuAI-6.webp",
+                "alt": "Character illustrations demonstrating facial biometric scanning and mobile app usage."
+            },
+            {
+                "src": "/images/projects/NuAI-7.webp",
+                "alt": "Mobile app screen designs for facial scanning, vital signs, and health history."
+            },
+            {
+                "src": "/images/projects/NuAI-8.webp",
+                "alt": "Patient in hospital bed and nurse with senior woman using NuAI health app."
+            },
+            {
+                "src": "/images/projects/NuAI-9.webp",
+                "alt": "Hand holding a dark teal Nuverse NuAI corporate business card."
+            },
+            {
+                "src": "/images/projects/NuAI-10.webp",
+                "alt": "Smartphone mockup displaying NuAI facial scan vital sign tracking screen."
+            }
         ],
         "link": "nuai-artificial-intelligence-health-app",
         "external-link": "https://www.nuverse.in",
@@ -71,19 +101,58 @@
         "alt": "Chilld cold brew coffee brand identity packaging and responsive web design by Comsci",
         "image": "/images/projects/Chilld-Coffee-0.webp",
         "images": [
-            "/images/projects/Chilld-Coffee-1.webp",
-            "/images/projects/Chilld-Coffee-2.webp",
-            "/images/projects/Chilld-Coffee-3.webp",
-            "/images/projects/Chilld-Coffee-4.webp",
-            "/images/projects/Chilld-Coffee-5.webp",
-            "/images/projects/Chilld-Coffee-6.webp",
-            "/images/projects/Chilld-Coffee-7.webp",
-            "/images/projects/Chilld-Coffee-8.webp",
-            "/images/projects/Chilld-Coffee-9.webp",
-            "/images/projects/Chilld-Coffee-10.webp",
-            "/images/projects/Chilld-Coffee-11.webp",
-            "/images/projects/Chilld-Coffee-12.webp",
-            "/images/projects/Chilld-Coffee-13.webp"
+            {
+                "src": "/images/projects/Chilld-Coffee-1.webp",
+                "alt": "White Chilld coffee logo over swirling iced coffee texture background."
+            },
+            {
+                "src": "/images/projects/Chilld-Coffee-2.webp",
+                "alt": "Blue Chilld wordmark and custom coffee bean dot logo alignment grid."
+            },
+            {
+                "src": "/images/projects/Chilld-Coffee-3.webp",
+                "alt": "Color palette swatches showing blue, sail, white, and dark gray hex codes."
+            },
+            {
+                "src": "/images/projects/Chilld-Coffee-4.webp",
+                "alt": "Author font family typography specimen showing extra light to bold weights."
+            },
+            {
+                "src": "/images/projects/Chilld-Coffee-5.webp",
+                "alt": "Brand copy taglines on blue background surrounded by floating coffee beans."
+            },
+            {
+                "src": "/images/projects/Chilld-Coffee-6.webp",
+                "alt": "Grid showing logo, woman with coffee, social post, bottle, and web header."
+            },
+            {
+                "src": "/images/projects/Chilld-Coffee-7.webp",
+                "alt": "Outdoor poster, counter QR standee, store sign, badges, and tissue box."
+            },
+            {
+                "src": "/images/projects/Chilld-Coffee-8.webp",
+                "alt": "High-angle view of a modern Chilld Coffee retail kiosk booth in a mall."
+            },
+            {
+                "src": "/images/projects/Chilld-Coffee-9.webp",
+                "alt": "Stacked takeaway paper cups with interactive connect-the-dots and maze graphics."
+            },
+            {
+                "src": "/images/projects/Chilld-Coffee-10.webp",
+                "alt": "Flat packaging label blueprint design for Chilld Cold Brew Bold bottle."
+            },
+            {
+                "src": "/images/projects/Chilld-Coffee-11.webp",
+                "alt": "Three glass bottles of Kappi, Classic, and Bold cold brew concentrates."
+            },
+            {
+                "src": "/images/projects/Chilld-Coffee-12.webp",
+                "alt": "Desktop monitor and laptop displaying Chilld Coffee e-commerce website UI."
+            },
+            {
+                "src": "/images/projects/Chilld-Coffee-13.webp",
+                "alt": "Self-service digital ordering kiosk screen mockup with card payment terminal."
+            }
         ],
         "link": "chilld-coffee-branding-and-web-design",
         "external-link": "https://chilld.coffee",
@@ -134,17 +203,50 @@
         "alt": "Mipo Fintech Platform dashboard design for invoice factoring - Comsci",
         "image": "/images/projects/Mipo-1.webp",
         "images": [
-            "/images/projects/Mipo-1.webp",
-            "/images/projects/Mipo-2.webp",
-            "/images/projects/Mipo-3.webp",
-            "/images/projects/Mipo-4.webp",
-            "/images/projects/Mipo-5.webp",
-            "/images/projects/Mipo-6.webp",
-            "/images/projects/Mipo-7.webp",
-            "/images/projects/Mipo-8.webp",
-            "/images/projects/Mipo-9.webp",
-            "/images/projects/Mipo-10.webp",
-            "/images/projects/Mipo-11.webp"
+            {
+                "src": "/images/projects/Mipo-1.webp",
+                "alt": "White Mipo brand logo overlaid on a blue glass corporate office building corner."
+            },
+            {
+                "src": "/images/projects/Mipo-2.webp",
+                "alt": "Mipo brand logos showing the full wordmark and 'mi' icon in a blue gradient, with color variation swatches."
+            },
+            {
+                "src": "/images/projects/Mipo-3.webp",
+                "alt": "Three blue shade color palette swatches and four square app tiles showing the 'mi' icon on different backgrounds."
+            },
+            {
+                "src": "/images/projects/Mipo-4.webp",
+                "alt": "General Sans typography specimen sheet displaying light to bold weights on a blue background."
+            },
+            {
+                "src": "/images/projects/Mipo-5.webp",
+                "alt": "Outdoor billboard advertisement on a textured gray wall reading 'Buy Sell Documents Online' with Mipo logo."
+            },
+            {
+                "src": "/images/projects/Mipo-6.webp",
+                "alt": "Vertical visitor pass ID badge showing the Mipo logo, name Arya Kagathara, and barcode."
+            },
+            {
+                "src": "/images/projects/Mipo-7.webp",
+                "alt": "Corner view of a modern blue glass corporate office building under a blue sky."
+            },
+            {
+                "src": "/images/projects/Mipo-8.webp",
+                "alt": "Typography design reading 'Transforming Digital Finance Ecosystems' with key terms highlighted in blue."
+            },
+            {
+                "src": "/images/projects/Mipo-9.webp",
+                "alt": "Desktop monitor showing the Mipo financial dashboard alongside an Apple Mac Studio computer."
+            },
+            {
+                "src": "/images/projects/Mipo-10.webp",
+                "alt": "Web browser mockups showing the Mipo homepage, login screen, and user account verification pages."
+            },
+            {
+                "src": "/images/projects/Mipo-11.webp",
+                "alt": "Three smartphone mockups showcasing the Mipo mobile app splash screen, dashboard, and user profile views."
+            }
         ],
         "link": "mipo-fintech-platform",
         "external-link": "https://www.mipo.com.py",
@@ -194,21 +296,66 @@
         "alt": "Tasky kids habit tracker app user interface branding and development by Comsci",
         "image": "/images/projects/Tasky-0.webp",
         "images": [
-            "/images/projects/Tasky-1.webp",
-            "/images/projects/Tasky-2.webp",
-            "/images/projects/Tasky-3.webp",
-            "/images/projects/Tasky-4.webp",
-            "/images/projects/Tasky-5.webp",
-            "/images/projects/Tasky-6.webp",
-            "/images/projects/Tasky-7.webp",
-            "/images/projects/Tasky-8.webp",
-            "/images/projects/Tasky-9.webp",
-            "/images/projects/Tasky-10.webp",
-            "/images/projects/Tasky-11.webp",
-            "/images/projects/Tasky-12.webp",
-            "/images/projects/Tasky-13.webp",
-            "/images/projects/Tasky-14.webp",
-            "/images/projects/Tasky-15.webp"
+            {
+                "src": "/images/projects/Tasky-1.webp",
+                "alt": "Orange mascot character peeking up under 'Be your best' and 'Tasky' text."
+            },
+            {
+                "src": "/images/projects/Tasky-2.webp",
+                "alt": "Tasky app logo with the orange mascot icon next to the wordmark 'Tasky'."
+            },
+            {
+                "src": "/images/projects/Tasky-3.webp",
+                "alt": "Color palette swatches with hex codes for orange, red, blue, yellow, and green."
+            },
+            {
+                "src": "/images/projects/Tasky-4.webp",
+                "alt": "Poppins typography specimen sheet showing thin to black weights on an orange background."
+            },
+            {
+                "src": "/images/projects/Tasky-5.webp",
+                "alt": "Five color variants of the Tasky mascot displaying different expressions from happy to sad."
+            },
+            {
+                "src": "/images/projects/Tasky-6.webp",
+                "alt": "Five smartphone screens displaying different emotional interface states of the Tasky app."
+            },
+            {
+                "src": "/images/projects/Tasky-7.webp",
+                "alt": "Brand identity grid showing stickers, logos, billboards, and mobile home screens."
+            },
+            {
+                "src": "/images/projects/Tasky-8.webp",
+                "alt": "Tasky branded merchandise including an orange hoodie, drawstring bag, and pin badges."
+            },
+            {
+                "src": "/images/projects/Tasky-9.webp",
+                "alt": "Collection of nine mobile app screens showing dashboards, leaderboards, and piggy bank views."
+            },
+            {
+                "src": "/images/projects/Tasky-10.webp",
+                "alt": "Grid of twenty custom avatar icons with various pop culture character masks."
+            },
+            {
+                "src": "/images/projects/Tasky-11.webp",
+                "alt": "Large presentation stage screen displaying the Tasky logo with walking businesspeople in silhouette."
+            },
+            {
+                "src": "/images/projects/Tasky-12.webp",
+                "alt": "Laptop and smartphone mockups displaying the Tasky marketing landing page."
+            },
+            {
+                "src": "/images/projects/Tasky-13.webp",
+                "alt": "Three smartphone mockups showcasing Tasky's Instagram profile feed and stories."
+            },
+            {
+                "src": "/images/projects/Tasky-14.webp",
+                "alt": "App Store listing mockup with various feature promotion screenshots."
+            },
+            {
+                "src": "/images/projects/Tasky-15.webp",
+                "alt": "Hand holding a smartphone displaying the Tasky app launch splash screen."
+            }
         ],
         "link": "tasky-kids-habit-tracker-mobile-app",
         "external-link": "https://thetaskyapp.com",
@@ -262,17 +409,50 @@
         "alt": "EatCoast food delivery app and restaurant management platform UI - Comsci",
         "image": "/images/projects/EatCoast-0.webp",
         "images": [
-            "/images/projects/EatCoast-1.webp",
-            "/images/projects/EatCoast-2.webp",
-            "/images/projects/EatCoast-3.webp",
-            "/images/projects/EatCoast-4.webp",
-            "/images/projects/EatCoast-5.webp",
-            "/images/projects/EatCoast-6.webp",
-            "/images/projects/EatCoast-7.webp",
-            "/images/projects/EatCoast-8.webp",
-            "/images/projects/EatCoast-9.webp",
-            "/images/projects/EatCoast-10.webp",
-            "/images/projects/EatCoast-0.webp"
+            {
+                "src": "/images/projects/EatCoast-1.webp",
+                "alt": "White EatCoast brand logo centered on a light gray background with food illustrations."
+            },
+            {
+                "src": "/images/projects/EatCoast-2.webp",
+                "alt": "The EatCoast color wordmark on a white background, featuring a blue smiling 'e' icon."
+            },
+            {
+                "src": "/images/projects/EatCoast-3.webp",
+                "alt": "Four color variations of the EatCoast logo displayed on dark blue, lime green, dark green, and white backgrounds."
+            },
+            {
+                "src": "/images/projects/EatCoast-4.webp",
+                "alt": "EatCoast color logo surrounded by a circular layout of hand-drawn food illustrations on white background."
+            },
+            {
+                "src": "/images/projects/EatCoast-5.webp",
+                "alt": "Brand color palette swatches with hex and RGB values for blue, green, lime, teal, white, and black."
+            },
+            {
+                "src": "/images/projects/EatCoast-6.webp",
+                "alt": "A cartoon illustration of a delivery driver in a small blue car beneath the EatCoast logo."
+            },
+            {
+                "src": "/images/projects/EatCoast-7.webp",
+                "alt": "Outfit font typography specimen showing various font weights next to a lime green panel."
+            },
+            {
+                "src": "/images/projects/EatCoast-8.webp",
+                "alt": "Brand identity design showcase including social media banner, packaging, green tote bag, and app icon mockups."
+            },
+            {
+                "src": "/images/projects/EatCoast-9.webp",
+                "alt": "Text design listing healthy food adjectives on a split white and dark green background."
+            },
+            {
+                "src": "/images/projects/EatCoast-10.webp",
+                "alt": "Detailed website landing page mockup and several administrative user dashboard panel screenshots."
+            },
+            {
+                "src": "/images/projects/EatCoast-0.webp",
+                "alt": "A tablet mockup displaying the EatCoast food ordering homepage on a green background."
+            }
         ],
         "link": "eatcoast-food-delivery",
         "technologies": [
@@ -321,19 +501,58 @@
         "alt": "OPA World luxury Greek restaurant website homepage designed by Comsci",
         "image": "/images/projects/OPA-0.webp",
         "images": [
-            "/images/projects/OPA-1.webp",
-            "/images/projects/OPA-2.webp",
-            "/images/projects/OPA-3.webp",
-            "/images/projects/OPA-4.webp",
-            "/images/projects/OPA-5.webp",
-            "/images/projects/OPA-6.webp",
-            "/images/projects/OPA-7.webp",
-            "/images/projects/OPA-8.webp",
-            "/images/projects/OPA-9.webp",
-            "/images/projects/OPA-10.webp",
-            "/images/projects/OPA-11.webp",
-            "/images/projects/OPA-12.webp",
-            "/images/projects/OPA-13.webp"
+            {
+                "src": "/images/projects/OPA-1.webp",
+                "alt": "White OPA brand logo overlaid on a scenic view of Santorini's blue-domed white buildings overlooking the sea."
+            },
+            {
+                "src": "/images/projects/OPA-2.webp",
+                "alt": "The OPA brand logo featuring a blue circle with pink bougainvillea flowers, framed with a blue Greek key pattern border."
+            },
+            {
+                "src": "/images/projects/OPA-3.webp",
+                "alt": "The letter 'O' decorated with pink bougainvillea flowers above a flat vector skyline of Santorini."
+            },
+            {
+                "src": "/images/projects/OPA-4.webp",
+                "alt": "Libertinus Sans font typography specimen sheet showing uppercase characters, numbers, and symbols."
+            },
+            {
+                "src": "/images/projects/OPA-5.webp",
+                "alt": "Roboto font typography specimen sheet showing characters and numbers on a dark blue background."
+            },
+            {
+                "src": "/images/projects/OPA-6.webp",
+                "alt": "Brand color palette swatches with hex and RGB codes for Cyan Cobalt Blue, Magenta, and White."
+            },
+            {
+                "src": "/images/projects/OPA-7.webp",
+                "alt": "A traditional Greek restaurant performer balancing a tower of glasses on his head amidst dining guests."
+            },
+            {
+                "src": "/images/projects/OPA-8.webp",
+                "alt": "Brand identity showcase grid showing logo structures, colors, typography, and web page elements."
+            },
+            {
+                "src": "/images/projects/OPA-9.webp",
+                "alt": "Tagline 'Savor the Timeless Greek Delights at OPA' with oval image inserts of food and Santorini."
+            },
+            {
+                "src": "/images/projects/OPA-10.webp",
+                "alt": "Desktop web browser mockup displaying the OPA World homepage featuring a rocky seaside cliff."
+            },
+            {
+                "src": "/images/projects/OPA-11.webp",
+                "alt": "A line-art world map illustration in blue and white with location pins, sailing ships, and sea monsters."
+            },
+            {
+                "src": "/images/projects/OPA-12.webp",
+                "alt": "Branded restaurant napkin and golden cutlery set next to open pages of an OPA recipe book."
+            },
+            {
+                "src": "/images/projects/OPA-13.webp",
+                "alt": "Hands holding a tablet displaying the OPA Dubai reservation webpage with a dancing Greek performer."
+            }
         ],
         "link": "opa-world-dubai-luxury-greek-restaurant",
         "external-link": "https://www.opaworld.com",
@@ -389,13 +608,34 @@
         "alt": "Medical Escape Milan skincare clinic website design - Comsci",
         "image": "/images/projects/Medical-Escape-1.webp",
         "images": [
-            "/images/projects/Medical-Escape-1.webp",
-            "/images/projects/Medical-Escape-2.webp",
-            "/images/projects/Medical-Escape-3.webp",
-            "/images/projects/Medical-Escape-4.webp",
-            "/images/projects/Medical-Escape-5.webp",
-            "/images/projects/Medical-Escape-6.webp",
-            "/images/projects/Medical-Escape-7.webp"
+            {
+                "src": "/images/projects/Medical-Escape-1.webp",
+                "alt": "Medical Escape brand logo next to a high-contrast side profile portrait of a smiling man on a dark background."
+            },
+            {
+                "src": "/images/projects/Medical-Escape-2.webp",
+                "alt": "Branding elements showing logo concepts for Medical and Escape with large intersecting black and white circles."
+            },
+            {
+                "src": "/images/projects/Medical-Escape-3.webp",
+                "alt": "PP Neue Montreal typeface specimen sheet showcasing letters, numbers, and symbols in white on a black background."
+            },
+            {
+                "src": "/images/projects/Medical-Escape-4.webp",
+                "alt": "Full-page desktop mockup of the Medical Escape website homepage featuring treatment categories and specialist profiles."
+            },
+            {
+                "src": "/images/projects/Medical-Escape-5.webp",
+                "alt": "A collage of high-contrast skin clinic photos showing laser treatments, surgical equipment, and patient faces."
+            },
+            {
+                "src": "/images/projects/Medical-Escape-6.webp",
+                "alt": "Silver 'MEDICAL ESCAPE' lettering and logo installed on a modern dark storefront sign."
+            },
+            {
+                "src": "/images/projects/Medical-Escape-7.webp",
+                "alt": "A laptop mockup displaying the professional biography page of Prof. Dario Bertossi on the Medical Escape website."
+            }
         ],
         "link": "medical-escape-milan",
         "external-link": "https://medicalescape.it/en/",
@@ -443,15 +683,42 @@
         "meta_description": "Explore the website project by Comsci for the Roberto Bolle Foundation in Italy. We built a sleek site showcasing dance & cultural initiatives globally.",
         "image": "/images/projects/Roberto-Bolle-1.webp",
         "images": [
-            "/images/projects/Roberto-Bolle-1.webp",
-            "/images/projects/Roberto-Bolle-2.webp",
-            "/images/projects/Roberto-Bolle-3.webp",
-            "/images/projects/Roberto-Bolle-4.webp",
-            "/images/projects/Roberto-Bolle-5.webp",
-            "/images/projects/Roberto-Bolle-6.webp",
-            "/images/projects/Roberto-Bolle-7.webp",
-            "/images/projects/Roberto-Bolle-8.webp",
-            "/images/projects/Roberto-Bolle-9.webp"
+            {
+                "src": "/images/projects/Roberto-Bolle-1.webp",
+                "alt": "Close-up portrait of Roberto Bolle with the circular foundation logo overlaid on the center."
+            },
+            {
+                "src": "/images/projects/Roberto-Bolle-2.webp",
+                "alt": "The Roberto Bolle Foundation logo featuring a leaping ballet dancer silhouette on a cream background."
+            },
+            {
+                "src": "/images/projects/Roberto-Bolle-3.webp",
+                "alt": "Black silhouette icon of a leaping male ballet dancer centered on a light gray background."
+            },
+            {
+                "src": "/images/projects/Roberto-Bolle-4.webp",
+                "alt": "Color palette circles in dark gray, warm gray, and cream under a gradient pill bar on a black background."
+            },
+            {
+                "src": "/images/projects/Roberto-Bolle-5.webp",
+                "alt": "Inter typography specimen sheet displaying uppercase characters, numbers, and symbols in black on a warm cream background."
+            },
+            {
+                "src": "/images/projects/Roberto-Bolle-6.webp",
+                "alt": "Full-page desktop mockup of the Roberto Bolle Foundation website showing the homepage, biography, and footer."
+            },
+            {
+                "src": "/images/projects/Roberto-Bolle-7.webp",
+                "alt": "Cutout of Roberto Bolle leaping in mid-air in front of large name typography and mission description paragraphs."
+            },
+            {
+                "src": "/images/projects/Roberto-Bolle-8.webp",
+                "alt": "Three large vertical promotional banners hanging between classical building columns above a crowd of people."
+            },
+            {
+                "src": "/images/projects/Roberto-Bolle-9.webp",
+                "alt": "A laptop mockup sitting on a gray rock pedestal, displaying the Roberto Bolle Foundation website homepage."
+            }
         ],
         "link": "roberto-bolle-foundation",
         "external-link": "https://fondazionerobertobolle.org",
@@ -500,18 +767,54 @@
         "alt": "One Stop Pizza online ordering web application interface on desktop and mobile - Comsci",
         "image": "/images/projects/One-Stop-Pizza-0.webp",
         "images": [
-            "/images/projects/One-Stop-Pizza-1.webp",
-            "/images/projects/One-Stop-Pizza-2.webp",
-            "/images/projects/One-Stop-Pizza-3.webp",
-            "/images/projects/One-Stop-Pizza-4.webp",
-            "/images/projects/One-Stop-Pizza-5.webp",
-            "/images/projects/One-Stop-Pizza-6.webp",
-            "/images/projects/One-Stop-Pizza-7.webp",
-            "/images/projects/One-Stop-Pizza-8.webp",
-            "/images/projects/One-Stop-Pizza-9.webp",
-            "/images/projects/One-Stop-Pizza-10.webp",
-            "/images/projects/One-Stop-Pizza-11.webp",
-            "/images/projects/One-Stop-Pizza-12.webp"
+            {
+                "src": "/images/projects/One-Stop-Pizza-1.webp",
+                "alt": "One Stop Pizza & Dessert logo above a sliced barbecue chicken pizza on a round wooden board against a red patterned background."
+            },
+            {
+                "src": "/images/projects/One-Stop-Pizza-2.webp",
+                "alt": "White One Stop Pizza & Dessert logo centered over a rustic wooden table with pizza slices, cherry tomatoes, and rosemary."
+            },
+            {
+                "src": "/images/projects/One-Stop-Pizza-3.webp",
+                "alt": "One Stop Pizza & Dessert logo in white text on a solid black background."
+            },
+            {
+                "src": "/images/projects/One-Stop-Pizza-4.webp",
+                "alt": "Brand color palette swatches for One Stop Pizza displaying Vermilion, Firebrick, White, Argent, and Black hex codes."
+            },
+            {
+                "src": "/images/projects/One-Stop-Pizza-5.webp",
+                "alt": "Typography specimen sheet for One Stop Pizza showcasing Poppins and Efco Brookshire font families on a red background."
+            },
+            {
+                "src": "/images/projects/One-Stop-Pizza-6.webp",
+                "alt": "Grid of red line icons for One Stop Pizza representing food items, delivery, location, payment, and user interface elements."
+            },
+            {
+                "src": "/images/projects/One-Stop-Pizza-7.webp",
+                "alt": "Branding collage for One Stop Pizza including social media post mockups, logo variations, color palette, icons, and a person enjoying pizza."
+            },
+            {
+                "src": "/images/projects/One-Stop-Pizza-8.webp",
+                "alt": "Red One Stop Pizza branding elements including a pizza box, promotional web banners for deals and desserts, and a delivery driver."
+            },
+            {
+                "src": "/images/projects/One-Stop-Pizza-9.webp",
+                "alt": "A folded red t-shirt featuring the white One Stop Pizza & Dessert logo embroidered on the chest."
+            },
+            {
+                "src": "/images/projects/One-Stop-Pizza-10.webp",
+                "alt": "Desktop computer and smartphone showing the One Stop Pizza website homepage with a 'Special Deals' banner."
+            },
+            {
+                "src": "/images/projects/One-Stop-Pizza-11.webp",
+                "alt": "A collection of web application screens for One Stop Pizza including menu ordering, user account dashboard, cart, login, and order summary."
+            },
+            {
+                "src": "/images/projects/One-Stop-Pizza-12.webp",
+                "alt": "A self-service digital ordering kiosk displaying the One Stop Pizza menu with a built-in card payment terminal and receipt printer."
+            }
         ],
         "link": "one-stop-pizza-leicester-uk",
         "technologies": [
@@ -560,15 +863,42 @@
         "meta_description": "See how Comsci built BLKResumes, a dynamic recruitment platform in the USA connecting black and brown talent with job opportunities across industries.",
         "image": "/images/projects/BLKResumes-1.webp",
         "images": [
-            "/images/projects/BLKResumes-1.webp",
-            "/images/projects/BLKResumes-2.webp",
-            "/images/projects/BLKResumes-3.webp",
-            "/images/projects/BLKResumes-4.webp",
-            "/images/projects/BLKResumes-5.webp",
-            "/images/projects/BLKResumes-6.webp",
-            "/images/projects/BLKResumes-7.webp",
-            "/images/projects/BLKResumes-8.webp",
-            "/images/projects/BLKResumes-9.webp"
+            {
+                "src": "/images/projects/BLKResumes-1.webp",
+                "alt": "White BLKResumes logo overlaid on a blue-toned photograph of two diverse professional women having a discussion in a modern office."
+            },
+            {
+                "src": "/images/projects/BLKResumes-2.webp",
+                "alt": "Laptop mockup displaying the BLKResumes recruitment platform homepage interface, alongside a visual equation illustrating the brand's 'Q' logo concept."
+            },
+            {
+                "src": "/images/projects/BLKResumes-3.webp",
+                "alt": "Merriweather typography specimen sheet displaying the primary font family used for the BLKResumes brand identity on a blue background."
+            },
+            {
+                "src": "/images/projects/BLKResumes-4.webp",
+                "alt": "Desktop UI screenshot of the BLKResumes recruiter platform dashboard, showcasing candidate search results and filtering options."
+            },
+            {
+                "src": "/images/projects/BLKResumes-5.webp",
+                "alt": "Mobile application interface screenshots for BLKResumes, displaying the user login screen and a detailed job post for Apparo."
+            },
+            {
+                "src": "/images/projects/BLKResumes-6.webp",
+                "alt": "A blue pin button badge featuring the white 'Q.' dot logo icon of the BLKResumes brand."
+            },
+            {
+                "src": "/images/projects/BLKResumes-7.webp",
+                "alt": "A grid of four social media marketing banners for BLKResumes, featuring diverse professionals and taglines for career growth and recruitment."
+            },
+            {
+                "src": "/images/projects/BLKResumes-8.webp",
+                "alt": "Large outdoor billboard advertisement for the BLKResumes platform on a building, featuring brand messaging and a smiling professional giving a thumbs up."
+            },
+            {
+                "src": "/images/projects/BLKResumes-9.webp",
+                "alt": "A mood board collage of photography showing diverse Black and Brown professionals and graduates, representing the target talent pool for the BLKResumes platform."
+            }
         ],
         "link": "blkresumes-recruitment",
         "external-link": "https://blkresumes.com",
@@ -620,13 +950,34 @@
         "meta_description": "Explore W3Dart, a SaaS visual feedback & bug reporting tool developed by Comsci for developers & designers. Features annotated screenshots & video capture.",
         "image": "/images/projects/W3Dart-1.webp",
         "images": [
-            "/images/projects/W3Dart-1.webp",
-            "/images/projects/W3Dart-2.webp",
-            "/images/projects/W3Dart-3.webp",
-            "/images/projects/W3Dart-4.webp",
-            "/images/projects/W3Dart-5.webp",
-            "/images/projects/W3Dart-6.webp",
-            "/images/projects/W3Dart-7.webp"
+            {
+                "src": "/images/projects/W3Dart-1.webp",
+                "alt": "A development team of four professionals collaborating and pointing at a computer screen displaying the white W3Dart bug reporting tool logo."
+            },
+            {
+                "src": "/images/projects/W3Dart-2.webp",
+                "alt": "W3Dart branding elements showing the logo icon construction, color palette swatches in pink and dark blue, and typography."
+            },
+            {
+                "src": "/images/projects/W3Dart-3.webp",
+                "alt": "Typography specimen for W3Dart using Nunito Sans font, alongside a collection of line icons representing features like video capture and screenshots."
+            },
+            {
+                "src": "/images/projects/W3Dart-4.webp",
+                "alt": "Full-page screenshot of the W3Dart website homepage, detailing its features as a visual feedback and bug reporting tool for web developers and designers."
+            },
+            {
+                "src": "/images/projects/W3Dart-5.webp",
+                "alt": "A collection of user interface components and elements for the W3Dart application, including navigation bars, buttons, and annotation tools."
+            },
+            {
+                "src": "/images/projects/W3Dart-6.webp",
+                "alt": "A realistic mockup of an iPad Pro with a keyboard, displaying the W3Dart login screen interface."
+            },
+            {
+                "src": "/images/projects/W3Dart-7.webp",
+                "alt": "A collage of mobile application screens for W3Dart, showing the login page, teams dashboard, project list, and a detailed bug report view."
+            }
         ],
         "link": "w3dart-bug-reporting-saas",
         "external-link": "https://w3dart.com/",
@@ -685,13 +1036,34 @@
         "meta_description": "Case study: Comsci crafted a sleek website for Recre video marketing agency, reflecting their creativity & storytelling expertise through engaging design.",
         "image": "/images/projects/Recre-0.webp",
         "images": [
-            "/images/projects/Recre-1.webp",
-            "/images/projects/Recre-2.webp",
-            "/images/projects/Recre-3.webp",
-            "/images/projects/Recre-4.webp",
-            "/images/projects/Recre-5.webp",
-            "/images/projects/Recre-6.webp",
-            "/images/projects/Recre-7.webp"
+            {
+                "src": "/images/projects/Recre-1.webp",
+                "alt": "White Recre brand logo overlaid on a photograph of a diverse marketing team having a collaborative meeting at a large wooden table in a modern office."
+            },
+            {
+                "src": "/images/projects/Recre-2.webp",
+                "alt": "The Recre brand wordmark in white text centered on a solid terracotta orange background, featuring a stylized 'e8' ligature."
+            },
+            {
+                "src": "/images/projects/Recre-3.webp",
+                "alt": "Split-screen view showing the stylized 'e8' icon in white on a terracotta background on the left, and in terracotta on a white background on the right."
+            },
+            {
+                "src": "/images/projects/Recre-4.webp",
+                "alt": "PP Neue Montreal typography specimen sheet displaying the font family's uppercase letters, numbers, and symbols in the brand's terracotta color."
+            },
+            {
+                "src": "/images/projects/Recre-5.webp",
+                "alt": "Full-page desktop website mockup for Recre, showcasing the dark-themed homepage, case studies, services section, and a contact form, with a branded ID badge at the bottom."
+            },
+            {
+                "src": "/images/projects/Recre-6.webp",
+                "alt": "A smartphone mockup placed on a terracotta pedestal, displaying the mobile version of the Recre agency website's homepage with large typography."
+            },
+            {
+                "src": "/images/projects/Recre-7.webp",
+                "alt": "A tablet with a keyboard mockup displaying the Recre website's homepage, featuring the 'Built to Cre8' headline in orange text."
+            }
         ],
         "link": "recre-marketing-agency",
         "technologies": [
@@ -739,11 +1111,26 @@
         "meta_description": "Case study: Comsci developed the Black Lusion Web3 Games Marketplace, a pioneering platform for NFTs and digital assets on the Ethereum blockchain.",
         "image": "/images/projects/Black-Lusion-1.webp",
         "images": [
-            "/images/projects/Black-Lusion-1.webp",
-            "/images/projects/Black-Lusion-2.webp",
-            "/images/projects/Black-Lusion-3.webp",
-            "/images/projects/Black-Lusion-4.webp",
-            "/images/projects/Black-Lusion-5.webp"
+            {
+                "src": "/images/projects/Black-Lusion-1.webp",
+                "alt": "Black Lusion brand identity header featuring a white abstract crosschain logo against a dark grid background with floating purple spherical elements."
+            },
+            {
+                "src": "/images/projects/Black-Lusion-2.webp",
+                "alt": "Black Lusion Web3 marketplace design system documentation showing logo variations, a dark and purple color palette with hex codes, TT Norms Pro typography hierarchy, and sets of UI icons."
+            },
+            {
+                "src": "/images/projects/Black-Lusion-3.webp",
+                "alt": "A comprehensive set of dark mode UI components and elements for the Black Lusion marketplace, including glowing purple buttons, icon packs, navigation bars, and interactive toggles."
+            },
+            {
+                "src": "/images/projects/Black-Lusion-4.webp",
+                "alt": "Full desktop homepage mockup of the Black Lusion Web3 Games Marketplace, featuring a dark interface with crosschain gaming banners, recommended game tiles, NFT resource listings, and community event promotions."
+            },
+            {
+                "src": "/images/projects/Black-Lusion-5.webp",
+                "alt": "A collage of mobile application screens and desktop UI components for the Black Lusion marketplace, showcasing features like NFT breeding, game announcements, mobile navigation, and NFT search states."
+            }
         ],
         "link": "web3-games-marketplace",
         "technologies": [
@@ -800,15 +1187,42 @@
         "meta_description": "Case study: Comsci designed and developed the Carlton West real estate website, showcasing premium condo-style living in Ottawa, Canada.",
         "image": "/images/projects/Carlton-West-0.webp",
         "images": [
-            "/images/projects/Carlton-West-1.webp",
-            "/images/projects/Carlton-West-2.webp",
-            "/images/projects/Carlton-West-3.webp",
-            "/images/projects/Carlton-West-4.webp",
-            "/images/projects/Carlton-West-5.webp",
-            "/images/projects/Carlton-West-6.webp",
-            "/images/projects/Carlton-West-7.webp",
-            "/images/projects/Carlton-West-8.webp",
-            "/images/projects/Carlton-West-9.webp"
+            {
+                "src": "/images/projects/Carlton-West-1.webp",
+                "alt": "The white Carlton West logo overlaid on a photorealistic architectural rendering of two modern high-rise apartment buildings in Ottawa under a partly cloudy sky."
+            },
+            {
+                "src": "/images/projects/Carlton-West-2.webp",
+                "alt": "A minimalist geometric logo icon consisting of two interlocking squares outlined in white on a dark charcoal background."
+            },
+            {
+                "src": "/images/projects/Carlton-West-3.webp",
+                "alt": "The full Carlton West brand wordmark with the interlocking square icon positioned between 'Carlton' and 'West', presented in a dark serif font on a light beige background."
+            },
+            {
+                "src": "/images/projects/Carlton-West-4.webp",
+                "alt": "Brand color palette swatches for Carlton West, displaying circles of tan (#BC9D80), white (#FFFFFF), off-white (#EFEDE7), and dark charcoal (#2E2E2E) with their corresponding hex codes."
+            },
+            {
+                "src": "/images/projects/Carlton-West-5.webp",
+                "alt": "Typography specimen sheet for the Carlton West brand, showcasing the Butler serif font for headlines and the Mulish sans-serif font for body text, with examples of letters and numbers."
+            },
+            {
+                "src": "/images/projects/Carlton-West-6.webp",
+                "alt": "A promotional poster for Carlton West featuring the headline 'Find Your Perfect Home', body text about premium living in Ottawa, a website URL, images of apartment floor plans, and a person with a dog."
+            },
+            {
+                "src": "/images/projects/Carlton-West-7.webp",
+                "alt": "A full-page desktop screenshot of the Carlton West real estate website homepage, displaying the hero section with a lounge image, a list of amenities with icons, sections for 'Secure Living', 'State-of-the-art gym', and '6th Floor Oasis', and a footer with contact information."
+            },
+            {
+                "src": "/images/projects/Carlton-West-8.webp",
+                "alt": "A large outdoor advertising poster for Carlton West mounted on a red brick wall, featuring the 'Find Your Perfect Home' text and an architectural render of the apartment building."
+            },
+            {
+                "src": "/images/projects/Carlton-West-9.webp",
+                "alt": "Three smartphone mockups displaying different screens of the Carlton West mobile website, including a unit search filter, the homepage with a rooftop terrace view, and an amenities discovery section."
+            }
         ],
         "link": "carlton-west-canada-real-estate",
         "external-link": "https://carltonwest.ca/",
@@ -860,14 +1274,38 @@
         "meta_description": "Explore how Comsci crafted a sophisticated brand identity and website for DA Studio Interior Design, reflecting timeless aesthetics and functional design.",
         "image": "/images/projects/DA-Studio-0.webp",
         "images": [
-            "/images/projects/DA-Studio-1.webp",
-            "/images/projects/DA-Studio-2.webp",
-            "/images/projects/DA-Studio-3.webp",
-            "/images/projects/DA-Studio-4.webp",
-            "/images/projects/DA-Studio-5.webp",
-            "/images/projects/DA-Studio-6.webp",
-            "/images/projects/DA-Studio-7.webp",
-            "/images/projects/DA-Studio-8.webp"
+            {
+                "src": "/images/projects/DA-Studio-1.webp",
+                "alt": "White DA Studio brand logo centered over a photorealistic interior design rendering of a modern living room with a grey sofa and wood accents."
+            },
+            {
+                "src": "/images/projects/DA-Studio-2.webp",
+                "alt": "DA Studio brand logo variations showing a copper-toned logo on a black background, and a white logo on a copper-toned background."
+            },
+            {
+                "src": "/images/projects/DA-Studio-3.webp",
+                "alt": "Brand color palette swatches for DA Studio, displaying warm brown, light tan, cream, and white hues."
+            },
+            {
+                "src": "/images/projects/DA-Studio-4.webp",
+                "alt": "A large white hanging banner with the DA Studio logo and the text 'Why are you planning of destroying your house? Let's build it together like your dream.' inside a modern, wood-beamed interior space."
+            },
+            {
+                "src": "/images/projects/DA-Studio-5.webp",
+                "alt": "Laptop mockup showing the DA Studio website homepage with a warm brown background, featuring the text 'Design your dream home' and several interior design project images."
+            },
+            {
+                "src": "/images/projects/DA-Studio-6.webp",
+                "alt": "A mood board collage of various modern interior design projects by DA Studio, including living rooms with wood paneling, a bedroom with large windows, and unique wall shelving."
+            },
+            {
+                "src": "/images/projects/DA-Studio-7.webp",
+                "alt": "Cabinet Grotesk typography specimen sheet displaying white uppercase letters, numbers, and symbols on a brand color brown background."
+            },
+            {
+                "src": "/images/projects/DA-Studio-8.webp",
+                "alt": "Tablet with a keyboard case mockup displaying the DA Studio website homepage, featuring the 'Design your dream home' headline and project images on a brown background."
+            }
         ],
         "link": "interior-designer-branding",
         "technologies": [
@@ -914,15 +1352,42 @@
         "meta_description": "Case study: Comsci developed a professional WordPress website for KV Energy Revenue, showcasing their comprehensive energy audits, solutions, and products.",
         "image": "/images/projects/KV-Energy-Revenue-1.webp",
         "images": [
-            "/images/projects/KV-Energy-Revenue-1.webp",
-            "/images/projects/KV-Energy-Revenue-2.webp",
-            "/images/projects/KV-Energy-Revenue-3.webp",
-            "/images/projects/KV-Energy-Revenue-4.webp",
-            "/images/projects/KV-Energy-Revenue-5.webp",
-            "/images/projects/KV-Energy-Revenue-6.webp",
-            "/images/projects/KV-Energy-Revenue-7.webp",
-            "/images/projects/KV-Energy-Revenue-8.webp",
-            "/images/projects/KV-Energy-Revenue-9.webp"
+            {
+                "src": "/images/projects/KV-Energy-Revenue-1.webp",
+                "alt": "White KV Energy Revenue LLP logo overlaid on a scenic landscape featuring wind turbines on green hills under a cloudy sky."
+            },
+            {
+                "src": "/images/projects/KV-Energy-Revenue-2.webp",
+                "alt": "The official KV Energy Revenue LLP logo with a stylized red, blue, and green energy icon and blue and green text against a white background."
+            },
+            {
+                "src": "/images/projects/KV-Energy-Revenue-3.webp",
+                "alt": "KV Energy branding color palette swatches showing red, blue, green, and dark grey circles, alongside white logo variations on colored backgrounds."
+            },
+            {
+                "src": "/images/projects/KV-Energy-Revenue-4.webp",
+                "alt": "Typography specimen sheet for the Outfit font family used in KV Energy branding, displaying uppercase, lowercase, numbers, and symbols."
+            },
+            {
+                "src": "/images/projects/KV-Energy-Revenue-5.webp",
+                "alt": "A set of eight white line icons representing KV Energy services: smart metering, data analytics, thermal imaging, solar panels, monitoring, safety, AI technology, and engineering."
+            },
+            {
+                "src": "/images/projects/KV-Energy-Revenue-6.webp",
+                "alt": "Desktop monitor displaying the KV Energy website homepage showing wind farm, alongside a full-page website screenshot detailing services, accomplishments, and power quality solutions."
+            },
+            {
+                "src": "/images/projects/KV-Energy-Revenue-7.webp",
+                "alt": "Three smartphone mockups displaying KV Energy mobile interfaces: a blue logo splash screen, a red screen with 'SAVE YOUR MONEY WITH THE ENERGY' text, and a green screen featuring solar panels."
+            },
+            {
+                "src": "/images/projects/KV-Energy-Revenue-8.webp",
+                "alt": "Social media post mockup for KV Energy Revenue featuring a wind farm image and the text 'Unlock your capabilities of Power Saving Solutions', framed by branded colored ribbons."
+            },
+            {
+                "src": "/images/projects/KV-Energy-Revenue-9.webp",
+                "alt": "White service van wrapped with KV Energy Revenue LLP branding, featuring large red, green, and blue dynamic graphics, the company logo, and contact phone number."
+            }
         ],
         "link": "kv-energy-revenue",
         "external-link": "https://energyrevenue.in/",
@@ -969,14 +1434,38 @@
         "meta_description": "Case study: Comsci developed the website for Myotonx Body Reset Clinic, showcasing their pain-free body alignment and instant body reset methods.",
         "image": "/images/projects/Myotonx-0.webp",
         "images": [
-            "/images/projects/Myotonx-1.webp",
-            "/images/projects/Myotonx-2.webp",
-            "/images/projects/Myotonx-3.webp",
-            "/images/projects/Myotonx-4.webp",
-            "/images/projects/Myotonx-5.webp",
-            "/images/projects/Myotonx-6.webp",
-            "/images/projects/Myotonx-7.webp",
-            "/images/projects/Myotonx-8.webp"
+            {
+                "src": "/images/projects/Myotonx-1.webp",
+                "alt": "White Myotonx NeuroMyofascial Integration logo with its red 'X' icon overlaid on a photograph of a female therapist stretching an older male patient's leg in a clinic."
+            },
+            {
+                "src": "/images/projects/Myotonx-2.webp",
+                "alt": "The official Myotonx brand logo featuring black typography and a complex stylized 'X' icon constructed from red and grey lines on a white background."
+            },
+            {
+                "src": "/images/projects/Myotonx-3.webp",
+                "alt": "A graphic illustration of a human brain formed by numerous white dots against a solid vibrant red background, with the Myotonx logo in the bottom right."
+            },
+            {
+                "src": "/images/projects/Myotonx-4.webp",
+                "alt": "Typography specimen sheet for the Clash Display font family, showcasing the font name in various weights and large uppercase and lowercase 'Aa' examples."
+            },
+            {
+                "src": "/images/projects/Myotonx-5.webp",
+                "alt": "Brand color palette swatches for Myotonx, displaying vertical bars of White (#FFFFFF), Red (#ED1C24), Off-White (#F5F5F5), and Black (#000000) with hex codes."
+            },
+            {
+                "src": "/images/projects/Myotonx-6.webp",
+                "alt": "Full-page desktop website mockup for the Myotonx clinic, featuring a hero section with brain imagery, a blog feed, therapist David Petersen's profile, a video section about the therapy, and Orlando location details."
+            },
+            {
+                "src": "/images/projects/Myotonx-7.webp",
+                "alt": "User interface design screens for the Myotonx website booking flow, showing an appointment scheduling form alongside a therapy photo, and a subsequent booking confirmation screen."
+            },
+            {
+                "src": "/images/projects/Myotonx-8.webp",
+                "alt": "A social media post mockup for Myotonx promoting \"Unlock Relief with NeuroMyofascial Therapy\" with a photo of a therapy session, surrounded by branded red, white, and black promotional ribbons."
+            }
         ],
         "link": "myotonx-body-pain-clinic",
         "external-link": "https://myotonx.com/",
@@ -1024,14 +1513,38 @@
         "meta_description": "See how Comsci developed the RMS Advance web-based GIS logistic tool. Features streamlined route planning & quoting with Google Maps integration for efficiency.",
         "image": "/images/projects/RMS-0.webp",
         "images": [
-            "/images/projects/RMS-1.webp",
-            "/images/projects/RMS-2.webp",
-            "/images/projects/RMS-3.webp",
-            "/images/projects/RMS-4.webp",
-            "/images/projects/RMS-5.webp",
-            "/images/projects/RMS-6.webp",
-            "/images/projects/RMS-7.webp",
-            "/images/projects/RMS-8.webp"
+            {
+                "src": "/images/projects/RMS-1.webp",
+                "alt": "RMS Route Master Solutions white logo overlaid on an aerial view of a large logistics facility with trucks and loading docks."
+            },
+            {
+                "src": "/images/projects/RMS-2.webp",
+                "alt": "The official RMS Route Master Solutions logo featuring a stylized 'RMS' lettermark in black and blue, with a compass icon in the corner."
+            },
+            {
+                "src": "/images/projects/RMS-3.webp",
+                "alt": "Typography specimen for the Nunito Sans font family used in the RMS project, displaying uppercase, lowercase, and numbers on a blue background."
+            },
+            {
+                "src": "/images/projects/RMS-4.webp",
+                "alt": "A collection of black and blue user interface icons for the RMS application, including navigation, actions, file management, and settings."
+            },
+            {
+                "src": "/images/projects/RMS-5.webp",
+                "alt": "A laptop mockup displaying the RMS Route Master Solutions landing page with a route map, alongside feature panels for 'Accurate Route Pricing', 'Seamless Integration', and 'Efficiency & Clarity'."
+            },
+            {
+                "src": "/images/projects/RMS-6.webp",
+                "alt": "Two tablet mockups showing the RMS GIS route planning interface with a map of Serbia, a calculated route between two points, and a detailed distance and cost breakdown table."
+            },
+            {
+                "src": "/images/projects/RMS-7.webp",
+                "alt": "A collection of user interface modals for the RMS tool, including a layer manager, report generator, sharing options, and print settings with a map preview."
+            },
+            {
+                "src": "/images/projects/RMS-8.webp",
+                "alt": "Four screenshots of the RMS application's map interface showing different data layers and views, including standard maps, satellite imagery, and nighttime maps with route overlays and time-series controls."
+            }
         ],
         "link": "rms-gis-logistic",
         "technologies": [

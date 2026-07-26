@@ -1,18 +1,33 @@
 import Image from "next/image";
 
-
 const ProjectDetailImage = ({ project }) => {
-    // Assuming 'images' is an array of image paths in your project.json
+    if (!project || !Array.isArray(project.images)) return null;
+
+    const defaultAlt = [project.title, project.description].filter(Boolean).join(". ");
+
     return (
-        <div className="project_imagewrap" >
-            {project.images && project.images.map((image, index) => (
-                <div key={index} className="images_wrapper_block">
-                    <Image src={image} alt={project.title + ". " + project.description} width={1000} height={1000} unoptimized />
-                </div>
-            ))}
+        <div className="project_imagewrap">
+            {project.images.map((item, index) => {
+                const src = typeof item === "string" ? item : (item?.src || item?.url || item?.image);
+                const itemAlt = typeof item === "object" && item?.alt ? item.alt.trim() : "";
+                const alt = itemAlt !== "" ? itemAlt : defaultAlt;
+
+                if (!src) return null;
+
+                return (
+                    <div key={index} className="images_wrapper_block">
+                        <Image
+                            src={src}
+                            alt={alt}
+                            width={1000}
+                            height={1000}
+                            unoptimized
+                        />
+                    </div>
+                );
+            })}
         </div>
     );
 };
-
 
 export default ProjectDetailImage;
