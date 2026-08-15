@@ -29,7 +29,7 @@ const BlogListSection = () => {
 				<div className="listing_secting">
 					<Link href={`/blog/${blog.link}`} className="list_wrap">
 						<div className="blog_img">
-							<Image src={blog.image} alt="blog" quality={100} width={1000} height={1000} />
+							<Image src={blog.image} alt={blog.alt || blog.title || "Comsci Blog Article Image"} quality={100} width={1000} height={1000} />
 						</div>
 						<div className="blog_content">
 							<div className="text">

@@ -9,7 +9,7 @@ const Letter = () => {
                 <div class="airmail-letter">
                     <div class="letter-header">
                         <div class="stamp">
-                            <Image src={Owner} alt="" width="100px" />
+                            <Image src={Owner} alt="Arya Kagathara - Founder of Comsci Technologies" width="100px" />
                         </div>
                     </div>
 

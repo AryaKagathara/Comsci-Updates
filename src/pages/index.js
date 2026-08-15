@@ -31,9 +31,14 @@ export default function Home() {
 
     return Object.keys(mergedMeta).map((key) => {
       if (key === "title") return <title key={key}>{mergedMeta[key]}</title>;
-      if (key === "og" || key === "twitter") {
+      if (key === "og") {
         return Object.keys(mergedMeta[key]).map((property) => (
-          <meta key={`${key}:${property}`} property={`${key}:${property}`} content={mergedMeta[key][property]} />
+          <meta key={`og:${property}`} property={`og:${property}`} content={mergedMeta[key][property]} />
+        ));
+      }
+      if (key === "twitter") {
+        return Object.keys(mergedMeta[key]).map((property) => (
+          <meta key={`twitter:${property}`} name={`twitter:${property}`} content={mergedMeta[key][property]} />
         ));
       }
 
