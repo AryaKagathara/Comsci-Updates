@@ -1,26 +1,38 @@
 [
-    {
-      "question": "What types of branding projects do you handle?",
-      "answer": "At Comsci Technologies, we offer comprehensive branding services, including logo design, brand identity development, brand guidelines and style guides, packaging design, marketing collateral design, and more. We work with businesses of all sizes, from startups to well-established enterprises, across various industries."
-    },
-    {
-      "question": "What's the difference between UX and UI design?",
-      "answer": "UX design focuses on functionality and the overall user experience, while UI design focuses on visual aesthetics and user interface elements. However, they work hand-in-hand to deliver a cohesive and captivating user journey."
-    },
-    {
-      "question": "How long does custom web development take?",
-      "answer": "The timeline for custom web development can vary depending on the project's complexity, scope, and requirements. During our initial consultation, we will provide you with a detailed project plan and timeline to ensure transparency and effective communication throughout the development process."
-    },
-    {
-      "question": "Can you work with my existing website, or do I need to start from scratch?",
-      "answer": "Absolutely, we can work with your existing website and optimize it for better search engine performance. However, in some cases, it may be more efficient to start with a new, optimized website, particularly if your current website has significant technical or structural issues."
-    },
-    {
-      "question": "What types of websites and web applications do you develop?",
-      "answer": "We have expertise in developing a wide range of web solutions, including corporate websites, eCommerce platforms, SaaS applications, finance and accounting software, HR and recruitment systems, healthcare applications, and more. Our custom approach ensures that we can cater to businesses across various industries and sectors."
-    },
-    {
-      "question": "What is your approach to app security and data privacy?",
-      "answer": "Security and data privacy are of utmost importance in mobile app development. We follow industry best practices and adhere to the latest security standards to protect your app and your users' data from potential vulnerabilities and threats. We also ensure compliance with relevant data privacy regulations, such as GDPR and CCPA."
-    }
-  ]
+  {
+    "question": "What types of branding projects do you handle?",
+    "answer": "At Comsci Technologies, we offer comprehensive branding services, including logo design, brand identity development, brand guidelines, style guides, packaging design, and marketing collateral. We serve startups and established enterprises across the USA, UK, Europe, Australia, and worldwide."
+  },
+  {
+    "question": "What's the difference between UI and UX design?",
+    "answer": "UX (User Experience) design focuses on the functional structure, user journey, and wireframing, while UI (User Interface) design crafts visual aesthetics, typography, and interactive components. Our UI/UX design agency seamlessly integrates both to deliver high-converting digital products."
+  },
+  {
+    "question": "How long does custom web development take?",
+    "answer": "The timeline for custom web development typically ranges from 4 to 12 weeks depending on scope and complexity. We build scalable SaaS applications, web platforms, and custom software with modern frameworks like Next.js, React, Node.js, and Python."
+  },
+  {
+    "question": "What types of websites and web applications do you develop?",
+    "answer": "We develop bespoke digital solutions including SaaS platforms, AI-powered web applications, custom eCommerce stores, healthcare portals, Web3 platforms, FinTech tools, and corporate websites tailored for high-growth tech companies."
+  },
+  {
+    "question": "What AI software solutions and machine learning services do you provide?",
+    "answer": "Our AI software engineering services include custom LLM integration, generative AI applications, predictive analytics, automated workflows, intelligent chatbots, and computer vision models designed to scale business operations."
+  },
+  {
+    "question": "Do you offer mobile app development for iOS and Android?",
+    "answer": "Yes, we specialize in cross-platform and native mobile app development using React Native, Flutter, Swift, and Kotlin. Our mobile engineering team delivers secure, performant apps with offline capability and intuitive user interfaces."
+  },
+  {
+    "question": "Which global regions does Comsci Technologies serve?",
+    "answer": "We partner with founders, tech companies, and enterprises across the United States (San Francisco, NYC, LA, Austin), United Kingdom (London), Europe (Berlin, Paris, Amsterdam), Australia (Sydney, Melbourne), Canada, and Asia."
+  },
+  {
+    "question": "Can you optimize or redesign an existing website for SEO and speed?",
+    "answer": "Yes, we perform complete website redesigns, technical SEO audits, site speed optimization, Core Web Vitals improvements, and conversion rate optimization (CRO) to ensure maximum Google Search visibility and traffic."
+  },
+  {
+    "question": "What is your approach to app security and data privacy?",
+    "answer": "We follow rigorous security protocols including OWASP guidelines, encrypted data transmission, secure API architectures, and compliance standards such as GDPR, CCPA, and HIPAA to safeguard application user data."
+  }
+]

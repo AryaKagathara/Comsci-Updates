@@ -25,7 +25,7 @@ const Faqsection = ({ faqs, title = "Frequently Asked Questions: Process, Pricin
 							<div className="text_box fadeInUp">
 								{isFaqPage ? (
 									<>
-										<h1 style={{ fontSize: '2.5rem', fontWeight: 'bold', marginBottom: '1.5rem' }}>{title}</h1>
+										<h1 style={{ fontSize: '2.5rem', fontWeight: 'bold', marginBottom: '1.5rem', color: '#000000' }}>{title}</h1>
 										{text && <p>{text}</p>}
 									</>
 								) : (

@@ -11,7 +11,7 @@ export default function Books() {
         <div className="container">
           <div className="book-block">
             <div className="desktop-show">
-              <h1 style={{ fontSize: '2.2rem', fontWeight: 'bold', marginBottom: '1.5rem' }}>Get your hands on Free Expert Guides & eBooks!</h1>
+              <h1 style={{ fontSize: '2.2rem', fontWeight: 'bold', marginBottom: '1.5rem', color: '#000000' }}>Get your hands on Free Expert Guides & eBooks!</h1>
               <div className="text desktop-show">
                 <p className="p1">
                   <i>Dive into the exciting realm of design and development with Comsci Technologies. Our expertly crafted eBooks offer valuable insights into everything from logos and color schemes to typography, branding, web design, and product packaging. We’re here to help businesses create memorable digital experiences.</i>

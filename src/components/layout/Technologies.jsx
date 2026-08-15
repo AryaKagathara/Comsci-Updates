@@ -1,37 +1,21 @@
 import Image from "next/image";
 import ContentBox from "@/components/layout/ContentBox";
-import { useEffect, useState } from "react";
-
+import technologiesData from '../../files/technologies.json';
 
 const Technologies = () => {
-  const [technologies, setTechnologies] = useState([]);
-
-  useEffect(() => {
-    const fetchTechnologies = async () => {
-      try {
-        const response = await import('../../files/technologies.json');
-        setTechnologies(response.default);
-      } catch (error) {
-        console.error("Error fetching technologies:", error);
-      }
-    };
-
-    fetchTechnologies();
-  }, []);
-
   return (
     <div className="technologies">
       <div className="container">
         <div className="tech_section" data-scroll data-scroll-speed=".2">
           <div className="text_box fadeInUp">
             <ContentBox
-              title="We harness a carefully selected mix of both tried-and-true and innovative technologies."
-              text="Our toolkit includes PHP, Python, and JavaScript frameworks, along with top-notch mobile development tools and popular CMS/eCommerce platforms like Figma, Photoshop, HTML, CSS, JavaScript, WordPress, Laravel, Webflox, Django, and Shopify. This approach guarantees that we deliver digital products that are not only scalable but also perform exceptionally well."
+              title="Modern Tech Stack & Software Engineering Frameworks"
+              text="Our technical toolkit includes Next.js, React, Node.js, Python, Django, and PHP frameworks, alongside cross-platform mobile development tools and leading eCommerce platforms like Shopify and WordPress. This architecture guarantees fast, scalable, and secure digital products."
             />
           </div>
           <div className="technologie_images">
             <div className="row">
-              {technologies.map((tech, index) => (
+              {technologiesData.map((tech, index) => (
                 <div className="col-xl-3 col-6 col-md-6 col-lg-4" key={index}>
                   <div className="images_box">
                     <div className="wrapper_box">
@@ -40,7 +24,7 @@ const Technologies = () => {
                           src={tech.image}
                           alt={tech.name}
                           quality={100}
-                          width={100} // Adjust width/height as needed
+                          width={100}
                           height={100}
                         />
                       </div>

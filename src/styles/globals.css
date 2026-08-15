@@ -3238,8 +3238,9 @@ p {
   max-width: 636px;
 }
 
-.indus_wrap .indus_section .industries_imgtext .textbox .img_text h5 {
-  color: var(--primary-light-gray);
+.indus_wrap .indus_section .industries_imgtext .textbox .img_text h5,
+.indus_wrap .indus_section .industries_imgtext .textbox .img_text h3 {
+  color: var(--primary-black);
   font-weight: 500;
   line-height: 44px;
   margin-bottom: 6px;
@@ -3277,6 +3278,7 @@ p {
 }
 
 .indus_wrap .indus_section .industries_imgtext:hover .textbox .img_text h5,
+.indus_wrap .indus_section .industries_imgtext:hover .textbox .img_text h3,
 .indus_wrap .indus_section .industries_imgtext:hover .textbox .img_text strong,
 .indus_wrap .indus_section .industries_imgtext:hover .textbox .img_text span {
   color: var(--primary-white);
@@ -3531,6 +3533,7 @@ h3.quiz-title {
 }
 
 .book-block h4,
+.book-block h1,
 p {
   color: var(--primary-black);
 }
