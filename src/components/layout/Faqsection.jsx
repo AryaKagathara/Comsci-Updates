@@ -4,7 +4,7 @@ import Accordion from 'react-bootstrap/Accordion';
 // import faqsData from '../../files/faqs.json';
 
 // Accept props: faqs, title, text
-const Faqsection = ({ faqs, title = "Frequently Asked Questions: Process, Pricing & Tech", text = "" }) => {
+const Faqsection = ({ faqs, title = "Frequently Asked Questions: Process, Pricing & Tech", text = "", isFaqPage = false }) => {
 
 	// Ensure faqs is an array before mapping
 	const faqList = Array.isArray(faqs) ? faqs : [];
@@ -23,7 +23,14 @@ const Faqsection = ({ faqs, title = "Frequently Asked Questions: Process, Pricin
 						{/* Conditionally render the text box only if title or text is provided */}
 						{(title || text) && (
 							<div className="text_box fadeInUp">
-								<ContentBox title={title} text={text} />
+								{isFaqPage ? (
+									<>
+										<h1 style={{ fontSize: '2.5rem', fontWeight: 'bold', marginBottom: '1.5rem' }}>{title}</h1>
+										{text && <p>{text}</p>}
+									</>
+								) : (
+									<ContentBox title={title} text={text} />
+								)}
 							</div>
 						)}
 						<Accordion defaultActiveKey="0">

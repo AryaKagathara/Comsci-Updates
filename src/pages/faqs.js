@@ -115,8 +115,7 @@ export default function Faqs({ faqsData }) {
         />
       </Head>
       <Breadcrumb items={breadcrumbItems} />
-      {/* Pass faqsData to your component if it needs it for rendering */}
-      <Faqsection faqs={faqsData} />
+      <Faqsection faqs={faqsData} isFaqPage={true} />
     </>
   );
 }

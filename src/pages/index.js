@@ -80,7 +80,7 @@ export default function Home() {
         />
       </Head>
       <Banner />
-      <ServicesSection />
+      <ServicesSection isHome={true} />
       <Awards />
       <AwardType />
       <RendomLogo />

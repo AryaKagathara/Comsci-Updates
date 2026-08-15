@@ -8,7 +8,7 @@ const InnerBanner = ({banner}) => {
 		<>
 			<div className="innerbanner">
 				<div className="banner_img">
-					<Image src={bannerImage} alt="banner" quality={100} width={2000} height={2000}/>
+					<Image src={bannerImage} alt="banner" quality={100} width={2000} height={2000} priority />
 				</div>
 			</div>
 		</>

@@ -51,45 +51,16 @@ const parseDateToISO = (dateString) => {
 };
 
 export default function BlogDetail({ blog }) {
-    const router = useRouter();
-    const [breadcrumbItems, setBreadcrumbItems] = useState([]);
-
-    useEffect(() => {
-
-        if (!breadcrumbData || typeof breadcrumbData !== 'object') {
-            console.error("Breadcrumb data is missing or not an object.");
-            return;
+    const pageUrl = `${BASE_URL}/blog/${blog?.link}`;
+    const parentBreadcrumbs = breadcrumbData['/blog'] || breadcrumbData['/blogs'] || [];
+    const breadcrumbItems = [
+        ...parentBreadcrumbs,
+        {
+            label: blog?.subtitle || blog?.title || 'Blog Details',
+            name: blog?.subtitle || blog?.title || 'Blog Details',
+            href: `/blog/${blog?.link}`
         }
-
-        const pathSegments = router.pathname.split('/').filter(Boolean);
-
-        let parentPath = '/';
-        if (pathSegments.length > 1) {
-            parentPath = '/' + pathSegments.slice(0, -1).join('/');
-        }
-
-        const parentBreadcrumbs = breadcrumbData[parentPath] || breadcrumbData['/blogs'] || breadcrumbData['/'] || [];
-
-        let itemsCopy = JSON.parse(JSON.stringify(parentBreadcrumbs));
-
-        if (blog?.title && router.asPath) {
-            const currentBlogItem = {
-                label: blog.subtitle || blog.title,
-                name: blog.subtitle || blog.title,
-                href: router.asPath
-            };
-
-            if (!itemsCopy.find(item => item.href === router.asPath)) {
-                itemsCopy.push(currentBlogItem);
-            }
-        } else if (itemsCopy.length === 0 && blog?.title && router.asPath) {
-
-            itemsCopy = [{ label: blog.title, name: blog.title, href: router.asPath }];
-        }
-
-        setBreadcrumbItems(itemsCopy);
-
-    }, [router.pathname, router.asPath, blog?.title, blog?.subtitle, breadcrumbData]);
+    ];
 
     if (!blog) {
 
@@ -108,7 +79,7 @@ export default function BlogDetail({ blog }) {
         (typeof blog.keywords === 'string' && blog.keywords.length > 0 ? blog.keywords : '');
     const pageRobots = baseMetaData.robots || 'index, follow';
     const pageAuthorName = blog.author || baseMetaData.author || 'Comsci';
-    const pageUrl = `${BASE_URL}${router.asPath}`;
+    const pageUrlVar = pageUrl;
 
     const headMetaTags = [
         <title key="title">{pageTitle}</title>,

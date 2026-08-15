@@ -1,6 +1,5 @@
 import Link from "next/link";
 import BlogListSection from "@/components/layout/BlogListSection";
-import ContentBox from "@/components/layout/ContentBox";
 import PrimaryBtn from '@/components/layout/PrimaryBtn';
 
 const BlogpageSection = () => {
@@ -10,7 +9,7 @@ const BlogpageSection = () => {
 				<div className="container">
 					<div className="blog_section">
 						<div className="blogpage_wrapper">
-							<ContentBox title="Digital Trends, Tech Insights & Agency News" />
+							<h1 className="fadeInUp" style={{ fontSize: '2.5rem', fontWeight: '700', marginBottom: '1.5rem' }}>Digital Trends, Tech Insights & Agency News</h1>
 						</div>
 						{/* <div className="filter_btn">
 							<ul>

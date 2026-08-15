@@ -111,6 +111,10 @@ export default function Contact() {
         <link rel="preconnect" href="https://assets.calendly.com" />
       </Head>
       <Breadcrumb items={breadcrumbItems} />
+      <div className="container" style={{ marginTop: '3rem', textAlign: 'center' }}>
+        <h1 style={{ fontSize: '2.5rem', fontWeight: 'bold', color: '#111' }}>Contact Our Design & Engineering Experts</h1>
+        <p style={{ color: '#666', marginTop: '0.5rem' }}>Schedule a consultation call with our team to discuss your project requirements.</p>
+      </div>
       <div style={{ backgroundColor: '#ffffff', margin: '2rem 0' }}>
         <div
           className="calendly-inline-widget"

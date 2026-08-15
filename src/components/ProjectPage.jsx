@@ -1,8 +1,6 @@
 // 1. Import the JSON directly at the top
 import projectsData from '../files/projects.json';
 import ProjectListSection from "@/components/layout/ProjectListSection";
-import ContentBox from "@/components/layout/ContentBox";
-
 const ProjectPage = () => {
   // 2. Sort the data immediately (No useEffect or useState needed)
   // Ensure we sort a copy using [...projectsData] so we don't mutate the source
@@ -14,7 +12,7 @@ const ProjectPage = () => {
         <div className="container">
           <div className="project_section">
             <div className="project_title fadeInUp">
-              <ContentBox title="Browse our projects for a glimpse into our past work." />
+              <h1 style={{ fontSize: '2.5rem', fontWeight: 'bold', marginBottom: '1.5rem' }}>Browse our projects for a glimpse into our past work.</h1>
             </div>
             <div className="projectlist_section">
               <div className="row">

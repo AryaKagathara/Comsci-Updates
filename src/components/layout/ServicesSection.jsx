@@ -5,47 +5,19 @@ import world from "@/../public/images/globe.webp";
 import Nav from "react-bootstrap/Nav";
 import Tab from "react-bootstrap/Tab";
 import Accordion from 'react-bootstrap/Accordion';
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import PrimaryBtn from '@/components/layout/PrimaryBtn';
 import React from "react";
 
 
+import servicesData from '../../files/services.json';
+
 const ServicesSection = ({ isHome }) => {
-  const [services, setServices] = useState([]);
+  const loadedServices = servicesData.services;
+  const [services, setServices] = useState(loadedServices);
   // Change initial state to null or empty string
-  const [activeTab, setActiveTab] = useState('');
-  const [hasError, setHasError] = useState(false);
-  const [marqueeItems, setMarqueeItems] = useState([]);
-
-  useEffect(() => {
-    const fetchServicesData = async () => {
-      try {
-        const response = await import('../../files/services.json');
-        return response.default;
-      } catch (error) {
-        console.error("Error fetching services data:", error);
-        setHasError(true);
-        return null;
-      }
-    };
-
-    fetchServicesData().then(data => {
-      if (data) {
-        const loadedServices = isHome ? data.services.slice(0, 3) : data.services;
-        setMarqueeItems(data.marquee);
-        setServices(loadedServices);
-
-        // FIX: Set the active tab to the link of the first service in the list
-        if (loadedServices.length > 0) {
-          setActiveTab(loadedServices[0].link);
-        }
-      }
-    });
-  }, [isHome]);
-
-  if (hasError) {
-    return <p>Error loading services. Please try again later.</p>;
-  }
+  const [activeTab, setActiveTab] = useState(loadedServices[0]?.link || '');
+  const [marqueeItems, setMarqueeItems] = useState(servicesData.marquee || []);
 
   if (!services || services.length === 0) {
     return (
@@ -63,16 +35,29 @@ const ServicesSection = ({ isHome }) => {
       <div className="services">
         <div className="container">
           <div className="service_heading" data-scroll data-scroll-speed=".2">
-            <h2>
-              We engineer bespoke digital solutions from <span className="primary-text">web design to robust AI software</span> driving measurable results for industry leaders
-              <div className="globe">
-                w
-                <div className="world_img">
-                  <Image src={world} alt="world" />
+            {isHome ? (
+              <h2>
+                We engineer bespoke digital solutions from <span className="primary-text">web design to robust AI software</span> driving measurable results for industry leaders
+                <div className="globe">
+                  w
+                  <div className="world_img">
+                    <Image src={world} alt="world" />
+                  </div>
+                  rldwide.
                 </div>
-                rldwide.
-              </div>
-            </h2>
+              </h2>
+            ) : (
+              <h1>
+                We engineer bespoke digital solutions from <span className="primary-text">web design to robust AI software</span> driving measurable results for industry leaders
+                <div className="globe">
+                  w
+                  <div className="world_img">
+                    <Image src={world} alt="world" />
+                  </div>
+                  rldwide.
+                </div>
+              </h1>
+            )}
           </div>
 
           {/* desktop version */}
@@ -154,12 +139,6 @@ const ServicesSection = ({ isHome }) => {
               ))}
             </Accordion>
           </div>
-
-          {isHome && (
-            <div className="btn_wrap_block">
-              <PrimaryBtn name="See all" arrow="no" link="/services" />
-            </div>
-          )}
         </div>
 
         {/* ... (rest of the marquee code) */}

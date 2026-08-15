@@ -40,31 +40,16 @@ export async function getStaticProps({ params }) {
 
 const ServiceDetail = ({ service, industriesData }) => {
   const router = useRouter();
-  const [breadcrumbItems, setBreadcrumbItems] = useState([]);
-
-  const pageUrl = `${BASE_URL}${router.asPath}`;
-
-
-  useEffect(() => {
-    const pathSegments = router.pathname.split('/').filter(Boolean);
-    const parentPath = '/' + pathSegments.slice(0, -1).join('/');
-    const parentBreadcrumbs = breadcrumbData[parentPath];
-
-    if (parentBreadcrumbs && Array.isArray(parentBreadcrumbs)) {
-      const itemsCopy = JSON.parse(JSON.stringify(parentBreadcrumbs));
-      const currentServiceItem = {
-        label: service?.title || 'Service Details',
-        name: service?.title || 'Service Details',
-        href: router.asPath
-      };
-      itemsCopy.push(currentServiceItem);
-      setBreadcrumbItems(itemsCopy);
-    } else {
-      const homeItem = { label: "Home", name: "Home", href: "/" };
-      const serviceTypeItem = { label: service?.title || 'Service Details', name: service?.title || 'Service Details', href: router.asPath };
-      setBreadcrumbItems([homeItem, serviceTypeItem]);
+  const pageUrl = `${BASE_URL}/${service?.link}`;
+  const parentBreadcrumbs = breadcrumbData['/services'] || breadcrumbData['/'] || [];
+  const breadcrumbItems = [
+    ...parentBreadcrumbs,
+    {
+      label: service?.title || 'Service Details',
+      name: service?.title || 'Service Details',
+      href: `/${service?.link}`
     }
-  }, [router.pathname, router.asPath, service?.title]);
+  ];
 
 
   const fullImageUrl = service?.image ?

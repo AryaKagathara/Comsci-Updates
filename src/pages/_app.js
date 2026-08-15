@@ -6,12 +6,12 @@ import '@/styles/responsive.css';
 import '@/styles/fonts.css';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
-// import ModalSection from '@/components/layout/ModalSection';
 import { useEffect } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/dist/ScrollTrigger";
 import { useRouter } from 'next/router';
 import { motion, AnimatePresence } from 'framer-motion';
+import Script from 'next/script';
 // No need to import Script here unless used for OTHER third-party scripts
 
 gsap.registerPlugin(ScrollTrigger);
@@ -37,8 +37,18 @@ export default function App({ Component, pageProps }) {
 
   return (
     <>
-      {/* REMOVED Google Analytics Script Tags */}
-      {/* The GTM script in _document.js will handle loading analytics */}
+      <Script
+        src="https://www.googletagmanager.com/gtag/js?id=G-SK66D59Z07"
+        strategy="afterInteractive"
+      />
+      <Script id="google-analytics" strategy="afterInteractive">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-SK66D59Z07');
+        `}
+      </Script>
 
       <AnimatePresence mode='wait'>
         <motion.div key={router.pathname}> {/* Corrected motion.dev to motion.div */}

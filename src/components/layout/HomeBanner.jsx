@@ -9,10 +9,10 @@ const HomeBanner = () => {
 		<>
 			<div className="banner">
 				<div className="banner_bg_img">
-					<Image src={Banner} alt="Innovative web and mobile app interfaces - Comsci Design & Development Agency" quality={100} />
+					<Image src={Banner} alt="Innovative web and mobile app interfaces - Comsci Design & Development Agency" quality={100} priority />
 				</div>
 				<div className="mobile_banner_img">
-					<Image src={mobileBanner} alt="Innovative web and mobile app interfaces - Comsci Design & Development Agency" quality={100} />
+					<Image src={mobileBanner} alt="Innovative web and mobile app interfaces - Comsci Design & Development Agency" quality={100} priority />
 				</div>
 				<div className="container">
 					<div className="banner_textbox" data-scroll data-scroll-speed=".2">

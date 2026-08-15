@@ -30,47 +30,16 @@ export async function getStaticProps({ params }) {
 }
 
 export default function IndustryDetail({ industry }) {
-  const router = useRouter();
-  const [breadcrumbItems, setBreadcrumbItems] = useState([]);
-
-  useEffect(() => {
-
-    if (!breadcrumbData || typeof breadcrumbData !== 'object') {
-      console.error("Breadcrumb data is missing or not an object.");
-      return;
+  const pageUrl = `${BASE_URL}/industries/${industry?.id}`;
+  const parentBreadcrumbs = breadcrumbData['/industries'] || breadcrumbData['/'] || [];
+  const breadcrumbItems = [
+    ...parentBreadcrumbs,
+    {
+      label: industry?.title || 'Industry Details',
+      name: industry?.title || 'Industry Details',
+      href: `/industries/${industry?.id}`
     }
-
-    const pathSegments = router.pathname.split('/').filter(Boolean);
-
-    let parentPath = '/';
-    if (pathSegments.length > 1) {
-
-      parentPath = '/' + pathSegments.slice(0, -1).join('/');
-    }
-
-    const parentBreadcrumbs = breadcrumbData[parentPath] || breadcrumbData['/'] || [];
-
-    let itemsCopy = JSON.parse(JSON.stringify(parentBreadcrumbs));
-    if (industry?.title && router.asPath) {
-      const currentIndustryItem = {
-        label: industry.title,
-        name: industry.title,
-        href: router.asPath
-      };
-
-      if (!itemsCopy.find(item => item.href === router.asPath)) {
-        itemsCopy.push(currentIndustryItem);
-      }
-    } else if (itemsCopy.length === 0) {
-
-      if (industry?.title && router.asPath) {
-        itemsCopy = [{ label: industry.title, name: industry.title, href: router.asPath }];
-      }
-    }
-
-    setBreadcrumbItems(itemsCopy);
-
-  }, [router.pathname, router.asPath, industry?.title, breadcrumbData]);
+  ];
 
   if (!industry) {
 
@@ -90,7 +59,7 @@ export default function IndustryDetail({ industry }) {
 
   const pageRobots = baseMetaData.robots || 'index, follow';
   const pageAuthor = baseMetaData.author || 'Comsci';
-  const pageUrl = `${BASE_URL}${router.asPath}`;
+  const pageUrlVar = pageUrl;
 
   const headMetaTags = [
     <title key="title">{pageTitle}</title>,

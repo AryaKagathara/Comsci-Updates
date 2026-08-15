@@ -572,7 +572,8 @@ p {
   line-height: 1.3;
 }
 
-.service_heading h2 {
+.service_heading h2,
+.service_heading h1 {
   font-weight: 700;
   font-size: 72px;
 }

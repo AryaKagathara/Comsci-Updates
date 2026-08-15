@@ -2968,7 +2968,8 @@
 	}
 
 	.banner_textbox h1,
-	.service_heading h2 {
+	.service_heading h2,
+	.service_heading h1 {
 		font-size: 48px;
 	}
 

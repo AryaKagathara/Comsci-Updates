@@ -37,42 +37,15 @@ export async function getStaticProps({ params }) {
 }
 
 export default function ProjectDetail({ project }) {
-  const router = useRouter();
-  const [breadcrumbItems, setBreadcrumbItems] = useState([]);
-
-  useEffect(() => {
-    const pathSegments = router.pathname.split('/').filter(Boolean);
-    let parentPath = '';
-    if (pathSegments.length > 1) {
-      parentPath = '/' + pathSegments.slice(0, -1).join('/');
-    } else {
-      parentPath = '/';
+  const parentBreadcrumbs = breadcrumbData['/projects'] || breadcrumbData['/'] || [];
+  const breadcrumbItems = [
+    ...parentBreadcrumbs,
+    {
+      label: project?.title || 'Project Details',
+      name: project?.title || 'Project Details',
+      href: `/projects/${project?.id}`
     }
-
-    // Assuming breadcrumbData structure has paths like "/projects"
-    // Adjust this logic if your breadcrumb data source works differently
-    const parentBreadcrumbs = breadcrumbData[parentPath] || breadcrumbData[pathSegments[0]]; // Try /projects or just 'projects' key
-
-
-    if (parentBreadcrumbs && project?.title && router.asPath) {
-      const itemsCopy = JSON.parse(JSON.stringify(parentBreadcrumbs));
-      const currentProjectItem = {
-        label: project.title,
-        name: project.title, // Use title for schema name too
-        href: router.asPath
-      };
-      itemsCopy.push(currentProjectItem);
-      setBreadcrumbItems(itemsCopy);
-    } else {
-      // Fallback to a default or empty array if no match
-      const defaultItems = breadcrumbData['/'] || []; // Use root or empty if no root data
-      if (project?.title && router.asPath) {
-        setBreadcrumbItems([...defaultItems, { label: project.title, name: project.title, href: router.asPath }]);
-      } else {
-        setBreadcrumbItems(defaultItems);
-      }
-    }
-  }, [router.pathname, router.asPath, project?.title]);
+  ];
 
 
   if (!project) {
@@ -112,7 +85,7 @@ export default function ProjectDetail({ project }) {
       description: project.meta_description, // Use dedicated meta description for OG
       image: fullImageUrl,
       imageAlt: project.alt || `Showcase image for ${project.title}`, // Use project.alt if available
-      url: `${BASE_URL}${router.asPath}`, // Add URL tag for OG
+      url: `${BASE_URL}/projects/${project?.id}`, // Add URL tag for OG
       type: 'article', // Type article often fits project showcases with substantial content
     },
     // twitter tags - Use meta_title and meta_description from JSON
