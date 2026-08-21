@@ -79,8 +79,8 @@ export default function SocialMediaShowcase() {
 
 
     const customMeta = {
-        "title": "Social Media Design Portfolio: Engaging Creatives by Comsci Technologies",
-        "description": "Explore the vibrant portfolio of social media designs by Comsci Technologies. See our creative posts for brands across industries and discover how we boost engagement.",
+        "title": "Social Media Design Portfolio | Comsci Technologies",
+        "description": "Explore our portfolio of high-impact social media designs. See creative campaigns crafted by Comsci Technologies to boost engagement and brand recall.",
         "keywords": [
             "social media design portfolio", "digital marketing portfolio", "creative agency portfolio",
             "social media creative agency India", "engaging social media posts", "Comsci Technologies portfolio",

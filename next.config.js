@@ -116,12 +116,12 @@ const nextConfig = {
       },
       {
         source: '/service',
-        destination: '/services/',
+        destination: '/services',
         permanent: true,
       },
       {
         source: '/project',
-        destination: '/projects/',
+        destination: '/projects',
         permanent: true,
       },
       {
@@ -133,27 +133,27 @@ const nextConfig = {
       // --- BLOG REDIRECTS ---
       {
         source: '/blog/nihil-ipsa-veritatis-occaecati-facere-4',
-        destination: '/blogs/',
+        destination: '/blogs',
         permanent: true,
       },
       {
         source: '/blog/comsci-establishes-own-3d-department-with-new-services-in-3d-design-ar-vr-and-web3-metaverse-2-7',
-        destination: '/blogs/',
+        destination: '/blogs',
         permanent: true,
       },
       {
         source: '/blog/nihil-ipsa-veritatis-occaecati-facere-2',
-        destination: '/blogs/',
+        destination: '/blogs',
         permanent: true,
       },
       {
         source: '/blog/nihil-ipsa-veritatis-occaecati-facere',
-        destination: '/blogs/',
+        destination: '/blogs',
         permanent: true,
       },
       {
         source: '/project/blog',
-        destination: '/blogs/',
+        destination: '/blogs',
         permanent: true,
       },
     ];

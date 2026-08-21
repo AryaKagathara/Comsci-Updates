@@ -25,7 +25,7 @@ export default function About() {
 
   const customMeta = {
     title: "About Comsci | Design & Development Agency Story",
-    description: "Meet the team behind Comsci. We are a strategic design and software development agency empowering businesses in the USA, UK, Australia & Europe through innovation.",
+    description: "Meet the team behind Comsci. We are a strategic design and engineering agency delivering premium UI/UX, web apps, and AI solutions for global brands.",
     keywords: [
       "about comsci", "comsci technologies", "design and development agency", "web design agency", "mobile app development company", "branding agency", "tech company mission", "company values", "arya kagathara founder", "digital agency europe", "digital agency usa", "innovation in tech"
     ],
