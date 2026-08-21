@@ -12,7 +12,7 @@ import React from "react";
 
 import servicesData from '../../files/services.json';
 
-const ServicesSection = ({ isHome }) => {
+const ServicesSection = ({ isHome, isMainHeading = false }) => {
   const loadedServices = servicesData.services;
   const [services, setServices] = useState(loadedServices);
   // Change initial state to null or empty string
@@ -35,18 +35,7 @@ const ServicesSection = ({ isHome }) => {
       <div className="services">
         <div className="container">
           <div className="service_heading" data-scroll data-scroll-speed=".2">
-            {isHome ? (
-              <h2>
-                We engineer bespoke digital solutions from <span className="primary-text">web design to robust AI software</span> driving measurable results for industry leaders
-                <div className="globe">
-                  w
-                  <div className="world_img">
-                    <Image src={world} alt="world" />
-                  </div>
-                  rldwide.
-                </div>
-              </h2>
-            ) : (
+            {isMainHeading ? (
               <h1>
                 We engineer bespoke digital solutions from <span className="primary-text">web design to robust AI software</span> driving measurable results for industry leaders
                 <div className="globe">
@@ -57,6 +46,17 @@ const ServicesSection = ({ isHome }) => {
                   rldwide.
                 </div>
               </h1>
+            ) : (
+              <h2>
+                We engineer bespoke digital solutions from <span className="primary-text">web design to robust AI software</span> driving measurable results for industry leaders
+                <div className="globe">
+                  w
+                  <div className="world_img">
+                    <Image src={world} alt="world" />
+                  </div>
+                  rldwide.
+                </div>
+              </h2>
             )}
           </div>
 

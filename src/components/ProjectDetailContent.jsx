@@ -1,6 +1,3 @@
-import PrimaryBtn from '@/components/layout/PrimaryBtn';
-import Link from 'next/link';
-
 const ProjectDetailContent = ({ project }) => {
 
     if (!project) {
@@ -41,9 +38,6 @@ const ProjectDetailContent = ({ project }) => {
                                 </div>
                             ))}
                         </div>
-                    )}
-                    {project['external-link'] && (
-                        <Link href={project['external-link']} className='general-link'>Visit Project</Link>
                     )}
                 </div>
             </div>

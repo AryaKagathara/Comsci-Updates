@@ -30,14 +30,14 @@ export async function getStaticProps({ params }) {
 }
 
 export default function IndustryDetail({ industry }) {
-  const pageUrl = `${BASE_URL}/industries/${industry?.id}`;
+  const pageUrl = `${BASE_URL}/industries/${industry?.link}`;
   const parentBreadcrumbs = breadcrumbData['/industries'] || breadcrumbData['/'] || [];
   const breadcrumbItems = [
     ...parentBreadcrumbs,
     {
       label: industry?.title || 'Industry Details',
       name: industry?.title || 'Industry Details',
-      href: `/industries/${industry?.id}`
+      href: `/industries/${industry?.link}`
     }
   ];
 

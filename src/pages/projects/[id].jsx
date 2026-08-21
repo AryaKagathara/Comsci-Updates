@@ -43,7 +43,7 @@ export default function ProjectDetail({ project }) {
     {
       label: project?.title || 'Project Details',
       name: project?.title || 'Project Details',
-      href: `/projects/${project?.id}`
+      href: `/projects/${project?.link}`
     }
   ];
 
@@ -85,7 +85,7 @@ export default function ProjectDetail({ project }) {
       description: project.meta_description, // Use dedicated meta description for OG
       image: fullImageUrl,
       imageAlt: project.alt || `Showcase image for ${project.title}`, // Use project.alt if available
-      url: `${BASE_URL}/projects/${project?.id}`, // Add URL tag for OG
+      url: `${BASE_URL}/projects/${project?.link}`, // Add URL tag for OG
       type: 'article', // Type article often fits project showcases with substantial content
     },
     // twitter tags - Use meta_title and meta_description from JSON

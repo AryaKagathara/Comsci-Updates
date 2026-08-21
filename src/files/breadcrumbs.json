@@ -38,10 +38,6 @@
       { "name": "Home", "href": "/" },
       { "name": "Privacy Policy", "href": "/privacy" }
     ],
-    "/freebies": [
-      { "name": "Home", "href": "/" },
-      { "name": "Freebies", "href": "/freebies" }
-    ],
     "/blogs": [
       { "name": "Home", "href": "/" },
       { "name": "Blogs", "href": "/blogs" }

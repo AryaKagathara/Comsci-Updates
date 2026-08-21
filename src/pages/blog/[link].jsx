@@ -3,6 +3,7 @@ import Image from "next/image";
 import React, { useEffect, useState } from 'react';
 import { useRouter } from 'next/router';
 import Breadcrumb from '@/components/Breadcrumb';
+import BlogListSection from '@/components/layout/BlogListSection';
 
 import baseMetaData from '../../files/meta.json';
 
@@ -26,7 +27,9 @@ export async function getStaticProps({ params }) {
         return { notFound: true };
     }
 
-    return { props: { blog } };
+    const relatedBlogs = blogs.filter(b => b.link !== params.link).slice(0, 3);
+
+    return { props: { blog, relatedBlogs } };
 }
 
 const parseDateToISO = (dateString) => {
@@ -50,7 +53,7 @@ const parseDateToISO = (dateString) => {
     return null;
 };
 
-export default function BlogDetail({ blog }) {
+export default function BlogDetail({ blog, relatedBlogs }) {
     const pageUrl = `${BASE_URL}/blog/${blog?.link}`;
     const parentBreadcrumbs = breadcrumbData['/blog'] || breadcrumbData['/blogs'] || [];
     const breadcrumbItems = [
@@ -299,6 +302,22 @@ export default function BlogDetail({ blog }) {
                     </div>
                 </div>
             </div>
+
+            {/* Related Articles Section */}
+            {relatedBlogs && relatedBlogs.length > 0 && (
+                <div className="blog" style={{ paddingTop: '20px', paddingBottom: '60px' }}>
+                    <div className="container">
+                        <div className="blog_section">
+                            <div className="blogpage_wrapper" style={{ marginBottom: '30px' }}>
+                                <h2 style={{ fontSize: '2rem', fontWeight: '700' }}>Related Articles</h2>
+                            </div>
+                            <div className="bloglist_section">
+                                <BlogListSection blogs={relatedBlogs} />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            )}
         </>
     );
 }

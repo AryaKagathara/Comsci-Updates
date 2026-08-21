@@ -1,7 +1,10 @@
 import HomeBlogBox from "@/components/HomeBlogBox";
 import BlogListSection from "@/components/layout/BlogListSection";
+import blogsData from '../files/blogs.json';
 
 const BlogSection = () => {
+	const featuredBlogs = blogsData.slice(0, 3);
+
 	return (
 		<>
 			<div className="blog">
@@ -9,13 +12,13 @@ const BlogSection = () => {
 					<div className="blog_section">
 						<HomeBlogBox />
 						<div className="bloglist_section">
-							<BlogListSection />
+							<BlogListSection blogs={featuredBlogs} />
 						</div>
 					</div>
 				</div>
 			</div>
 		</>
-	)
-}
+	);
+};
 
 export default BlogSection;

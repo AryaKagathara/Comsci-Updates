@@ -31,6 +31,7 @@ export default function Privacy() {
       "digital privacy policy",
       "how comsci uses data"
     ],
+    robots: "index, follow",
     og: {
       title: "Comsci Technologies Privacy Policy",
       description: "Your privacy matters. Read our comprehensive privacy policy to understand our data practices and your rights.",
@@ -46,26 +47,20 @@ export default function Privacy() {
 
   const getMetaTags = (metaData, customMeta = {}) => {
     const mergedMeta = { ...metaData, ...customMeta };
-
-    if (mergedMeta.twitter) delete mergedMeta.twitter.card;
     if (customMeta.og) mergedMeta.og = { ...metaData.og, ...customMeta.og };
+    if (customMeta.twitter) mergedMeta.twitter = { ...metaData.twitter, ...customMeta.twitter };
 
     return Object.keys(mergedMeta).map((key) => {
       if (key === "title") return <title key={key}>{mergedMeta[key]}</title>;
-
-      if (key === "robots") return <meta key={key} name="robots" content={mergedMeta[key]} />;
-
-      if (key === "og") {
+      if (key === "og" || key === "twitter") {
         return Object.keys(mergedMeta[key]).map((property) => (
           <meta key={`${key}:${property}`} property={`${key}:${property}`} content={mergedMeta[key][property]} />
         ));
       }
-
       if (key === "keywords" && Array.isArray(mergedMeta[key])) {
         return <meta key={key} name={key} content={mergedMeta[key].join(', ')} />;
       }
-
-      if (key !== 'twitter' && key !== 'og' && key !== 'title' && key !== 'keywords' && typeof mergedMeta[key] === 'string') {
+      if (typeof mergedMeta[key] === 'string') {
         return <meta key={key} name={key} content={mergedMeta[key]} />;
       }
       return null;

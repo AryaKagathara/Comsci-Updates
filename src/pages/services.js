@@ -131,7 +131,7 @@ export default function ServicesPage({ servicesData }) {
       </Head>
       <Breadcrumb items={breadcrumbItems} />
       {/* Pass servicesData to your component that renders the list */}
-      <ServicesSection services={servicesData} />
+      <ServicesSection isMainHeading={true} services={servicesData} />
       <Technologies />
     </>
   );

@@ -54,10 +54,28 @@ const SocialMediaSlider = ({ posts, rtl = false, speed = 10000 }) => {
 };
 
 
-export default function SocialMediaShowcase() {
-    const [sliderRows, setSliderRows] = useState([]);
+const chunkArray = (array, numChunks) => {
+    if (!array || array.length === 0) return [];
+    const chunkSize = Math.ceil(array.length / numChunks);
+    const result = [];
+    for (let i = 0; i < array.length; i += chunkSize) {
+        result.push(array.slice(i, i + chunkSize));
+    }
+    return result;
+};
 
-    const pageUrl = `${BASE_URL}/portfolio/social-media-posts`;
+const initialPosts = allImageFiles.map((file, index) => ({
+    id: index + 1,
+    imageUrl: `/images/social/${file.replace(/ /g, '%20')}`,
+    alt: `Social media post for ${file.split('.')[0].replace(/-[0-9O]$/, '')}`
+}));
+
+const initialSliderRows = chunkArray(initialPosts, 4);
+
+export default function SocialMediaShowcase() {
+    const [sliderRows, setSliderRows] = useState(initialSliderRows);
+
+    const pageUrl = `${BASE_URL}/resources/social-media-posts`;
 
 
     const customMeta = {
@@ -132,44 +150,6 @@ export default function SocialMediaShowcase() {
 
     const finalSchema = [organizationSchema, websiteSchema, imageGallerySchema];
 
-
-    useEffect(() => {
-        const shuffleArray = (array) => {
-            let currentIndex = array.length, randomIndex;
-            while (currentIndex !== 0) {
-                randomIndex = Math.floor(Math.random() * currentIndex);
-                currentIndex--;
-                [array[currentIndex], array[randomIndex]] = [array[randomIndex], array[currentIndex]];
-            }
-            return array;
-        };
-
-        const allPosts = allImageFiles.map((file, index) => ({
-            id: index + 1,
-            imageUrl: `/images/social/${file.replace(/ /g, '%20')}`,
-            alt: `Social media post for ${file.split('.')[0].replace(/-[0-9O]$/, '')}`
-        }));
-
-        const shuffledPosts = shuffleArray(allPosts);
-
-        const chunkArray = (array, numChunks) => {
-            if (!array || array.length === 0) return [];
-            const chunkSize = Math.ceil(array.length / numChunks);
-            const result = [];
-            for (let i = 0; i < array.length; i += chunkSize) {
-                result.push(array.slice(i, i + chunkSize));
-            }
-            return result;
-        };
-
-        setSliderRows(chunkArray(shuffledPosts, 4));
-
-    }, []);
-
-    if (!sliderRows || sliderRows.length === 0) {
-        return null;
-    }
-
     return (
         <>
             <Head>
@@ -188,9 +168,9 @@ export default function SocialMediaShowcase() {
                 </div>
 
                 <div className="social-sliders-container">
-                    <SocialMediaSlider posts={sliderRows[0]} rtl={false} speed={12000} />
-                    <SocialMediaSlider posts={sliderRows[1]} rtl={true} speed={15000} />
-                    <SocialMediaSlider posts={sliderRows[2]} rtl={false} speed={10000} />
+                    {sliderRows[0] && <SocialMediaSlider posts={sliderRows[0]} rtl={false} speed={12000} />}
+                    {sliderRows[1] && <SocialMediaSlider posts={sliderRows[1]} rtl={true} speed={15000} />}
+                    {sliderRows[2] && <SocialMediaSlider posts={sliderRows[2]} rtl={false} speed={10000} />}
                     {sliderRows[3] && <SocialMediaSlider posts={sliderRows[3]} rtl={true} speed={13000} />}
                 </div>
             </div>
