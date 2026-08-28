@@ -47,7 +47,7 @@ const Header = () => {
 		<>
 			<div className="new_project_btn_wrapper"> {/* Added a wrapper */}
 				<div className="new_projectbtn">
-					<Link target="_blank" href={contactData.calendly}>New Project?</Link>
+					<Link target="_blank" href={contactData.cal || contactData.calendly}>New Project?</Link>
 				</div>
 			</div>
 			<header className={`header ${scrolling ? "scrolling" : ""}`}>

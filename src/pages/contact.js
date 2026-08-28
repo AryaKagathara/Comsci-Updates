@@ -1,10 +1,13 @@
 import Head from "next/head";
+import Link from "next/link";
 import { useRouter } from 'next/router';
-import Script from 'next/script';
+import { useEffect } from 'react';
+import Cal, { getCalApi } from "@calcom/embed-react";
 import Breadcrumb from '@/components/Breadcrumb';
 
 import baseMetaData from '../files/meta.json';
 import breadcrumbData from '../files/breadcrumbs.json';
+import contactData from '../files/contact.json';
 import { organizationSchema, websiteSchema, BASE_URL } from '../lib/commonSchema';
 
 export default function Contact() {
@@ -13,6 +16,13 @@ export default function Contact() {
   const breadcrumbItems = breadcrumbData[currentPath] || breadcrumbData['/'];
 
   const pageUrl = `${BASE_URL}${router.asPath}`;
+
+  useEffect(() => {
+    (async function () {
+      const cal = await getCalApi({ "namespace": "startnewproject" });
+      cal("ui", { "hideEventTypeDetails": false, "layout": "month_view" });
+    })();
+  }, []);
 
   const customMeta = {
     title: "Contact Us | Hire Web & App Developers",
@@ -70,8 +80,8 @@ export default function Contact() {
     "mainContentOfPage": {
       "@type": "WebPageElement",
       "name": "Scheduling Widget",
-      "description": "Use the embedded Calendly widget to schedule a meeting with us.",
-      "url": "https://calendly.com/aryakagathara/meeting"
+      "description": "Use the embedded Cal.com widget to schedule a meeting with us.",
+      "url": "https://cal.com/aryakagathara/startnewproject"
     },
   };
 
@@ -96,8 +106,6 @@ export default function Contact() {
     ...(breadcrumbSchema ? [breadcrumbSchema] : [])
   ];
 
-  const calendlyUrl = "https://calendly.com/aryakagathara/meeting?hide_gdpr_banner=1";
-
   return (
     <>
       <Head>
@@ -108,24 +116,35 @@ export default function Contact() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(finalSchema, null, 2) }}
           key="jsonld-schema"
         />
-        <link rel="preconnect" href="https://assets.calendly.com" />
       </Head>
       <Breadcrumb items={breadcrumbItems} />
       <div className="container" style={{ marginTop: '3rem', textAlign: 'center' }}>
-        <h1 style={{ fontSize: '2.5rem', fontWeight: 'bold', color: '#111' }}>Contact Our Design & Engineering Experts</h1>
+        <h1 style={{ fontSize: '2.5rem', fontWeight: 'bold', color: '#fff' }}>Contact Our Design & Engineering Experts</h1>
         <p style={{ color: '#666', marginTop: '0.5rem' }}>Schedule a consultation call with our team to discuss your project requirements.</p>
+        <div style={{ marginTop: '0.75rem', display: 'flex', justifyContent: 'center', alignItems: 'center', gap: '1.25rem', flexWrap: 'wrap' }}>
+          <Link
+            href={`mailto:${contactData.email}`}
+            style={{ color: 'var(--primary-orange, #F35423)', textDecoration: 'none', fontWeight: '500', fontSize: '1.05rem' }}
+          >
+            {contactData.email}
+          </Link>
+          <span style={{ color: '#555' }}>•</span>
+          <Link
+            href={`tel:${contactData.phone}`}
+            style={{ color: 'var(--primary-orange, #F35423)', textDecoration: 'none', fontWeight: '500', fontSize: '1.05rem' }}
+          >
+            {contactData.phone}
+          </Link>
+        </div>
       </div>
-      <div style={{ backgroundColor: '#ffffff', margin: '2rem 0' }}>
-        <div
-          className="calendly-inline-widget"
-          data-url={calendlyUrl}
-          style={{ minWidth: '320px', height: '700px' }}
-        ></div>
+      <div style={{ backgroundColor: '#ffffff', margin: '2rem 0', minHeight: '700px', paddingTop: "5rem" }}>
+        <Cal
+          namespace="startnewproject"
+          calLink="aryakagathara/startnewproject"
+          style={{ width: "100%", height: "100%", overflow: "scroll" }}
+          config={{ "layout": "month_view", "useSlotsViewOnSmallScreen": "true" }}
+        />
       </div>
-      <Script
-        src="https://assets.calendly.com/assets/external/widget.js"
-        strategy="lazyOnload"
-      />
     </>
   );
 }
