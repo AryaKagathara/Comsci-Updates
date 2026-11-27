@@ -12,7 +12,7 @@ const ProjectPage = () => {
         <div className="container">
           <div className="project_section">
             <div className="project_title fadeInUp">
-              <h1 style={{ fontSize: '2.5rem', fontWeight: 'bold', marginBottom: '1.5rem' }}>Browse our projects for a glimpse into our past work.</h1>
+              <h1 style={{ fontSize: '2.5rem', fontWeight: 'bold', marginBottom: '1.5rem' }}>Selected Work in Branding, UI/UX, Web &amp; AI Development</h1>
             </div>
             <div className="projectlist_section">
               <div className="row">

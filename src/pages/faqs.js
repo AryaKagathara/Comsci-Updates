@@ -19,19 +19,19 @@ export default function Faqs({ faqsData }) {
   const pageUrl = `${BASE_URL}${router.asPath}`;
 
   const customMeta = {
-    title: "FAQs | Development Process & Engagement Models",
-    description: "Have questions? Find clear answers about our pricing structure, agile development process, project timelines, and support packages.",
+    title: "Design & Development Agency FAQs | Comsci",
+    description: "Clear answers on how Comsci works: what to prepare before starting, our Follow-the-Sun process, timelines, WCAG accessibility, AI security, and IP ownership.",
     keywords: [
-      "comsci faqs", "frequently asked questions agency", "design agency faq", "development agency faq", "web design faq", "app development faq", "software development faq", "digital agency faq", "comsci process", "how does comsci work", "digital project questions", "comsci pricing"
+      "comsci faqs", "design agency faq", "web design agency faq", "saas development faq", "app development faq", "ai software faq", "wcag accessibility web design", "comsci process", "ip ownership software agency", "how to hire a web design agency"
     ],
     og: {
-      title: "Comsci FAQs: Design & Development Questions Answered",
-      description: "Find answers to frequently asked questions about Comsci Technologies and our web, app, and branding services.",
+      title: "Comsci Agency FAQ",
+      description: "Everything you need to know about partnering with Comsci on branding, UI/UX, web apps, mobile apps, and AI software.",
       url: pageUrl,
     },
     twitter: {
-      title: "Comsci FAQs: Design & Development Questions Answered",
-      description: "Find answers to frequently asked questions about Comsci Technologies and our web, app, and branding services.",
+      title: "Comsci Agency FAQ",
+      description: "Everything you need to know about partnering with Comsci on branding, UI/UX, web apps, mobile apps, and AI software.",
       url: pageUrl,
     },
     author: "Comsci - Arya Kagathara",

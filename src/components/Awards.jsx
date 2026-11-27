@@ -109,7 +109,7 @@ const Awards = () => {
               <Image src={Award4} alt="Abstract representation of excellence in UX design - Comsci award focus, Comsci design award trophy elements montage" ref={awardEl4} quality={100} />
             </div>
             <div className="award_text">
-              <h2>Recognized Excellence in Design & User Experience</h2>
+              <h2>Award Winning Excellence in Creative Design</h2>
             </div>
           </div>
         </div>

@@ -16,6 +16,7 @@ import IndustriesSection from "@/components/IndustriesSection";
 import Books from "@/components/layout/BooksSection";
 
 import baseMetaData from '../files/meta.json';
+import faqsData from '../files/faqs.json';
 
 import { organizationSchema, websiteSchema, BASE_URL } from '../lib/commonSchema';
 
@@ -95,9 +96,8 @@ export default function Home() {
       <Technologies />
       <ProjectSection />
       <IndustriesSection />
-      <Faqsection />
+      <Faqsection faqs={faqsData} />
       <BlogSection />
-      <Books />
     </>
   );
 }

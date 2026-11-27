@@ -28,10 +28,10 @@ const HomeBanner = () => {
 								<span>TRUSTED 5 STAR</span>
 							</div>
 						</div>
-						<h1 className="fadeInUp">Digital Design & Engineering Partner for High-Growth Global Startups</h1>
-						<h2 class="fadeInUp banner_sub_text">We bridge the gap between Indian engineering efficiency and Western design sensibilities. Our studio specializes in building investor-ready products for founders in the USA, UK, Australia, and Europe, delivering Silicon-Valley-grade UI/UX, SaaS, and AI software that scales.</h2>
+						<h1 className="fadeInUp">Creative Digital Design &amp; Development Agency, Built for Global Scale.</h1>
+						<h2 className="fadeInUp banner_sub_text">Comsci is a 5-star design and Development studio partnering with ambitious startups and enterprises across the USA, UK, Europe, and Australia, bringing strategy, bespoke UI/UX, brand identity, and full-stack AI software together to build distinctive digital experiences that convert.</h2>
 						<div className='fadeInUp learn_btn_2'>
-							<Link href="/services">Explore Our Services</Link>
+							<Link href="/services">Explore Our Capabilities</Link>
 						</div>
 					</div>
 				</div>

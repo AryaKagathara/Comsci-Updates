@@ -4,12 +4,12 @@ export const organizationSchema = {
   "@context": "https://schema.org",
   "@type": ["ProfessionalService", "Organization"],
   "@id": `${BASE_URL}/#organization`,
-  "name": "Comsci Technologies",
-  "legalName": "Comsci Technologies LLP",
+  "name": "Comsci",
+  "legalName": "Comsci LLP",
   "url": BASE_URL,
   "logo": `${BASE_URL}/images/logo.svg`,
   "image": `${BASE_URL}/images/social-share-og/Facebook.webp`,
-  "description": "Comsci Technologies is a premier global UI/UX design, custom web development, mobile app engineering, branding, and artificial intelligence solutions agency serving clients in the USA, UK, Europe, Australia, and worldwide.",
+  "description": "Comsci is a 5-star digital design and software Development agency specializing in bespoke brand identity, mobile-first UI/UX, scalable SaaS web development, mobile apps, technical SEO, and AI software for clients in the USA, UK, Europe, Australia, and beyond.",
   "email": "hello@comsci.tech",
   "telephone": "+91 96873 79447",
   "priceRange": "$$$",
@@ -27,7 +27,7 @@ export const organizationSchema = {
     "UI/UX Design",
     "Custom Web Development",
     "Mobile Application Development",
-    "SaaS Engineering",
+    "SaaS Development",
     "Artificial Intelligence Solutions",
     "Branding & Identity",
     "Search Engine Optimization"
@@ -55,7 +55,7 @@ export const websiteSchema = {
   "@type": "WebSite",
   "@id": `${BASE_URL}/#website`,
   "url": BASE_URL,
-  "name": "Comsci Technologies",
+  "name": "Comsci",
   "publisher": {
     "@id": `${BASE_URL}/#organization`
   },

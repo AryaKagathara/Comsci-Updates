@@ -10,17 +10,17 @@ const JobpositionSection = () => {
 				<div className="container">
 					<div className="jobposition_section">
 						<div className="text_box fadeInUp">
-							<h1 style={{ fontSize: '2.5rem', fontWeight: 'bold', marginBottom: '1.5rem' }}>Join the Team: Design & Development Careers</h1>
+							<h1 style={{ fontSize: '2.5rem', fontWeight: 'bold', marginBottom: '1.5rem' }}>Careers at Comsci: Craft Work That Endures</h1>
 							<div className="connect_box">
-								<ContentBox text="We’re on the lookout for people who want to create. We build actionable plans, innovative experiences and use our creative talent to execute a bold vision on time, on budget and on point. If this sounds like something that’s up your alley, have a look-see at your potential dream job. Don't see the position you’re looking for? Get in touch anyway." />
-								<Link href={`mailto:${contactData.email}?subject=JOB - Interested to join Comsci`}>Send your resume</Link>
+								<ContentBox text="We’re always looking for curious designers, full-stack engineers, and creative problem-solvers who care deeply about clarity, craftsmanship, and measurable impact. If you thrive in a collaborative studio shipping bespoke work for global brands, even if your ideal role isn’t listed, we’d love to hear from you." />
+								<Link href={`mailto:${contactData.email}?subject=JOB - Interested to join Comsci`}>Send Your Portfolio &amp; Resume</Link>
 							</div>
 						</div>
 						<div className="text_box fadeInUp">
-							<h3>Interns :)</h3>
+							<h3>Internships &amp; Emerging Talent</h3>
 							<div className="connect_box">
-								<ContentBox text="Have a creative mind and a dedicated spirit? Our door is always open for interns who are eager to learn, contribute, and grow. If you're passionate about building innovative experiences from the ground up, we'd love to see your resume." />
-								<Link href={`mailto:${contactData.email}?subject=INTERN - Interested to join Comsci`}>Send your interesting resume</Link>
+								<ContentBox text="Have a sharp creative mind and a drive to build real-world digital products? Our doors are open for design and Development interns eager to learn alongside senior mentors, contribute to live global projects, and grow fast." />
+								<Link href={`mailto:${contactData.email}?subject=INTERN - Interested to join Comsci`}>Apply for an Internship</Link>
 							</div>
 						</div>
 						{/* <Accordion defaultActiveKey="0">

@@ -1,10 +1,10 @@
 import Image from "next/image";
 import InnerImg from "@/../public/images/innerbanner-img.webp";
 
-const InnerBanner = ({banner}) => {
+const InnerBanner = ({ banner }) => {
 
 	const bannerImage = banner?.image_full || InnerImg;
-	const altText = banner?.title ? `${banner.title} Banner - Comsci Technologies` : "Comsci Digital Agency Inner Banner";
+	const altText = banner?.title ? `${banner.title} Banner - Comsci` : "Comsci Digital Agency Inner Banner";
 	return (
 		<>
 			<div className="innerbanner">

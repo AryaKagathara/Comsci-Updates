@@ -24,19 +24,19 @@ export default function About() {
   const pageUrl = `${BASE_URL}${router.asPath}`;
 
   const customMeta = {
-    title: "About Comsci | Design & Development Agency Story",
-    description: "Meet the team behind Comsci. We are a strategic design and engineering agency delivering premium UI/UX, web apps, and AI solutions for global brands.",
+    title: "About Comsci | Digital Design & Development Agency",
+    description: "Meet the team behind Comsci. We partner with startups and enterprises across the USA, UK, Europe, and Australia to deliver bespoke branding, UI/UX, web apps, and AI software.",
     keywords: [
-      "about comsci", "comsci technologies", "design and development agency", "web design agency", "mobile app development company", "branding agency", "tech company mission", "company values", "arya kagathara founder", "digital agency europe", "digital agency usa", "innovation in tech"
+      "about comsci", "Comsci", "digital design agency", "web design and development agency", "mobile app development company", "branding agency", "tech company mission", "company philosophy", "arya kagathara founder", "digital agency europe", "digital agency usa", "innovation in tech"
     ],
     og: {
-      title: "About Comsci - Design & Development Agency",
-      description: "Learn the story behind Comsci, our mission, and values. A global design & development partner.",
+      title: "About Comsci | Digital Design & Development Agency",
+      description: "Discover our philosophy, defined process, and the multidisciplinary team building distinctive brands and digital products worldwide.",
       url: pageUrl,
     },
     twitter: {
-      title: "About Comsci - Design & Development Agency",
-      description: "Learn the story behind Comsci, our mission, and values. A global design & development partner.",
+      title: "About Comsci | Digital Design & Development Agency",
+      description: "Discover our philosophy, defined process, and the multidisciplinary team building distinctive brands and digital products worldwide.",
       url: pageUrl,
     },
     author: "Comsci - Arya Kagathara",

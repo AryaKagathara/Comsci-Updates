@@ -47,7 +47,7 @@ const StrategySection = () => {
 						<div className="row">
 							<div className="col-lg-5">
 								<div className="text_section fadeInUp">
-									<h2>Our Strategic 'Follow-the-Sun' Workflow</h2>
+									<h2>Our Defined &lsquo;Follow-the-Sun&rsquo; Process</h2>
 								</div>
 							</div>
 							<div className="col-lg-6 offset-lg-1">
@@ -58,8 +58,8 @@ const StrategySection = () => {
 												<Image src={StrategyImg1} alt="Comsci digital strategy planning icon" quality={100} />
 											</div>
 											<div className="content_box">
-												<span>Discovery</span>
-												<p>Region-specific market and competitor audit.</p>
+												<span>1. Discovery &amp; Creative Brief</span>
+												<p>Stakeholder alignment, audience research, and competitive market audit to define goals, KPIs, and product scope.</p>
 											</div>
 										</div>
 										<div className="image_content">
@@ -67,8 +67,8 @@ const StrategySection = () => {
 												<Image src={StrategyImg2} alt="Comsci creative UX/UI design icon" quality={100} />
 											</div>
 											<div className="content_box">
-												<span>Creative Design</span>
-												<p>Senior Figma prototyping for Tier-1 aesthetics.</p>
+												<span>2. Art Direction &amp; UI/UX Design</span>
+												<p>User flows, wireframes, and clickable Figma prototypes crafted with bespoke visual systems and mobile-first precision.</p>
 											</div>
 										</div>
 										<div className="image_content">
@@ -76,8 +76,8 @@ const StrategySection = () => {
 												<Image src={StrategyImg3} alt="Comsci agile development process icon" quality={100} />
 											</div>
 											<div className="content_box">
-												<span>Engineering</span>
-												<p>Full-stack development with zero technical debt.</p>
+												<span>3. Full-Stack &amp; AI Development</span>
+												<p>Scalable frontend, backend, mobile, and AI architecture built in Agile sprints with clean code and zero technical debt.</p>
 											</div>
 										</div>
 										<div className="image_content">
@@ -85,8 +85,8 @@ const StrategySection = () => {
 												<Image src={StrategyImg4} alt="Comsci QA testing symbol" quality={100} />
 											</div>
 											<div className="content_box">
-												<span>Quality & Compliance</span>
-												<p>Stress testing for GDPR/PIPEDA and cross-browser audits.</p>
+												<span>4. QA, Accessibility &amp; Compliance</span>
+												<p>Cross-browser testing, WCAG accessibility checks, Core Web Vitals tuning, and GDPR/HIPAA/PIPEDA security validation.</p>
 											</div>
 										</div>
 										<div className="image_content">
@@ -94,8 +94,8 @@ const StrategySection = () => {
 												<Image src={StrategyImg5} alt="Comsci project delivery checklist icon" quality={100} />
 											</div>
 											<div className="content_box">
-												<span>Launch & Delivery</span>
-												<p>Ongoing optimization for sustained results.</p>
+												<span>5. Launch, Training &amp; Optimization</span>
+												<p>Seamless CI/CD deployment, team walkthroughs, analytics tracking, and post-launch optimization for sustained ROI.</p>
 											</div>
 											<div className="timeline-line">
 												<div className="line-default"></div>

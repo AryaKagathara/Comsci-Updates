@@ -2,663 +2,635 @@
   {
     "id": 1,
     "title": "Healthcare",
-    "description": "Revolutionizing patient care with innovative digital solutions for telehealth, remote monitoring, data analytics, and EHR integration.",
-    "meta_title": "Healthcare IT Solutions | MedTech & Telehealth Apps",
-    "meta_description": "Secure, HIPAA-compliant digital solutions. We build telehealth apps, patient management systems, and medical software for modern providers.",
+    "description": "HIPAA-aligned digital products, telehealth platforms, remote patient monitoring, and intuitive medical web experiences.",
+    "meta_title": "Healthcare Branding, Web Design & MedTech Software | Comsci",
+    "meta_description": "Compliant, human-centered healthcare digital solutions. We craft medical branding, telehealth apps, patient portals, and AI-assisted diagnostics for modern providers.",
     "image": "/images/industries/Healthcare-Small.webp",
     "fullImage": "/images/industries/Healthcare-Full.webp",
     "alt": "Full width banner illustrating digital innovation in the healthcare sector",
     "link": "healthcare",
     "keywords": [
-      "healthcare",
-      "telehealth",
+      "healthcare branding",
+      "telehealth software",
       "remote patient monitoring",
-      "data analytics",
+      "medical web design",
       "EHR integration",
       "digital health",
       "patient care",
-      "clinical outcomes"
+      "HIPAA compliant apps"
     ],
     "content": [
       {
         "tag": "h1",
-        "content": "Healthcare Software Solutions & Medical App Development"
+        "content": "Healthcare Branding, Web Design &amp; Medical App Development"
       },
       {
         "tag": "p",
-        "content": "The healthcare industry is rapidly evolving, driven by advancements in technology and a growing need for accessible, efficient, and patient-centered care.  We empower healthcare providers, payers, and patients with cutting-edge digital solutions that address critical challenges and improve overall health outcomes."
+        "content": "In healthcare, trust, clarity, and accessibility are everything. Whether you are building a telehealth platform, launching a medical device brand, or modernizing patient workflows, Comsci partners with healthcare organizations to deliver compliant, intuitive digital experiences that elevate patient care and clinical efficiency."
       },
       {
         "tag": "h2",
-        "content": "Our Core Healthcare Solutions:"
+        "content": "Our Core Healthcare Capabilities:"
       },
       {
         "tag": "ul",
         "content": [
           {
             "tag": "li",
-            "content": "<strong>Telehealth and Remote Patient Monitoring (RPM):</strong> Our secure and HIPAA-compliant telehealth platform enables virtual consultations, remote diagnosis, and continuous monitoring of patient vital signs. This empowers patients to manage their health from the comfort of their homes, while providing clinicians with real-time data for proactive interventions."
+            "content": "<strong>Telehealth &amp; Remote Patient Monitoring (RPM):</strong> Secure, HIPAA-aligned telehealth platforms enabling virtual consultations, remote diagnostics, and continuous vital-sign tracking with clear, accessible patient interfaces."
           },
           {
             "tag": "li",
-            "content": "<strong>Data Analytics and Predictive Modeling:</strong> We leverage advanced analytics and machine learning to extract actionable insights from complex healthcare data. Our predictive models help identify at-risk patients, optimize resource allocation, and improve clinical decision-making, leading to better patient outcomes and reduced costs."
+            "content": "<strong>Clinical Analytics &amp; Predictive Modeling:</strong> Machine learning and analytics workflows that surface actionable patient insights, support earlier interventions, and streamline care coordination."
           },
           {
             "tag": "li",
-            "content": "<strong>Electronic Health Records (EHR) Integration:</strong> Our solutions seamlessly integrate with existing EHR systems, ensuring streamlined data exchange and interoperability. This facilitates efficient care coordination, reduces administrative burdens, and improves the accuracy and completeness of patient information."
+            "content": "<strong>Electronic Health Records (EHR) Integration:</strong> Interoperable API architectures that connect smoothly with existing EHR systems to reduce administrative friction and keep clinical records accurate."
           },
           {
             "tag": "li",
-            "content": "<strong>AI-Powered Diagnostics:</strong>  Our AI algorithms assist in the analysis of medical images and data, aiding in early disease detection and diagnosis. This supports clinicians in making more informed decisions and providing timely interventions."
+            "content": "<strong>AI-Assisted Diagnostics &amp; Mobile Health:</strong> Contactless biometric scanning and intelligent diagnostic support built for real-world clinical and home-care environments."
           }
         ]
       },
       {
         "tag": "h2",
-        "content": "Benefits for Patients and Providers:"
+        "content": "Impact for Patients and Care Teams:"
       },
       {
         "tag": "ul",
         "content": [
           {
             "tag": "li",
-            "content": "<strong>Enhanced Patient Engagement and Satisfaction:</strong> Increased access to care, personalized treatment plans, and convenient communication tools empower patients to actively participate in their health journey."
+            "content": "<strong>Accessible, Patient-Centered Experiences:</strong> WCAG-conscious interfaces and clear patient portals that make scheduling, care plans, and virtual visits effortless."
           },
           {
             "tag": "li",
-            "content": "<strong>Improved Clinical Outcomes:</strong> Proactive monitoring, early interventions, and data-driven insights lead to better disease management, reduced hospital readmissions, and improved patient outcomes."
+            "content": "<strong>Stronger Clinical Outcomes:</strong> Proactive monitoring and real-time clinical visibility that support faster, better-informed care decisions."
           },
           {
             "tag": "li",
-            "content": "<strong>Increased Efficiency and Cost Savings:</strong> Streamlined workflows, automated tasks, and optimized resource allocation reduce administrative burdens and operational costs."
+            "content": "<strong>Operational Efficiency:</strong> Automated intake, unified records, and scalable cloud architecture that reduce manual overhead."
           }
         ]
       },
       {
         "tag": "p",
-        "content": "Partner with us to transform your healthcare organization and deliver exceptional patient care in the digital age. Contact us today to learn more."
+        "content": "Partner with Comsci to build trustworthy, high-performing healthcare software and brand experiences. Schedule a discovery call with our team today."
       }
     ]
   },
   {
     "id": 2,
     "title": "Web3",
-    "description": "Building the decentralized future with blockchain technology, specializing in smart contracts, dApps, and decentralized infrastructure.",
-    "meta_title": "Web3 & Blockchain Development Agency | Comsci",
-    "meta_description": "Step into the decentralized future. We specialize in Smart Contracts, dApp development, DeFi platforms, and Web3 integration.",
+    "description": "Distinctive Web3 branding, intuitive dApp UI/UX, smart contract architecture, and decentralized product Development.",
+    "meta_title": "Web3 Branding, UI/UX & Blockchain Development Agency | Comsci",
+    "meta_description": "Comsci delivers Web3 brand identity, intuitive dApp UI/UX, smart contracts, and decentralized infrastructure that translate complex blockchain tech into credible products.",
     "image": "/images/industries/Web3-Small.webp",
     "fullImage": "/images/industries/Web3-Full.webp",
     "alt": "Image representing Comsci's Web3 and Blockchain development services",
     "link": "web3",
     "keywords": [
-      "Web3",
-      "blockchain",
+      "Web3 branding",
+      "blockchain development",
       "smart contracts",
-      "dApps",
-      "decentralized",
-      "cryptocurrency",
-      "NFT",
-      "metaverse",
-      "DeFi",
+      "dApp UI UX",
+      "decentralized infrastructure",
+      "DeFi platforms",
+      "NFT marketplace",
       "DAO"
     ],
     "content": [
       {
         "tag": "h1",
-        "content": "Web3 Development: Blockchain, NFT & DeFi Solutions"
+        "content": "Web3 Branding, UI/UX &amp; Blockchain Product Development"
       },
       {
         "tag": "p",
-        "content": "Web3 represents a paradigm shift in how we interact with the internet, moving from centralized platforms to decentralized, user-owned networks. We are at the forefront of this revolution, building innovative solutions that leverage blockchain technology to empower businesses and individuals."
+        "content": "Emerging Web3 platforms face a dual challenge: proving technical credibility while making decentralized workflows intuitive for everyday users. Comsci pairs strategic brand identity and sleek UI/UX with resilient smart contract and dApp Development, helping blockchain startups and protocol teams build trust and drive adoption globally."
       },
       {
         "tag": "h2",
-        "content": "Our Web3 Expertise:"
+        "content": "Our Web3 Capabilities:"
       },
       {
         "tag": "ul",
         "content": [
           {
             "tag": "li",
-            "content": "<strong>Smart Contract Development:</strong> We design and develop secure, auditable, and efficient smart contracts for a wide range of use cases, including DeFi, NFTs, and DAOs. Our expertise covers Solidity, Rust, and other leading blockchain programming languages."
+            "content": "<strong>Web3 Brand Identity &amp; High-Impact Websites:</strong> Clear positioning, visual systems, and interactive web experiences that simplify complex protocol mechanics for investors, developers, and users."
           },
           {
             "tag": "li",
-            "content": "<strong>Decentralized Application (dApp) Development:</strong> We build user-friendly and scalable dApps that leverage the benefits of blockchain technology, such as transparency, security, and immutability.  Our dApp development services cover front-end, back-end, and smart contract integration."
+            "content": "<strong>Smart Contract Development:</strong> Secure, auditable smart contracts written in Solidity and Rust for DeFi protocols, tokenization, NFTs, and DAOs."
           },
           {
             "tag": "li",
-            "content": "<strong>Decentralized Infrastructure:</strong>  We provide solutions for deploying and managing decentralized infrastructure, including node operation, blockchain network management, and interoperability solutions. This ensures the reliability and scalability of your Web3 projects."
+            "content": "<strong>Intuitive dApp Design &amp; Full-Stack Development:</strong> Seamless wallet onboarding, transparent transaction states, and responsive frontend/backend dApp architecture."
           },
           {
             "tag": "li",
-            "content": "<strong>NFT Marketplace Development:</strong> We create custom NFT marketplaces for buying, selling, and trading digital assets.  Our solutions incorporate features like token minting, auction mechanisms, and royalty management."
-          },
-          {
-            "tag": "li",
-            "content": "<strong>Metaverse Development:</strong> We are building immersive and interactive metaverse experiences that leverage blockchain for digital ownership, virtual economies, and decentralized governance."
+            "content": "<strong>Decentralized Infrastructure &amp; Marketplaces:</strong> Scalable node operations, cross-chain interoperability, and custom NFT marketplaces with minting and royalty tooling."
           }
         ]
       },
       {
         "tag": "h2",
-        "content": "Benefits of Our Web3 Solutions:"
+        "content": "Why Web3 Teams Partner with Comsci:"
       },
       {
         "tag": "ul",
         "content": [
           {
             "tag": "li",
-            "content": "<strong>Enhanced Security and Transparency:</strong> Blockchain's inherent security features protect against fraud and ensure transparent transactions, building trust and accountability."
+            "content": "<strong>Clarity Over Jargon:</strong> We translate complex decentralized architecture into clean interfaces and persuasive product storytelling."
           },
           {
             "tag": "li",
-            "content": "<strong>Increased Efficiency and Automation:</strong> Smart contracts automate processes, reducing manual intervention and improving operational efficiency."
+            "content": "<strong>Security-First Execution:</strong> Rigorous code reviews, defensive contract patterns, and transparent testing across every milestone."
           },
           {
             "tag": "li",
-            "content": "<strong>New Revenue Streams and Business Models:</strong> Web3 technologies enable innovative business models, such as tokenized assets, decentralized marketplaces, and community-owned platforms."
+            "content": "<strong>End-to-End Delivery:</strong> Brand identity, Figma prototyping, frontend dApp UI, and smart contract deployment under one roof."
           }
         ]
       },
       {
         "tag": "p",
-        "content": "Embrace the future of the internet with our Web3 solutions. Contact us today to explore how we can help you build decentralized applications and leverage the power of blockchain technology."
+        "content": "Ready to elevate your Web3 brand and product experience? Connect with our team to discuss your roadmap."
       }
     ]
   },
   {
     "id": 3,
     "title": "Real Estate",
-    "description": "Revolutionizing the real estate market with blockchain technology, tokenization, and fractional ownership.",
-    "meta_title": "Real Estate Website Design & PropTech Development",
-    "meta_description": "Boost property sales with custom real estate websites. We build IDX-integrated platforms, CRM tools, and virtual tour experiences for agents.",
+    "description": "High-converting real estate websites, property portals, luxury development branding, and PropTech tokenization platforms.",
+    "meta_title": "Real Estate Branding, Website Design & PropTech Development | Comsci",
+    "meta_description": "Elevate your properties with bespoke real estate branding, responsive property search portals, and modern PropTech platforms built for developers, funds, and brokerages.",
     "image": "/images/industries/RealEstate-Small.webp",
     "fullImage": "/images/industries/RealEstate-Full.webp",
-    "alt": "Image representing Comsci Technologies' solutions for Real Estate",
+    "alt": "Image representing Comsci' solutions for Real Estate",
     "link": "real-estate",
     "keywords": [
-      "real estate",
-      "blockchain",
-      "tokenization",
-      "fractional ownership",
-      "property investment",
+      "real estate web design",
+      "luxury real estate branding",
+      "proptech development",
+      "property portal",
+      "real estate tokenization",
       "smart contracts",
-      "real estate transactions",
-      "property management"
+      "property management software"
     ],
     "content": [
       {
         "tag": "h1",
-        "content": "Real Estate Web Design & Property Tech Solutions"
+        "content": "Real Estate Branding, Web Design &amp; PropTech Solutions"
       },
       {
         "tag": "p",
-        "content": "The real estate industry is ripe for disruption, and blockchain technology is poised to revolutionize how properties are bought, sold, and managed. We provide innovative solutions that leverage the power of blockchain to streamline processes, increase transparency, and unlock new opportunities in the real estate market."
+        "content": "In real estate, your digital presence is often the first showing. Whether you are branding a residential development, equipping a commercial portfolio, or Development a modern PropTech platform, Comsci creates captivating websites and scalable software that inspire buyer confidence, simplify property discovery, and drive qualified inquiries."
       },
       {
         "tag": "h2",
-        "content": "Our Real Estate Solutions:"
+        "content": "Our Real Estate &amp; PropTech Solutions:"
       },
       {
         "tag": "ul",
         "content": [
           {
             "tag": "li",
-            "content": "<strong>Tokenization of Real Estate Assets:</strong> We enable fractional ownership of real estate assets by tokenizing them on the blockchain. This allows for greater liquidity, accessibility, and diversification for investors."
+            "content": "<strong>Bespoke Property &amp; Development Websites:</strong> Mobile-first, visually striking websites featuring interactive floor plans, high-resolution galleries, and intuitive search tailored for buyers, tenants, and investors."
           },
           {
             "tag": "li",
-            "content": "<strong>Smart Contract-Based Transactions:</strong>  Automating real estate transactions with smart contracts eliminates intermediaries, reduces costs, and ensures secure and transparent property transfers."
+            "content": "<strong>Asset Tokenization &amp; Fractional Ownership:</strong> Blockchain-powered real estate tokenization enabling broader investor access, liquidity, and transparent portfolio tracking."
           },
           {
             "tag": "li",
-            "content": "<strong>Decentralized Property Management:</strong> We leverage blockchain to create efficient and transparent property management systems, streamlining processes suchs as rent collection, maintenance requests, and record keeping."
+            "content": "<strong>Smart Contract Transaction Workflows:</strong> Automated escrow and property transfer workflows that reduce intermediary friction and strengthen auditability."
           },
           {
             "tag": "li",
-            "content": "<strong>Real Estate NFTs:</strong> We facilitate the creation and management of NFTs representing ownership of real estate or fractional shares, enabling new forms of property ownership and trading."
+            "content": "<strong>Modern Property Management Portals:</strong> Streamlined dashboards for rent collection, maintenance workflows, tenant onboarding, and real-time portfolio analytics."
           }
         ]
       },
       {
         "tag": "h2",
-        "content": "Benefits of Our Solutions:"
+        "content": "Results for Developers, Funds &amp; Brokerages:"
       },
       {
         "tag": "ul",
         "content": [
           {
             "tag": "li",
-            "content": "<strong>Increased Liquidity and Accessibility:</strong> Fractional ownership through tokenization opens up real estate investment to a wider range of investors."
+            "content": "<strong>Elevated Brand Prestige:</strong> Cohesive typography, art direction, and collateral that match the caliber of your properties."
           },
           {
             "tag": "li",
-            "content": "<strong>Reduced Costs and Faster Transactions:</strong> Automation through smart contracts streamlines the buying and selling process, reducing transaction times and associated costs."
+            "content": "<strong>Faster Buyer &amp; Investor Journeys:</strong> Intuitive navigation and high-speed search experiences across desktop and mobile."
           },
           {
             "tag": "li",
-            "content": "<strong>Enhanced Transparency and Security:</strong> Blockchain's immutable ledger provides a transparent and secure record of all transactions, minimizing fraud and building trust."
+            "content": "<strong>Transparent, Scalable Architecture:</strong> Secure, compliant systems built for long-term portfolio growth."
           }
         ]
       },
       {
         "tag": "p",
-        "content": "Unlock the potential of blockchain in real estate with our innovative solutions. Contact us to learn more about how we can transform your real estate business."
+        "content": "Transform how buyers and investors experience your properties. Reach out to start a conversation with our team."
       }
     ]
   },
   {
     "id": 4,
     "title": "Luxury & Hospitality",
-    "description": "Comsci Technologies provides tailored software and website development for hotels, restaurants, and other hospitality businesses to enhance operations, improve customer experience, and drive revenue.",
-    "meta_title": "Luxury Brand Web Design | Hospitality & Travel Tech",
-    "meta_description": "Elevate your guest experience. Premium website design and booking engines for luxury hotels, restaurants, and high-end lifestyle brands.",
+    "description": "Elevated digital identities, direct-booking websites, and custom hospitality software for hotels, restaurants, and lifestyle brands.",
+    "meta_title": "Luxury Branding & Hospitality Web Design Agency | Comsci",
+    "meta_description": "Capture your guests before they arrive. Bespoke brand identity, mobile-first websites, and direct booking platforms for luxury hotels, dining, and lifestyle brands.",
     "image": "/images/industries/Hospitality-Small.webp",
     "fullImage": "/images/industries/Hospitality-Full.webp",
     "alt": "Full width image showcasing digital solutions for the luxury and hospitality industry",
     "link": "hospitality",
     "keywords": [
-      "hospitality software",
-      "hotel management software",
-      "restaurant software",
-      "booking system",
-      "online ordering",
-      "customer loyalty program",
-      "hospitality website design",
-      "India"
+      "luxury hospitality web design",
+      "hotel booking platform",
+      "restaurant web design",
+      "hospitality branding",
+      "direct booking engine",
+      "guest loyalty platform"
     ],
     "content": [
       {
         "tag": "h1",
-        "content": "Digital Solutions for Luxury Brands & Hospitality"
+        "content": "Luxury Brand Identity &amp; Hospitality Digital Experiences"
       },
       {
         "tag": "p",
-        "content": "Comsci Technologies understands the unique challenges and opportunities in the hospitality industry. We provide custom-designed software and website solutions that streamline operations, enhance the guest experience, and drive revenue growth for hotels, restaurants, bars, and other hospitality businesses."
+        "content": "For luxury hospitality and dining brands, your website is your digital front door, it should evoke the same warmth, atmosphere, and attention to detail as stepping onto your property. Comsci pairs refined art direction and bespoke UI/UX with reliable booking and operations software to elevate guest experiences and grow direct reservations."
       },
       {
         "tag": "h2",
-        "content": "Our Expertise in Hospitality Solutions:"
+        "content": "Our Luxury &amp; Hospitality Capabilities:"
       },
       {
         "tag": "ul",
         "content": [
           {
             "tag": "li",
-            "content": "<strong>Hotel Management Systems:</strong> Streamline bookings, manage room availability, handle guest check-in/check-out, track inventory, and generate reports with custom-built hotel management software."
+            "content": "<strong>Hospitality Brand Identity &amp; Editorial Web Design:</strong> Responsive, mobile-first websites with immersive visual storytelling that showcase rooms, menus, amenities, and seasonal experiences."
           },
           {
             "tag": "li",
-            "content": "<strong>Restaurant Management Software:</strong> Optimize table management, take online orders, manage menus, process payments, track inventory, and analyze sales data with tailored restaurant software solutions."
+            "content": "<strong>Direct Booking &amp; Reservation Engines:</strong> Frictionless, high-converting reservation flows that reduce reliance on third-party OTAs and boost direct revenue."
           },
           {
             "tag": "li",
-            "content": "<strong>Online Booking and Reservation Systems:</strong>  Develop user-friendly online booking systems for hotels, restaurants, tours, and activities, enabling seamless reservations and increasing direct bookings."
+            "content": "<strong>Custom Hotel &amp; Restaurant Operations Systems:</strong> Integrated room availability, table management, online ordering, and real-time reporting tailored to your team's workflow."
           },
           {
             "tag": "li",
-            "content": "<strong>Customer Loyalty Programs:</strong> Design and implement custom loyalty programs to reward repeat customers, track engagement, and personalize offers, fostering long-term relationships."
-          },
-          {
-            "tag": "li",
-            "content": "<strong>Hospitality Website Design and Development:</strong> Create stunning and responsive websites that showcase your brand, attract customers, and drive online bookings."
+            "content": "<strong>Guest Loyalty &amp; Personalization Portals:</strong> Custom membership and rewards experiences that turn first-time guests into lifelong advocates."
           }
         ]
       },
       {
         "tag": "h2",
-        "content": "Why Choose Comsci Technologies?"
+        "content": "Why Hospitality Leaders Choose Comsci:"
       },
       {
         "tag": "ul",
         "content": [
           {
             "tag": "li",
-            "content": "<strong>Tailored Solutions:</strong> We develop custom software and websites specifically designed to meet the unique needs of your hospitality business."
+            "content": "<strong>Bespoke Aesthetic Craft:</strong> Custom typography, art direction, and motion tailored to discerning global guests."
           },
           {
             "tag": "li",
-            "content": "<strong>Experienced Team:</strong> Our skilled developers and designers have extensive experience in building solutions for the hospitality industry."
+            "content": "<strong>Conversion-Focused Booking UX:</strong> Fast mobile load times and intuitive reservation journeys that maximize direct bookings."
           },
           {
             "tag": "li",
-            "content": "<strong>Global Reach, Local Expertise:</strong> Based in India, we serve clients worldwide, providing cost-effective solutions with a global perspective."
+            "content": "<strong>Dedicated Post-Launch Support:</strong> Ongoing updates, seasonal campaign refreshes, and reliable technical maintenance."
           }
         ]
       },
       {
         "tag": "p",
-        "content": "Transform your hospitality business with custom-built technology solutions. Contact Comsci Technologies today to discuss your project."
+        "content": "Create a digital guest experience worthy of your brand. Contact Comsci to schedule a discovery call."
       }
     ]
   },
   {
     "id": 5,
     "title": "Education",
-    "description": "Comsci Technologies empowers educational institutions with tailored software and website solutions to enhance learning, streamline administration, and improve student engagement.",
-    "meta_title": "EdTech Development | LMS & E-Learning Solutions",
-    "meta_description": "Transform education with digital tools. We build custom Learning Management Systems (LMS), virtual classrooms, and educational apps.",
+    "description": "Accessible EdTech platforms, custom Learning Management Systems (LMS), student portals, and institutional websites.",
+    "meta_title": "EdTech Web Design & Custom LMS Development | Comsci",
+    "meta_description": "Empower learners and institutions with WCAG-accessible educational websites, custom Learning Management Systems (LMS), student portals, and interactive e-learning platforms.",
     "image": "/images/industries/Educational-Small.webp",
     "fullImage": "/images/industries/Educational-Full.webp",
     "link": "education",
     "alt": "Image representing Comsci's custom technology solutions for the education sector",
     "keywords": [
-      "education software",
+      "education web design",
       "learning management system (LMS)",
+      "edtech software development",
       "student portal",
-      "school management software",
       "online learning platform",
-      "education website design",
-      "India"
+      "WCAG accessible education website"
     ],
     "content": [
       {
         "tag": "h1",
-        "content": "EdTech Software Development & E-Learning Platforms"
+        "content": "EdTech Software Development &amp; Educational Web Design"
       },
       {
         "tag": "p",
-        "content": "Comsci Technologies understands the evolving needs of the education sector. We partner with schools, colleges, universities, and online learning platforms to create innovative software and website solutions that enhance the learning experience, streamline administrative tasks, and foster student success."
+        "content": "Modern schools, universities, consultancies, and EdTech platforms need digital ecosystems that are welcoming, easy to navigate, and accessible to every learner. Comsci designs and engineers custom websites, Learning Management Systems (LMS), and interactive portals that simplify administration and elevate student engagement."
       },
       {
         "tag": "h2",
-        "content": "Our Expertise in Education Solutions:"
+        "content": "Our Education &amp; EdTech Capabilities:"
       },
       {
         "tag": "ul",
         "content": [
           {
             "tag": "li",
-            "content": "<strong>Learning Management Systems (LMS):</strong> Develop custom LMS platforms to deliver online courses, manage student progress, track assignments, facilitate communication, and provide a comprehensive learning environment."
+            "content": "<strong>Custom Learning Management Systems (LMS):</strong> Scalable course delivery, progress tracking, assessments, and collaborative classrooms tailored to your curriculum."
           },
           {
             "tag": "li",
-            "content": "<strong>Student Portals:</strong> Create engaging and user-friendly student portals for accessing course materials, submitting assignments, checking grades, communicating with faculty, and managing academic records."
+            "content": "<strong>WCAG-Accessible Institutional Websites:</strong> Mobile-first websites built to showcase academic programs, drive enrollment, and meet modern accessibility standards."
           },
           {
             "tag": "li",
-            "content": "<strong>School Management Software:</strong> Streamline administrative tasks such as attendance tracking, scheduling, admissions, fee management, and reporting with custom-built school management systems."
+            "content": "<strong>Student &amp; Faculty Portals:</strong> Clear, responsive hubs for course materials, assignment submissions, grading, and advising."
           },
           {
             "tag": "li",
-            "content": "<strong>Online Learning Platforms:</strong> Develop interactive and scalable online learning platforms that offer a wide range of courses, learning resources, and collaborative tools for students and educators."
-          },
-          {
-            "tag": "li",
-            "content": "<strong>Educational Website Design and Development:</strong> Build informative and engaging websites for educational institutions to showcase programs, attract students, and facilitate online applications."
+            "content": "<strong>Admissions &amp; Administration Automation:</strong> Streamlined scheduling, admissions workflows, fee processing, and analytics dashboards."
           }
         ]
       },
       {
         "tag": "h2",
-        "content": "Why Choose Comsci Technologies?"
+        "content": "Why Education Partners Choose Comsci:"
       },
       {
         "tag": "ul",
         "content": [
           {
             "tag": "li",
-            "content": "<strong>Custom Solutions:</strong> We tailor our software and website development to meet the specific needs and goals of each educational institution."
+            "content": "<strong>Accessibility &amp; Usability First:</strong> Designed for diverse learners across desktop, tablet, and mobile devices."
           },
           {
             "tag": "li",
-            "content": "<strong>Innovation and Technology:</strong> We leverage the latest technologies and development methodologies to create cutting-edge solutions that drive educational excellence."
+            "content": "<strong>Scalable Cloud Architecture:</strong> Reliable performance during peak enrollment and exam periods."
           },
           {
             "tag": "li",
-            "content": "<strong>Global Reach, Local Expertise:</strong> Located in India, we provide cost-effective solutions to educational institutions worldwide."
+            "content": "<strong>Long-Term Partnership:</strong> Training, documentation, and ongoing support for your faculty and IT teams."
           }
         ]
       },
       {
         "tag": "p",
-        "content": "Empower your educational institution with custom-built technology solutions.  Contact Comsci Technologies today to discuss your project and embark on a journey of digital transformation."
+        "content": "Ready to modernize your educational platform or institutional website? Connect with Comsci today."
       }
     ]
   },
   {
     "id": 6,
     "title": "Entertainment & Events",
-    "description": "Comsci Technologies builds innovative software and websites for the entertainment and events industry, enhancing ticketing, fan engagement, and event management.",
-    "meta_title": "Entertainment Web Design & Event App Development",
-    "meta_description": "Engage your audience. We create high-traffic media portals, ticketing systems, and immersive digital experiences for the entertainment industry.",
+    "description": "High-traffic event websites, custom ticketing platforms, fan engagement apps, and dynamic motion experiences.",
+    "meta_title": "Entertainment Web Design & Event Tech Development | Comsci",
+    "meta_description": "Engage audiences at scale with high-performance event websites, custom ticketing platforms, fan communities, and interactive media experiences.",
     "image": "/images/industries/Entertainment-Small.webp",
     "fullImage": "/images/industries/Entertainment-Full.webp",
     "link": "entertainment-events",
     "alt": "Visual representing Comsci's technology solutions for the entertainment and events industry",
     "keywords": [
-      "event management software",
-      "ticketing system",
-      "fan engagement platform",
       "event website design",
-      "artist website",
-      "music streaming platform",
-      "India"
+      "ticketing platform development",
+      "fan engagement platform",
+      "entertainment web design",
+      "event management software",
+      "media portal development"
     ],
     "content": [
       {
         "tag": "h1",
-        "content": "Media, Entertainment & Event Technology Solutions"
+        "content": "Media, Entertainment &amp; Event Technology Solutions"
       },
       {
         "tag": "p",
-        "content": "Comsci Technologies crafts cutting-edge software and website solutions that empower event organizers, artists, and entertainment businesses to create seamless and engaging experiences for their audiences. From ticketing and event management to fan engagement and artist promotion, we provide the technology to bring your vision to life."
+        "content": "Major events, festivals, and entertainment brands live on energy, clarity, and seamless execution under peak traffic. Comsci builds visually unforgettable websites, ticketing systems, and fan engagement platforms engineered to excite audiences and perform reliably at scale."
       },
       {
         "tag": "h2",
-        "content": "Our Entertainment & Event Solutions:"
+        "content": "Our Entertainment &amp; Event Solutions:"
       },
       {
         "tag": "ul",
         "content": [
           {
             "tag": "li",
-            "content": "<strong>Event Management Software:</strong> Streamline event planning, registration, scheduling, vendor management, and reporting with custom-built event management systems."
+            "content": "<strong>High-Impact Event &amp; Conference Websites:</strong> Responsive, motion-rich digital hubs for schedules, speaker lineups, sponsorships, and real-time updates."
           },
           {
             "tag": "li",
-            "content": "<strong>Online Ticketing Platforms:</strong> Develop secure and user-friendly online ticketing platforms to sell tickets, manage attendees, and prevent fraud, ensuring a smooth experience for event-goers."
+            "content": "<strong>Custom Ticketing &amp; Registration Platforms:</strong> Fast, secure checkout and attendee management built to handle traffic spikes without drop-offs."
           },
           {
             "tag": "li",
-            "content": "<strong>Fan Engagement Platforms:</strong> Create dedicated platforms for fan communities, enabling artists and event organizers to interact with fans, offer exclusive content, and build loyalty."
+            "content": "<strong>Fan Engagement &amp; Community Apps:</strong> Interactive mobile and web experiences for exclusive content, live schedules, and audience participation."
           },
           {
             "tag": "li",
-            "content": "<strong>Artist Websites and Portfolio Management:</strong> Design and develop professional websites for artists and performers to showcase their work, connect with fans, and manage their careers."
+            "content": "<strong>Motion Graphics, Recaps &amp; Campaign Collateral:</strong> Cohesive event branding, promotional videos, and digital assets that extend your reach."
           }
         ]
       },
       {
         "tag": "h2",
-        "content": "Why Choose Comsci Technologies?"
+        "content": "Why Event &amp; Media Teams Choose Comsci:"
       },
       {
         "tag": "ul",
         "content": [
           {
             "tag": "li",
-            "content": "<strong>Tailored Solutions:</strong> We understand that every event and entertainment business is unique. Our solutions are custom-designed to meet your specific requirements."
+            "content": "<strong>Built for Traffic &amp; Speed:</strong> Core Web Vitals optimization and edge-ready infrastructure for launch-day surges."
           },
           {
             "tag": "li",
-            "content": "<strong>Innovative Technology:</strong> We utilize the latest technologies to build scalable, secure, and engaging platforms that enhance the entertainment experience."
+            "content": "<strong>Creative + Development Unity:</strong> Bold visual storytelling backed by rock-solid full-stack execution."
           },
           {
             "tag": "li",
-            "content": "<strong>Global Reach, Local Expertise:</strong> Based in India, we provide high-quality and cost-effective solutions to clients around the world."
+            "content": "<strong>Deadline-Driven Delivery:</strong> Phased launch roadmaps aligned strictly to your live event calendar."
           }
         ]
       },
       {
         "tag": "p",
-        "content": "Elevate your entertainment and event offerings with Comsci Technologies. Contact us today to discuss your project and let's create something amazing together."
+        "content": "Make your next launch or live event unforgettable. Get in touch with our team to plan your digital experience."
       }
     ]
   },
   {
     "id": 7,
     "title": "E-commerce",
-    "description": "Comsci Technologies builds custom e-commerce websites and applications to help businesses thrive online.",
-    "meta_title": "E-Commerce Web Design & Development Agency",
-    "meta_description": "Drive more sales with a custom-built online store. We specialize in scalable E-commerce architectures, headless commerce, and conversion optimization.",
+    "description": "Conversion-focused online stores, headless commerce, Shopify & WooCommerce builds, and mobile shopping apps.",
+    "meta_title": "E-Commerce Branding & Custom Store Development | Comsci",
+    "meta_description": "Drive higher conversion and customer loyalty with bespoke e-commerce web design, headless Shopify & WooCommerce Development, and mobile shopping apps.",
     "image": "/images/industries/Ecommerce-Small.webp",
     "fullImage": "/images/industries/Ecommerce-Full.webp",
     "link": "ecommerce",
-    "alt": "Image representing Comsci's custom e-commerce website and app development services",
     "keywords": [
-      "e-commerce website development",
-      "online store",
-      "shopping cart",
-      "e-commerce app development",
+      "e-commerce web design",
+      "headless commerce",
       "Shopify development",
       "WooCommerce development",
-      "Magento development",
-      "India"
+      "conversion rate optimization",
+      "e-commerce mobile apps"
     ],
     "content": [
       {
         "tag": "h1",
-        "content": "Custom E-Commerce Development (Shopify & Woo)"
+        "content": "Custom E-Commerce Web Design &amp; Headless Commerce Development"
       },
       {
         "tag": "p",
-        "content": "Comsci Technologies empowers businesses to succeed in the competitive world of online commerce.  We design and develop custom e-commerce websites and applications that provide seamless shopping experiences, drive sales, and enhance customer loyalty. From startups to established brands, we help businesses of all sizes achieve their e-commerce goals."
+        "content": "Winning in modern e-commerce requires more than putting products online, it takes distinctive brand storytelling, effortless mobile browsing, and friction-free checkout. Comsci designs and develops high-converting Shopify, WooCommerce, and custom headless storefronts that elevate brand perception and turn visitors into loyal repeat buyers."
       },
       {
         "tag": "h2",
-        "content": "Our E-commerce Expertise:"
+        "content": "Our E-Commerce Capabilities:"
       },
       {
         "tag": "ul",
         "content": [
           {
             "tag": "li",
-            "content": "<strong>Custom E-commerce Website Development:</strong> We build tailored online stores with features like secure shopping carts, product catalogs, order management, and integrated payment gateways."
+            "content": "<strong>Custom Storefront Design &amp; Headless Architecture:</strong> Bespoke product pages, fast filtering, and mobile-first checkout flows tailored around your brand identity."
           },
           {
             "tag": "li",
-            "content": "<strong>E-commerce App Development:</strong> Create native mobile apps for iOS and Android to provide customers with a convenient and engaging shopping experience on the go."
+            "content": "<strong>Shopify &amp; WooCommerce Development:</strong> Custom theme builds, subscription workflows, ERP/inventory sync, and high-speed integrations without bloated plugins."
           },
           {
             "tag": "li",
-            "content": "<strong>Shopify Development:</strong> Leverage the power of Shopify to build and customize high-performing online stores with extensive themes, plugins, and integrations."
+            "content": "<strong>Native &amp; Cross-Platform Shopping Apps:</strong> iOS and Android commerce apps featuring Apple Pay, loyalty perks, and personalized push campaigns."
           },
           {
             "tag": "li",
-            "content": "<strong>WooCommerce Development:</strong> Extend the functionality of WordPress with WooCommerce to create flexible and robust e-commerce solutions."
-          },
-          {
-            "tag": "li",
-            "content": "<strong>Magento Development:</strong> Build enterprise-level e-commerce platforms with Magento's powerful features and scalability."
+            "content": "<strong>Technical SEO &amp; Conversion Optimization:</strong> Rich product schema, Core Web Vitals speed tuning, and data-led CRO to lift average order value."
           }
         ]
       },
       {
         "tag": "h2",
-        "content": "Why Choose Comsci Technologies?"
+        "content": "Why D2C &amp; Retail Brands Choose Comsci:"
       },
       {
         "tag": "ul",
         "content": [
           {
             "tag": "li",
-            "content": "<strong>Results-Driven Approach:</strong> We focus on building e-commerce solutions that drive sales, increase conversions, and enhance your bottom line."
+            "content": "<strong>Conversion-Led Craft:</strong> Every layout decision is guided by buyer psychology, speed, and mobile usability."
           },
           {
             "tag": "li",
-            "content": "<strong>Experienced Developers:</strong> Our team of skilled e-commerce developers has a proven track record of delivering successful projects."
+            "content": "<strong>Brand + Packaging Cohesion:</strong> Seamless visual alignment from physical product packaging to your digital storefront."
           },
           {
             "tag": "li",
-            "content": "<strong>Global Reach, Local Expertise:</strong>  Based in India, we offer cost-effective development services to clients worldwide."
+            "content": "<strong>Scalable Global Support:</strong> Multi-currency, international SEO, and ongoing optimization as your catalog grows."
           }
         ]
       },
       {
         "tag": "p",
-        "content": "Launch your e-commerce success story with Comsci Technologies. Contact us today for a free consultation."
+        "content": "Ready to scale your online store's performance and conversion rate? Book a discovery call with our team."
       }
     ]
   },
   {
     "id": 8,
     "title": "Fintech",
-    "description": "Comsci Technologies builds custom software solutions for Fintech companies, enabling innovation and efficiency in financial services.",
-    "meta_title": "Fintech Development Agency | Secure Financial Apps",
-    "meta_description": "Building the future of finance. Secure, compliant development for mobile banking, digital wallets, payment gateways, and trading platforms.",
+    "description": "Trust-first financial branding, compliant mobile banking apps, payment integrations, and enterprise fintech platforms.",
+    "meta_title": "Fintech Branding, UI/UX & Secure Software Development | Comsci",
+    "meta_description": "Build credibility and security into every interaction. We design and engineer fintech platforms, mobile wallets, payment workflows, and wealth dashboards.",
     "image": "/images/industries/Fintech-Small.webp",
     "fullImage": "/images/industries/Fintech-Full.webp",
     "link": "fintech",
-    "alt": "Image representing Comsci's custom software solutions for the Fintech industry",
     "keywords": [
-      "Fintech software development",
-      "financial software",
+      "fintech branding",
+      "fintech UI UX design",
+      "financial software development",
       "payment gateway integration",
-      "loan management software",
-      "investment platform",
-      "personal finance app",
-      "India"
+      "mobile banking app",
+      "investment platform"
     ],
     "content": [
       {
         "tag": "h1",
-        "content": "Fintech Software Development & Banking Solutions"
+        "content": "Fintech Branding, UI/UX &amp; Secure Financial Software"
       },
       {
         "tag": "p",
-        "content": "Comsci Technologies partners with Fintech companies and financial institutions to build innovative and secure software solutions. We provide custom development services for a wide range of financial applications, from payment processing and loan management to investment platforms and personal finance tools.  Our expertise helps Fintech companies streamline operations, enhance customer experiences, and stay ahead in the rapidly evolving financial landscape."
+        "content": "In finance, design and security are inseparable. Whether you are a fast-growing fintech startup, an investment firm, or an enterprise payment platform, Comsci creates credible brand identities, intuitive financial interfaces, and resilient full-stack software engineered for regulatory clarity and user trust."
       },
       {
         "tag": "h2",
-        "content": "Our Fintech Expertise:"
+        "content": "Our Fintech &amp; Financial Capabilities:"
       },
       {
         "tag": "ul",
         "content": [
           {
             "tag": "li",
-            "content": "<strong>Payment Gateway Integration:</strong> Seamlessly integrate secure payment gateways into your Fintech applications, enabling secure and efficient processing of online transactions."
+            "content": "<strong>Fintech Brand Identity &amp; Investor Web Presence:</strong> Sophisticated visual systems and websites that communicate authority to institutional partners, regulators, and end users."
           },
           {
             "tag": "li",
-            "content": "<strong>Loan Management Software:</strong> Develop custom loan management systems to automate loan origination, underwriting, servicing, and collection processes."
+            "content": "<strong>Payment Gateways &amp; Billing Infrastructure:</strong> Seamless, secure integrations with Stripe, Paddle, and multi-currency financial APIs."
           },
           {
             "tag": "li",
-            "content": "<strong>Investment Platforms:</strong> Build robust and user-friendly investment platforms for managing portfolios, tracking performance, and executing trades."
+            "content": "<strong>Lending, Wealth &amp; Portfolio Platforms:</strong> Clear data visualization and streamlined workflows for loan origination, portfolio analytics, and risk monitoring."
           },
           {
             "tag": "li",
-            "content": "<strong>Personal Finance Applications:</strong> Create intuitive personal finance apps that empower users to track spending, manage budgets, and achieve their financial goals."
+            "content": "<strong>Secure Mobile Banking &amp; Wallet Apps:</strong> Biometric authentication, encrypted storage, and intuitive personal finance tools built for iOS and Android."
           }
         ]
       },
       {
         "tag": "h2",
-        "content": "Why Choose Comsci Technologies?"
+        "content": "Why Financial Leaders Choose Comsci:"
       },
       {
         "tag": "ul",
         "content": [
           {
             "tag": "li",
-            "content": "<strong>Security First:</strong> We prioritize security in every aspect of our development process, ensuring that your Fintech solutions are protected from threats."
+            "content": "<strong>Security &amp; Privacy by Design:</strong> OWASP-aligned Development, role-based access controls, and GDPR/PIPEDA compliance readiness."
           },
           {
             "tag": "li",
-            "content": "<strong>Scalable Solutions:</strong> We build Fintech solutions that can scale to meet the growing demands of your business."
+            "content": "<strong>Clarity in Complex Workflows:</strong> UX architecture that simplifies onboarding, KYC, and financial decision-making."
           },
           {
             "tag": "li",
-            "content": "<strong>Global Talent, Local Presence:</strong>  Leverage our skilled development team in India to build world-class Fintech solutions cost-effectively."
+            "content": "<strong>Scalable Development:</strong> Clean, well-documented codebases ready for technical due diligence and high transaction volume."
           }
         ]
       },
       {
         "tag": "p",
-        "content": "Drive Fintech innovation with Comsci Technologies. Contact us today to discuss your project."
+        "content": "Partner with Comsci to elevate your financial brand and digital platform. Schedule a consultation today."
       }
     ]
   }

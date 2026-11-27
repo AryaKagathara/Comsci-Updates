@@ -21,30 +21,27 @@ export default function Projects({ projectsData }) {
   const pageUrl = `${BASE_URL}${router.asPath}`;
 
   const customMeta = {
-    title: "Portfolio & Case Studies | Web & App Success Stories",
-    description: "See how we deliver results. Browse our portfolio of award-winning websites, custom apps, and branding projects for global clients.",
+    title: "Our Work in Branding, UI/UX, Web & AI | Comsci",
+    description: "Explore Comsci's portfolio of bespoke brand identities, mobile-first websites, SaaS platforms, mobile apps, and AI healthcare products crafted for global clients.",
     keywords: [
       "comsci projects",
-      "design development portfolio",
-      "web design projects",
-      "mobile app development examples",
-      "custom software development cases",
-      "digital solutions portfolio",
+      "digital design portfolio",
+      "web design case studies",
+      "mobile app development portfolio",
+      "custom software case studies",
+      "saas ui ux portfolio",
       "branding project examples",
-      "agency work portfolio",
-      "past projects design dev",
-      "client success stories",
-      "software portfolio",
-      "digital transformation projects"
+      "ai healthcare app case study",
+      "client success stories"
     ],
     og: {
-      title: "Comsci Portfolio: Innovative Design & Development Projects",
-      description: "See how Comsci transforms businesses with cutting-edge web, app, and custom software solutions. Explore our project portfolio.",
+      title: "Our Work in Branding, UI/UX, Web & AI | Comsci",
+      description: "See how Comsci unites brand strategy, UX craft, and scalable Development across global case studies.",
       url: pageUrl,
     },
     twitter: {
-      title: "Comsci Portfolio: Innovative Design & Development Projects",
-      description: "See how Comsci transforms businesses with cutting-edge web, app, and custom software solutions. Explore our project portfolio.",
+      title: "Our Work in Branding, UI/UX, Web & AI | Comsci",
+      description: "See how Comsci unites brand strategy, UX craft, and scalable Development across global case studies.",
       url: pageUrl,
     },
     author: "Comsci - Arya Kagathara"

@@ -33,12 +33,12 @@ export default function Privacy() {
     ],
     robots: "index, follow",
     og: {
-      title: "Comsci Technologies Privacy Policy",
+      title: "Comsci Privacy Policy",
       description: "Your privacy matters. Read our comprehensive privacy policy to understand our data practices and your rights.",
       url: pageUrl,
     },
     twitter: {
-      title: "Comsci Technologies Privacy Policy",
+      title: "Comsci Privacy Policy",
       description: "Your privacy matters. Read our comprehensive privacy policy to understand our data practices and your rights.",
       url: pageUrl,
     },

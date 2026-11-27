@@ -19,19 +19,19 @@ export default function Blogs({ blogsData }) {
   const pageUrl = `${BASE_URL}${router.asPath}`;
 
   const customMeta = {
-    "title": "Comsci Blog | Web Dev Insights & Design Trends",
-    "description": "Stay ahead with our latest articles on Web Development trends, AI innovations, UI/UX best practices, and digital strategy guides.",
+    "title": "Insights & Perspectives on Design, Web, AI & Strategy | Comsci",
+    "description": "Explore practical articles from Comsci on web design, UI/UX, SaaS Development, AI software, branding strategy, and technical SEO.",
     "keywords": [
-      "comsci blog", "design development blog", "web design blog", "app development blog", "software development insights", "branding blog", "AI industry trends", "digital marketing blog", "expert advice tech", "artificial intelligence solutions blog", "insights design development", "latest tech trends"
+      "comsci blog", "design and Development insights", "web design strategy", "saas product development", "branding strategy blog", "ai software trends", "ui ux best practices", "technical seo guides", "digital agency perspectives"
     ],
     og: {
-      title: "Blogs Comsci: Start Your Digital Project",
-      description: "Stay ahead with the Comsci blog. Get expert insights & the latest trends in design & development, web, app, software, AI, & branding.",
+      title: "Insights & Perspectives | Comsci",
+      description: "Practical insights on brand strategy, mobile-first web design, SaaS Development, AI products, and digital growth from Comsci.",
       url: pageUrl,
     },
     twitter: {
-      title: "Contact Comsci: Start Your Digital Project",
-      description: "Stay ahead with the Comsci blog. Get expert insights & the latest trends in design & development, web, app, software, AI, & branding.",
+      title: "Insights & Perspectives | Comsci",
+      description: "Practical insights on brand strategy, mobile-first web design, SaaS Development, AI products, and digital growth from Comsci.",
       url: pageUrl,
     },
     author: "Comsci - Arya Kagathara",

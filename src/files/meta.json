@@ -1,33 +1,32 @@
 {
-  "title": "Comsci | Premium Design & Engineering Studio for USA, UK, & Europe",
-  "description": "We deliver high-fidelity UI/UX, scalable SaaS web applications, AI software, and branding for high-growth tech startups in the USA, UK, Europe & beyond.",
+  "title": "Award-Winning Digital Design & Development Agency | Comsci",
+  "description": "Comsci is a 5-star digital design and software Development agency specializing in bespoke brand identity, mobile-first UI/UX, scalable SaaS web apps, mobile apps, and AI software for ambitious brands worldwide.",
   "keywords": [
-    "design and development agency",
-    "web design agency",
+    "digital design agency",
+    "web design and development agency",
     "custom software development",
-    "mobile app development company",
     "branding agency",
-    "ux ui design services",
-    "seo services",
-    "digital agency solutions",
+    "ui ux design agency",
+    "mobile app development company",
+    "saas web development",
+    "ai software development",
+    "technical seo services",
+    "website redesign agency",
     "shopify development",
     "wordpress development",
-    "website redesign agency",
-    "global tech partner",
     "design agency usa",
-    "design agency australia",
     "design agency uk",
     "design agency europe",
-    "app development agency"
+    "design agency australia"
   ],
   "og": {
     "type": "website",
     "url": "https://comsci.tech",
-    "title": "Comsci: Expert Web & App Design & Development Partner",
-    "description": "Comsci is a 5-star agency delivering innovative web, app & custom software, branding, and SEO for global businesses.",
+    "title": "Award-Winning Digital Design & Development Agency | Comsci",
+    "description": "Comsci partners with startups and enterprises across the USA, UK, Europe & Australia to craft bespoke brand identities, mobile-first websites, SaaS platforms, and AI software.",
     "image": "https://comsci.tech/images/social-share-og/Facebook.webp",
-    "imageAlt": "Comsci Logo and Award Mentions",
-    "site_name": "Comsci Technologies",
+    "imageAlt": "Comsci - Digital Design & Development Agency",
+    "site_name": "Comsci",
     "locale": "en_US"
   },
   "twitter": {
@@ -35,10 +34,10 @@
     "site": "@comsci_tech",
     "creator": "@comsci_tech",
     "url": "https://comsci.tech",
-    "title": "Comsci: Expert Web & App Design & Development Partner",
-    "description": "Comsci is a 5-star agency delivering innovative web, app & custom software, branding, and SEO for global businesses.",
+    "title": "Award-Winning Digital Design & Development Agency | Comsci",
+    "description": "Bespoke branding, mobile-first UI/UX, custom web & SaaS Development, mobile apps, and AI solutions built for measurable global growth.",
     "image": "https://comsci.tech/images/social-share-og/Twitter.webp",
-    "imageAlt": "Comsci Logo and Award Mentions"
+    "imageAlt": "Comsci - Digital Design & Development Agency"
   },
   "robots": "index, follow",
   "author": "Comsci - Arya Kagathara"

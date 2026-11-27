@@ -25,19 +25,19 @@ export default function Contact() {
   }, []);
 
   const customMeta = {
-    title: "Contact Us | Hire Web & App Developers",
-    description: "Ready to start your project? Contact Comsci for a free consultation and quote. Let's discuss your web, app, or branding needs.",
+    title: "Contact Us | Start a Project for Branding, Web, UI/UX & AI | Comsci",
+    description: "Start a new project with Comsci. Book a complimentary discovery call to discuss your brand identity, website, mobile app, SaaS, or AI roadmap.",
     keywords: [
-      "contact comsci", "comsci technologies contact", "get in touch design agency", "contact us web development", "app development inquiry", "request a quote digital agency", "software project contact", "branding services contact", "contact form design company", "inquire about services", "talk to design experts", "global agency contact"
+      "contact comsci", "Comsci contact", "start a project design agency", "hire web design and development agency", "app development inquiry", "request a quote digital agency", "software project contact", "branding services contact", "discovery call design agency", "global agency contact"
     ],
     og: {
-      title: "Contact Comsci: Start Your Digital Project",
-      description: "Ready to start your next software project? Book a time with Comsci Technologies today for a consultation.",
+      title: "Start a New Project with Comsci",
+      description: "Arrange a complimentary discovery call with Comsci to align on your goals, timeline, and custom roadmap.",
       url: pageUrl,
     },
     twitter: {
-      title: "Contact Comsci: Start Your Digital Project",
-      description: "Book a meeting with Comsci Technologies to discuss web, mobile, AI, or branding projects. Let's connect!",
+      title: "Start a New Project with Comsci",
+      description: "Arrange a complimentary discovery call with Comsci to align on your goals, timeline, and custom roadmap.",
       url: pageUrl,
     },
     author: "Comsci - Arya Kagathara",
@@ -119,8 +119,8 @@ export default function Contact() {
       </Head>
       <Breadcrumb items={breadcrumbItems} />
       <div className="container" style={{ marginTop: '3rem', textAlign: 'center' }}>
-        <h1 style={{ fontSize: '2.5rem', fontWeight: 'bold', color: '#fff' }}>Contact Our Design & Engineering Experts</h1>
-        <p style={{ color: '#666', marginTop: '0.5rem' }}>Schedule a consultation call with our team to discuss your project requirements.</p>
+        <h1 style={{ fontSize: '2.5rem', fontWeight: 'bold', color: '#fff' }}>Start a New Project with Comsci</h1>
+        <p style={{ color: '#999', marginTop: '0.5rem', maxWidth: '680px', marginInline: 'auto' }}>Arrange a complimentary discovery call with our team to discuss your brand, product goals, timeline, and tailored technical roadmap.</p>
         <div style={{ marginTop: '0.75rem', display: 'flex', justifyContent: 'center', alignItems: 'center', gap: '1.25rem', flexWrap: 'wrap' }}>
           <Link
             href={`mailto:${contactData.email}`}

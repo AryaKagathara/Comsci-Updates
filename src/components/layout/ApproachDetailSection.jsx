@@ -8,9 +8,9 @@ const ApproachDetailSection = () => {
       <div className="container">
         <div className="approach_heading" data-scroll data-scroll-speed=".2">
           <h1>
-            Our Agile Design & Development Methodology
+            Our Defined Process: From Brand Discovery to Production Launch
           </h1>
-          <p>We believe in a holistic approach. Whether you're launching a brand, building a website, or scaling with AI, every service we offer flows together seamlessly giving your business a solid digital foundation with measurable impact.</p>
+          <p>Great digital products come from clarity, structure, and collaboration. Every engagement at Comsci moves seamlessly from Creative Brief and brand strategy through clickable Figma prototyping, full-stack Development, WCAG accessibility testing, and post-launch optimization.</p>
         </div>
         <div className="approach_wrap">
           {approachData.map((approach, index) => (

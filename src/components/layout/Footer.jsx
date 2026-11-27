@@ -17,10 +17,10 @@ const Footer = () => {
 					<div className="footer_section">
 						<div className="title_box">
 							<div className="mail_box">
-								<h4>Ready to extend your team with our premium offshore studio?</h4>
+								<h4>Start a New Project with Comsci</h4>
 								<Link target="_blank" href={`mailto:${contactData.email}?subject=REQUEST - Let's get started`}>Get a Quote</Link>
 							</div>
-							<PrimaryBtn name="Lets talk" arrow="no" target="_blank" link={contactData.cal || contactData.calendly} />
+							<PrimaryBtn name="Book a Discovery Call" arrow="no" target="_blank" link={contactData.cal || contactData.calendly} />
 						</div>
 						<div className="links_section">
 							<div className="use_link">
@@ -76,9 +76,9 @@ const Footer = () => {
 							</div> */}
 							<div className="contactbox">
 								<ul>
-									<li><Link target="_blank" href={contactData.location} aria-label="Locate Comsci Technologies"><span>{contactData.address}</span></Link></li>
-									<li><Link href={`tel:${contactData.phone}`} aria-label="Call Comsci Technologies"><span>{contactData.phone}</span></Link></li>
-									<li><Link href={`mailto:${contactData.email}?subject=REQUEST - Let's get started`} aria-label="Email Comsci Technologies"><span>{contactData.email}</span></Link></li>
+									<li><Link target="_blank" rel="noopener noreferrer" href={contactData.location} aria-label="Locate Comsci"><span>{contactData.address}</span></Link></li>
+									<li><Link href={`tel:${contactData.phone}`} aria-label="Call Comsci"><span>{contactData.phone}</span></Link></li>
+									<li><Link href={`mailto:${contactData.email}?subject=REQUEST - Let's get started`} aria-label="Email Comsci"><span>{contactData.email}</span></Link></li>
 									{contactData.social_media.map((item) => (
 										<li key={item.name}>
 											<Link href={item.link}>{item.name}</Link>
@@ -88,10 +88,10 @@ const Footer = () => {
 							</div>
 						</div>
 						<div className="copyright">
-							<p>© {currentYear} COMSCI TECHNOLOGIES LLP - All rights reserved<Link href="/privacy">Privacy Policy</Link></p>
+							<p>Copyright © {currentYear} Comsci LLP ,  Serving USA, UK, Europe, Australia &amp; Beyond<Link href="/privacy">Privacy Policy</Link></p>
 						</div>
 						<div className="footer_logo">
-							<Image src={FtrLogo} alt="Comsci Technologies Full Footer Logo" quality={100} />
+							<Image src={FtrLogo} alt="Comsci Full Footer Logo" quality={100} />
 						</div>
 					</div>
 				</div>

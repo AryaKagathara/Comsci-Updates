@@ -21,19 +21,19 @@ export default function Approach() {
   const pageUrl = `${BASE_URL}${router.asPath}`;
 
   const customMeta = {
-    title: "Our Process | From Strategy to Product Launch",
-    description: "Discover how we work. Our data-driven, agile process ensures transparency, code quality, and speed for every digital product we build.",
+    title: "Our Process & Methodology | From Creative Brief to Launch | Comsci",
+    description: "Explore Comsci's defined, collaborative design and Development process, combining brand discovery, clickable Figma prototyping, Agile sprints, WCAG testing, and post-launch growth.",
     keywords: [
-      "comsci approach", "design development process", "web development process", "app development process", "digital project methodology", "agile process", "project lifecycle", "creative design process", "development stages", "quality assurance testing", "strategic approach", "digital solution process"
+      "comsci approach", "design development process", "creative brief web design", "web development process", "app development process", "digital project methodology", "agile process", "wcag accessibility testing", "quality assurance testing", "strategic approach", "digital solution process"
     ],
     og: {
-      title: "Comsci Approach: Our Project Process",
-      description: "Learn about Comsci's strategic 5-step design & development process, from strategy to successful launch.",
+      title: "Our Process & Methodology | Comsci",
+      description: "See how Comsci moves projects seamlessly from strategy and art direction to full-stack Development, QA, and launch.",
       url: pageUrl,
     },
     twitter: {
-      title: "Comsci Approach: Our Project Process",
-      description: "Learn about Comsci's strategic 5-step design & development process, from strategy to successful launch.",
+      title: "Our Process & Methodology | Comsci",
+      description: "See how Comsci moves projects seamlessly from strategy and art direction to full-stack Development, QA, and launch.",
       url: pageUrl,
     },
     author: "Comsci - Arya Kagathara",

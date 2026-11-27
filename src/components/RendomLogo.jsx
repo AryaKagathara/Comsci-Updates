@@ -34,8 +34,8 @@ const RendomLogo = () => {
 			<div className="rendom">
 				<div className="container">
 					<div className="text mt-2" data-scroll data-scroll-speed=".1">
-						<h2>Built for Global Trust</h2>
-						<p className="my-4">Working with Comsci feels like having an in-house team. We operate on overlapping hours with New York, London, and Sydney time zones. Our process is optimized for Western GDPR & HIPAA compliance , secure IP ownership transfer, and clear, asynchronous communication.</p>
+						<h2>Trusted by Global Founders &amp; Industry Leaders</h2>
+						<p className="my-4">Every partnership at Comsci is built on clarity, responsiveness, and long-term value. We collaborate across overlapping business hours with teams in New York, London, Berlin, Toronto, and Sydney, combining transparent Creative Briefs, GDPR &amp; HIPAA compliance, and 100% IP ownership transfer so working with our studio feels like having an in-house product team.</p>
 					</div>
 					<div className="logo_section" id="ren_logo" data-scroll data-scroll-speed=".4">
 						{numbers.map((num) => (

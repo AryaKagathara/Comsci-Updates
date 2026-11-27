@@ -9,14 +9,14 @@ const IndustriesSection = () => {
     return (
         <div className="industries">
             <div className="indus_wrap">
-                <h2 className="title" style={{ textTransform: 'none' }}>Industries We Serve: Healthcare, Web3, SaaS & FinTech</h2>
+                <h2 className="title" style={{ textTransform: 'none' }}>Industries We Partner With: Healthcare, Web3, Real Estate &amp; Beyond</h2>
                 <div className="indus_section">
                     {featuredIndustries.map((industry) => (
                         <Link key={industry.id} href={`/industries/${industry.link}`} className="industries_imgtext">
                             <div className="img_box">
                                 <Image
                                     src={industry.image}
-                                    alt={`Software engineering for ${industry.title} industry`}
+                                    alt={`Software Development for ${industry.title} industry`}
                                     quality={100}
                                     width={1920}
                                     height={590}

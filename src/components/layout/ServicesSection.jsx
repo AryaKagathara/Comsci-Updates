@@ -37,7 +37,7 @@ const ServicesSection = ({ isHome, isMainHeading = false }) => {
           <div className="service_heading" data-scroll data-scroll-speed=".2">
             {isMainHeading ? (
               <h1>
-                We engineer bespoke digital solutions from <span className="primary-text">web design to robust AI software</span> driving measurable results for industry leaders
+                We craft bespoke digital solutions from <span className="primary-text">brand identity &amp; UI/UX to scalable AI software</span> driving measurable growth
                 <div className="globe">
                   w
                   <div className="world_img">
@@ -48,7 +48,7 @@ const ServicesSection = ({ isHome, isMainHeading = false }) => {
               </h1>
             ) : (
               <h2>
-                We engineer bespoke digital solutions from <span className="primary-text">web design to robust AI software</span> driving measurable results for industry leaders
+                We craft bespoke digital solutions from <span className="primary-text">brand identity &amp; UI/UX to scalable AI software</span> driving measurable growth
                 <div className="globe">
                   w
                   <div className="world_img">
@@ -67,7 +67,7 @@ const ServicesSection = ({ isHome, isMainHeading = false }) => {
               <Tab.Container id="tabs_wrapper" activeKey={activeTab} onSelect={(k) => setActiveTab(k)}>
                 <div className="row">
                   <div className="heading">
-                    <h2>We don't just build websites, we architect regional dominance through:</h2>
+                    <h2>Comsci Creative &amp; Development Services ,  Built for Clarity, Speed, and Scale:</h2>
                   </div>
                   <div className="col-lg-6">
                     <div className="tab_section">

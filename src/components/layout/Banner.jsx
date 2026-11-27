@@ -16,8 +16,8 @@ const HomeBanner = () => {
 				</div>
 				<div className="container">
 					<div className="banner_textbox" data-scroll data-scroll-speed=".2">
-						<h1 className="fadeInUp home_banner">About Comsci Technologies: Your Partner in Digital Innovation</h1>
-						<h2 class="fadeInUp home_banner">Meet the team behind Comsci. We are a strategic design and software development agency empowering businesses in the USA, UK, Australia & Europe through innovation.</h2>
+						<h1 className="fadeInUp home_banner">A Design &amp; Development Agency Built Beyond the Status Quo</h1>
+						<h2 className="fadeInUp home_banner">Comsci is a multidisciplinary digital studio partnering with ambitious startups and enterprises across the USA, UK, Europe, and Australia to craft brands and software that endure.</h2>
 					</div>
 				</div>
 			</div>

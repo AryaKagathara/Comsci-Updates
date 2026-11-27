@@ -9,7 +9,7 @@ const IndustriesPage = ({ industries: propIndustries }) => {
 		<>
 			<div className="industries">
 				<div className="indus_wrap">
-					<h1 className="title">Specialized Digital Solutions by Industry</h1>
+					<h1 className="title">Industry-Focused Design &amp; Development Solutions</h1>
 					<div className="indus_section">
 						{industries.map((industry) => (
 							<Link key={industry.id || industry.link} href={`/industries/${industry.link}`} className="industries_imgtext">

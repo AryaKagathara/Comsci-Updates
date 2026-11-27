@@ -3,13 +3,13 @@
     {
       "id": 1,
       "title": "Startup Branding & Identity",
-      "subtitle": "High-Impact Visual Systems for SaaS & High-Growth Tech Brands",
-      "meta_title": "Branding & Logo Design Agency | USA, UK, Europe & Australia",
-      "meta_description": "Strategic branding agency crafting investor-ready logo designs, complete brand guidelines, and visual identities for ambitious tech startups worldwide.",
+      "subtitle": "Bespoke Brand Identity & Strategy Built for Market Authority",
+      "meta_title": "Branding & Visual Identity Agency | Comsci",
+      "meta_description": "Strategic branding agency crafting bespoke logo designs, corporate identities, brand guidelines, and investor-ready collateral for high-growth startups and enterprises worldwide.",
       "image": "/images/services/logo-branding.svg",
       "image_full": "/images/services/logo-branding-2.svg",
-      "shortDescription": "Bridge the gap between vision and market authority with Silicon Valley-grade brand identity. Tailored for the competitive landscapes of NYC, London, Milan, and Silicon Valley.",
-      "alt": "Premium B2B Tech Branding and Logo Design Services for Global Markets - Comsci Technologies",
+      "shortDescription": "Present your business in its best light. We formulate cohesive brand identities, corporate collateral, and scalable brand guidelines built to captivate audiences in NYC, London, Europe, and beyond.",
+      "alt": "Premium B2B Tech Branding and Logo Design Services for Global Markets - Comsci",
       "button_text": "Launch Your Brand Identity",
       "link": "branding-agency-usa-uk-europe",
       "chips": [
@@ -20,7 +20,7 @@
           "name": "SaaS Logo & Visual Identity"
         },
         {
-          "name": "Silicon Valley Design Standard"
+          "name": "Bespoke Brand Guidelines"
         },
         {
           "name": "London Fintech Identity"
@@ -29,10 +29,10 @@
           "name": "Digital-First Brand Books"
         },
         {
-          "name": "Investor-Ready Pitch Branding"
+          "name": "Investor-Ready Pitch Decks"
         },
         {
-          "name": "D2C Visual Positioning"
+          "name": "D2C & Packaging Positioning"
         },
         {
           "name": "Typography & Grid Systems"
@@ -41,104 +41,104 @@
       "content": [
         {
           "tag": "p",
-          "content": "In the hyper-competitive startup ecosystems of San Francisco, London, and Berlin, standing out requires more than just a logo it requires an iconic visual language that communicates instant trust. At Comsci Technologies, we are a premium offshore design partner specializing in crafting robust brand identities that resonate with investors and enterprise buyers across the USA, UK, and Europe."
+          "content": "In competitive global markets from New York and San Francisco to London and Berlin, standing out takes more than a logo, it takes an intentional visual identity and clear brand strategy that earns instant credibility. At Comsci, our branding team excels at presenting your business in its best light, formulating bespoke corporate identities, collateral systems, and brand guidelines tailored to your audience and growth stage."
         },
         {
           "tag": "p",
-          "content": "Whether you are a pre-seed SaaS startup needing an impactful MVP identity or a maturing enterprise requiring a brand refresh, our agency delivers top-tier design standards with global efficiency. We design scalable brand architectures built for high-performing apps and digital ecosystems, ensuring your brand is culturally and visually relevant in New York, Paris, or Sydney."
+          "content": "Whether you are launching an ambitious startup, rekindling an established customer base, or refining your positioning before an enterprise expansion or funding round, we align strategy, typography, color systems, and digital art direction so every touchpoint feels cohesive, distinctive, and built to endure."
         },
         {
           "tag": "h2",
-          "content": "The Strategic ROI of Global Corporate Branding"
+          "content": "The Strategic Value of Cohesive Brand Identity"
         },
         {
           "tag": "p",
-          "content": "A high-tier, strategically mapped brand does more than look good; it generates ROI by lowering acquisition costs and accelerating sales cycles in Western markets."
+          "content": "A thoughtfully architected brand does more than look polished, it lowers acquisition friction, commands pricing confidence, and aligns your website, sales collateral, and product experience around one clear story."
         },
         {
           "tag": "h3",
-          "content": "1. Investor Confidence & VC Trust"
+          "content": "1. Credibility with Enterprise Buyers & Investors"
         },
         {
           "tag": "p",
-          "content": "A precisely executed visual aesthetic conveys instant maturity to venture capitalists in London or NYC, signaling that your business is stable and professional."
+          "content": "From investor pitch decks to executive web presence, a disciplined visual system signals maturity and trustworthiness to venture partners and enterprise procurement teams in the USA, UK, and Europe."
         },
         {
           "tag": "h3",
-          "content": "2. Visual Positioning for Premium Markets"
+          "content": "2. Consistent Storytelling Across Digital & Print"
         },
         {
           "tag": "p",
-          "content": "Targeting the European luxury or lifestyle market? We blend minimalist elegance with modern art direction to ensure your brand feels native to European consumers."
+          "content": "Your brand lives everywhere, on your website, product UI, sales presentations, social campaigns, and packaging. We craft digital-first brand books and collateral templates that keep every team aligned."
         },
         {
           "tag": "h3",
-          "content": "3. UX/UI Harmony & Scalability"
+          "content": "3. Built for Seamless UI/UX Translation"
         },
         {
           "tag": "p",
-          "content": "We are a tech-native agency. Your new branding is architected to flawlessly translate onto responsive web applications, mobile interfaces, and digital dashboards without losing its impact."
+          "content": "Because we are a multidisciplinary design and Development studio, every brand identity we create is engineered to translate effortlessly into responsive web platforms, mobile apps, and scalable Figma design systems."
         }
       ],
       "strategy": {
-        "strategyTitle": "Our B2B Agile Brand Strategy Workflow",
-        "strategyDescription": "A collaborative workflow that crosses time zones and cultural boundaries.",
+        "strategyTitle": "Our Collaborative Brand Strategy Process",
+        "strategyDescription": "A structured, timezone-aligned workflow that takes your brand from discovery to a complete digital Brand Book.",
         "strategySteps": [
           {
-            "title": "1. Regional Market Audit",
-            "description": "We dive into timezone-friendly workshops to understand your target region (USA, UK, Europe, Australia), analyzing your SaaS model and direct global competitors."
+            "title": "1. Discovery & Creative Brief",
+            "description": "We begin with stakeholder workshops and our custom Creative Brief, auditing your market positioning, direct competitors, and target buyers across the USA, UK, Europe, and Australia."
           },
           {
-            "title": "2. High-Fidelity Conceptualization",
-            "description": "Our senior design talent translates the audit into conceptual moodboards, vector logos, and UI directions, prioritizing a clean and minimalist Silicon-Valley aesthetic."
+            "title": "2. Art Direction & Concept Exploration",
+            "description": "Our senior brand designers translate strategic insights into curated moodboards, custom vector marks, typography pairings, and visual directions with zero generic templates."
           },
           {
-            "title": "3. Asynchronous Iteration Cycle",
-            "description": "We deploy daily updates via Figma and Slack. We take your exact feedback on tone and spacing to lock in the perfect direction while you are sleeping in New York or London."
+            "title": "3. Collaborative Iteration Cycle",
+            "description": "Through overlapping working hours, Figma boards, and Loom walkthroughs, we refine spacing, tone, and visual hierarchy around clear, goal-driven feedback."
           },
           {
-            "title": "4. Final Component Delivery",
-            "description": "You receive a digital 'Brand Book' and accessible UI-Kit (Figma, SVG, AI) with 100% intellectual property ownership transfer."
+            "title": "4. Complete Brand Book & Asset Handoff",
+            "description": "You receive comprehensive brand guidelines, developer-ready Figma libraries, and full vector source files (SVG, AI, PDF) with 100% IP ownership transfer."
           }
         ]
       },
       "faqs": [
         {
-          "question": "How do you handle branding projects for USA/UK timezones?",
-          "answer": "Seamlessly. Comsci Technologies works with overlapping hours to ensure daily communication. We use Figma real-time boards so you feel like we are in your office in San Francisco or London."
+          "question": "How do you manage branding collaborations across USA, UK, and European time zones?",
+          "answer": "Seamlessly. Comsci maintains overlapping working hours with New York, London, and European teams, pairing live milestone reviews with real-time Figma boards and Loom walkthroughs."
         },
         {
-          "question": "What's the difference between simple Logo Design and an integrated Identity?",
-          "answer": "A logo is a mark; an identity is a system. It encompasses typography systems, color hierarchies, UI spacing frameworks, and guidelines on how to speak to the market in the USA or EU."
+          "question": "What's the difference between a logo design and a complete brand identity?",
+          "answer": "A logo is a single mark; a brand identity is a complete visual and strategic system, covering typography hierarchies, color palettes, grid rules, voice guidelines, and collateral templates so your brand stays consistent everywhere."
         },
         {
-          "question": "Will I have complete commercial rights to the final designs?",
-          "answer": "Absolutely. Once complete, you receive 100% commercial ownership of all source files (Figma, AI, SVG) to trademark anywhere in the world."
+          "question": "Will I receive full commercial rights and source files?",
+          "answer": "Yes. Upon completion, you receive 100% commercial IP ownership along with all editable source files (Figma, Adobe Illustrator, SVG, and print-ready exports)."
         },
         {
-          "question": "Can you design for specific luxury or lifestyle brands in Milan or Paris?",
-          "answer": "Yes. We combine bold art direction with sophisticated palettes that meet the high-end design expectations of European lifestyle and D2C fashion brands."
+          "question": "Can you refresh our existing brand without starting from scratch?",
+          "answer": "Absolutely. We regularly modernize established identities, preserving hard-earned brand equity while upgrading typography, palettes, digital guidelines, and web presentation."
         },
         {
-          "question": "How long does a typical B2B Brand project take?",
-          "answer": "Most projects take 2-4 weeks. We align our roadmap with your upcoming funding cycle or product launch timeline."
+          "question": "How long does a typical branding engagement take?",
+          "answer": "Most brand identity projects take 2–4 weeks, and we align milestones closely with your upcoming product launch, trade show, or fundraising timeline."
         },
         {
-          "question": "Do you provide Figma-ready files for our developers?",
-          "answer": "Yes. Your branding package includes a developer-ready Figma library, ensuring your dev team can implement your new look perfectly."
+          "question": "Do you deliver developer-ready Figma files?",
+          "answer": "Yes. Every branding engagement includes an organized Figma component and token library so your Development team or ours can implement the identity cleanly."
         }
       ]
     },
     {
       "id": 2,
-      "title": "UI/UX & Digital Product Design",
-      "subtitle": "Intuitive Experiences for SaaS, Fintech, & AI Platforms",
-      "meta_title": "UI UX Design Agency | London, NYC, & San Francisco Specialists",
-      "meta_description": "Premier UI/UX design agency specializing in SaaS platforms, Fintech dashboards, and AI products for high-growth startups in the USA, UK, and Europe.",
+      "title": "UI/UX & Product Design",
+      "subtitle": "Intuitive UI/UX & Product Design Built for Engagement and Conversion",
+      "meta_title": "UI/UX Design Agency | SaaS, Fintech & AI Product Specialists | Comsci",
+      "meta_description": "Award-winning UI/UX design agency crafting mobile-first interfaces, clickable Figma prototypes, scalable design systems, and WCAG-accessible experiences for SaaS, Fintech, and AI.",
       "image": "/images/services/ux-ui-design.svg",
       "image_full": "/images/services/ux-ui-design-2.svg",
-      "shortDescription": "Engineered for usability. We craft high-conversion interfaces and complex SaaS dashboards for leading tech startups in San Francisco, London, and beyond.",
-      "alt": "World-class UI/UX and Digital Product Design Agency - Comsci Technologies",
+      "shortDescription": "Mobile-first, user-centered digital product design. We turn complex SaaS, Fintech, and AI workflows into intuitive interfaces that elevate engagement, accessibility, and conversion.",
+      "alt": "World-class UI/UX and Digital Product Design Agency - Comsci",
       "button_text": "Optimize Your User Experience",
       "link": "ui-ux-design-agency-london-nyc-sf",
       "chips": [
@@ -155,250 +155,247 @@
           "name": "User Journey Mapping"
         },
         {
-          "name": "High-Fidelity Wireframes"
+          "name": "Clickable Figma Prototypes"
         },
         {
-          "name": "Design Systems (Figma)"
+          "name": "Scalable Design Systems"
         },
         {
           "name": "Conversion-Led UX"
         },
         {
-          "name": "Mobile-First Prototypes"
+          "name": "WCAG Accessibility Design"
         }
       ],
       "content": [
         {
           "tag": "p",
-          "content": "For modern users in London, Sydney, or San Francisco, usability isn't a feature it's the baseline. At Comsci Technologies, we are a specialist UI/UX agency that bridges the gap between engineering complexity and human-centric design. We help SaaS, Fintech, and AI startups translate fragmented data into intuitive, high-ROI digital experiences."
+          "content": "For modern digital users in New York, London, Toronto, or Sydney, clarity and usability are non-negotiable. At Comsci, we pair deep UX research with bespoke visual craft to transform complex SaaS, Fintech, and AI capabilities into clean, intuitive product experiences that users adopt effortlessly."
         },
         {
           "tag": "p",
-          "content": "Our approach blends deep UX research with a clean, high-tech aesthetic tailored to Western market expectations. We design digital products that drive engagement, reduce user churn, and help your platform capture a dominant market share in the most competitive regions."
+          "content": "Every interface we design is bespoke, mobile-first, and rooted in real user behavior, never recycled templates. From information architecture and low-fidelity wireframes to clickable Figma prototypes and scalable design systems, we build digital experiences that reduce churn, shorten onboarding, and drive measurable business results."
         },
         {
           "tag": "h2",
-          "content": "Human-Centric Interaction for Technical Products"
+          "content": "Human-Centered Product Design Across Complex Industries"
         },
         {
           "tag": "h3",
-          "content": "1. Data-Heavy SaaS Dashboards"
+          "content": "1. Data-Rich SaaS & Enterprise Dashboards"
         },
         {
           "tag": "p",
-          "content": "Operating in Toronto or Austin? We turn complex data sets into simple, navigable dashboards that empower your users and simplify business workflows."
+          "content": "We organize dense analytics, multi-role workflows, and configuration tools into calm, scannable dashboards that help teams make faster decisions without visual clutter."
         },
         {
           "tag": "h3",
-          "content": "2. Secure Fintech Interactivity"
+          "content": "2. Trust-Driven Fintech & Financial Platforms"
         },
         {
           "tag": "p",
-          "content": "Banking apps in London or Berlin need a balance of speed and trust. We design Fintech interfaces that focus on transaction security and clarity of action."
+          "content": "Financial products require both precision and reassurance. We design clear, transparent transaction flows, onboarding journeys, and portfolio views engineered for confidence and compliance."
         },
         {
           "tag": "h3",
-          "content": "3. AI Interaction Models (Gen-AI)"
+          "content": "3. Conversational & Generative AI Interfaces"
         },
         {
           "tag": "p",
-          "content": "As AI goes mainstream in SF and New York, we build the interfaces that allow users to interact with machine learning models seamlessly, driving platform stickiness."
+          "content": "Great AI products succeed when users immediately understand what the technology can do. We design intuitive prompt workflows, interactive demos, and transparent AI feedback patterns that build trust and retention."
         }
       ],
       "strategy": {
-        "strategyTitle": "Our Cross-Border Product Design Workflow",
-        "strategyDescription": "Rapid iteration designed for the speed of modern agile startups.",
+        "strategyTitle": "Our End-to-End UI/UX Design Process",
+        "strategyDescription": "Rapid, structured iteration from user research and wireframes to developer-ready handoff.",
         "strategySteps": [
           {
-            "title": "1. Discovery & Global Market IA",
-            "description": "We start with stakeholder workshops (in your timezone) to map out user personas and information architecture tailored for your local demographic."
+            "title": "1. Discovery, IA & User Journeys",
+            "description": "We map user personas, core jobs-to-be-done, and information architecture during timezone-aligned workshops so every screen serves a clear goal."
           },
           {
-            "title": "2. High-Fidelity UX Prototyping",
-            "description": "We create interactive, clickable prototypes in Figma. This allows your team in Sydney or NYC to test and validate flows before a single line of code is written."
+            "title": "2. Wireframing & Clickable Prototypes",
+            "description": "Before committing to visual polish or code, we build interactive Figma prototypes so your stakeholders can test navigation, validate flows, and refine early."
           },
           {
-            "title": "3. UI Mastery & Visual Systems",
-            "description": "We apply premium aesthetic trends common in London/NYC tech circles, developing a complete component library that is developer-ready."
+            "title": "3. High-Fidelity UI & Design Systems",
+            "description": "Our senior UI designers apply your brand language across responsive breakpoints, delivering a modular, token-driven Figma component library."
           },
           {
-            "title": "4. Iterative Stress Testing",
-            "description": "We conduct accessibility (WCAG) and usability checks to ensure the product works perfectly for international users across various device ecosystems."
+            "title": "4. WCAG Accessibility & Dev Handoff",
+            "description": "We audit contrast, hierarchy, and responsive states against WCAG standards and conduct written and verbal handoffs with Development to eliminate ambiguity."
           }
         ]
       },
       "faqs": [
         {
-          "question": "Can your team design for both Web and Native Mobile apps?",
-          "answer": "Absolutely. We specialize in responsive web platforms as well as native iOS/Android applications, following Human Interface Guidelines (Apple) and Material Design (Google)."
+          "question": "Can your team design for both responsive web platforms and native mobile apps?",
+          "answer": "Yes. We design responsive web applications across all breakpoints as well as native iOS and Android experiences aligned with Apple Human Interface Guidelines and Material Design."
         },
         {
-          "question": "How do you ensure our UI feels native to Western customers?",
-          "answer": "We study daily design shifts in the US and UK tech scenes. Our focus on clean, high-white-space design ensures your product looks native to London or New York users."
+          "question": "Do you use pre-built UI templates or design everything custom?",
+          "answer": "Every project is designed from the ground up around your brand, users, and product goals, ensuring bespoke originality and a scalable design system built specifically for your team."
         },
         {
-          "question": "We work in 2-week sprints. Can you integrate with us?",
-          "answer": "Yes. Our team is fluent in Agile/Scrum. We provide asynchronous design assets and Figma comments so your developers in the US or Europe are never delayed."
+          "question": "Can you integrate into our 2-week Agile development sprints?",
+          "answer": "Yes. Our designers work fluently within Agile/Scrum workflows, delivering annotated Figma components, edge-case states, and Loom walkthroughs ahead of each Development sprint."
         },
         {
-          "question": "Do you offer UX Audit services for existing apps?",
-          "answer": "Yes. If your retention is low, we can perform a full audit to find friction points and provide a redesign roadmap for your American or Australian audience."
+          "question": "Do you offer UX audits for existing websites or SaaS products?",
+          "answer": "Yes. If conversions or retention are lagging, we conduct a comprehensive UX & accessibility audit to pinpoint friction and deliver an actionable redesign roadmap."
         },
         {
-          "question": "Do you design with accessibility standards (WCAG) in mind?",
-          "answer": "Always. We ensure your UI meets global accessibility standards, which is a critical legal and usability requirement in the EU and North American markets."
+          "question": "Do you design with WCAG accessibility standards in mind?",
+          "answer": "Always. Accessibility is built into our typography, color contrast, focus states, and navigation structure to meet modern WCAG guidelines across North America and Europe."
         },
         {
-          "question": "What tools do you use?",
-          "answer": "We use Figma for real-time design, Slack for communication, and Loom for video design reviews to keep feedback loops short across timezones."
+          "question": "What collaboration tools does your UI/UX team use?",
+          "answer": "We collaborate in Figma for real-time design and prototyping, Slack for daily communication, and Loom for asynchronous design walkthroughs."
         }
       ]
     },
     {
       "id": 3,
-      "title": "Web Application & SaaS Development",
-      "subtitle": "Scalable Full-Stack Engineering for Global Scale Startups",
-      "meta_title": "Web App & SaaS Development Company | USA, UK, & Canada Specialists",
-      "meta_description": "Advanced web application and SaaS development agency. We build secure, high-scale software and digital platforms using Next.js, Python, and Laravel.",
+      "title": "Web App & SaaS Development",
+      "subtitle": "Custom Websites & Scalable SaaS Development Built for Growth",
+      "meta_title": "Custom Web Design & SaaS Development Agency | Comsci",
+      "meta_description": "Custom web design and full-stack SaaS development agency. We build mobile-first websites, headless CMS platforms, and scalable web apps with Next.js, React, Python, and WordPress.",
       "image": "/images/services/website-webapp.svg",
       "image_full": "/images/services/website-webapp-2.svg",
-      "shortDescription": "Full-cycle web engineering designed for the scale of Toronto, Berlin, Austin, and beyond. We build investor-ready products with Zero Technical Debt.",
-      "alt": "Advanced Custom Web Application Engineering for Global Startups - Comsci Technologies",
+      "shortDescription": "Mobile-first websites and full-stack SaaS applications engineered for speed, accessibility, and scale, never bloated templates. Built with Next.js, React, Python, and headless CMS.",
+      "alt": "Advanced Custom Web Application Development for Global Startups - Comsci",
       "button_text": "Discuss Your Project Scope",
       "link": "saas-web-development-usa-uk-canada-australia",
       "chips": [
         {
-          "name": "Custom SaaS Development"
+          "name": "Custom Website Design"
         },
         {
-          "name": "Full-Stack NextJS/React"
+          "name": "Full-Stack Next.js / React"
         },
         {
-          "name": "Next.js Performance Ops"
+          "name": "Headless CMS & WordPress"
         },
         {
-          "name": "Python/Django Backend"
+          "name": "Python / Django Backend"
         },
         {
-          "name": "Node.js Scale Engineering"
+          "name": "Node.js Scale Development"
         },
         {
-          "name": "AWS/Cloud Scalability"
+          "name": "Core Web Vitals Speed"
         },
         {
-          "name": "Fintech Security Logic"
+          "name": "GDPR & Security Architecture"
         },
         {
-          "name": "Third-Party API Experts"
+          "name": "Third-Party API Integrations"
         }
       ],
       "content": [
         {
           "tag": "p",
-          "content": "For fast-moving tech ventures in Canada, Australia, and the UK, your architecture determines your future. At Comsci Technologies, we engineering custom Web Applications that serve as the technical core of successful businesses. From high-frequency Fintech engines in London to AI-integrated SaaS in Toronto, we build software that is bulletproof and ultra-scalable."
+          "content": "Your website or web application is often the first meaningful interaction a buyer, investor, or partner has with your company. At Comsci, we create bespoke, mobile-first websites and scalable SaaS platforms using modern Development practices, combining clean architecture, responsive design, and technical SEO to attract target audiences, boost engagement, and drive measurable revenue."
         },
         {
           "tag": "p",
-          "content": "We move beyond the 'agency' label to act as your technical partners. We focus on modern tech stacks like NextJS, React, and Python, ensuring your code passes the rigorous technical due-diligence checks from venture capital firms in New York or Silicon Valley. Clean, secure, and ready for high-traffic growth."
+          "content": "Unlike agencies that start from rigid, off-the-shelf themes, every build at Comsci is custom-architected around your brand and business workflows. Whether you need a high-converting corporate site with a headless CMS, a custom WordPress platform, or a multi-tenant Next.js and Python SaaS application ready for VC due diligence, our Development team delivers clean, secure code with zero technical debt."
         },
         {
           "tag": "h2",
-          "content": "Technical Excellence for World-Class Software"
+          "content": "Custom Web Development That Performs Across Every Device"
         },
         {
           "tag": "h3",
-          "content": "1. Next.js & React Frontend Performance"
+          "content": "1. Mobile-First, Responsive & Accessible Builds"
         },
         {
           "tag": "p",
-          "content": "Web apps in San Francisco need to be lightning-fast. We use Next.js server-side rendering (SSR) to ensure maximum speed and a high-performance SEO footprint in global search results."
+          "content": "With search indexing and user journeys led by mobile, every interface we engineer is responsive across breakpoints, cross-browser verified, and structured around WCAG accessibility and Core Web Vitals performance."
         },
         {
           "tag": "h3",
-          "content": "2. Multi-Tenant SaaS Infrastructure"
+          "content": "2. Multi-Tenant SaaS & Headless CMS Architecture"
         },
         {
           "tag": "p",
-          "content": "We architect complex multi-tenancy models with isolated data structures, RBAC permissions, and global subscription billing integrations (Stripe/Paddle) tailored for London/NYC enterprises."
+          "content": "We build modular SaaS infrastructures with role-based permissions, Stripe/Paddle billing, and CRM/API integrations, alongside flexible headless CMS and custom WordPress setups that make content updates effortless for your marketing team."
         },
         {
           "tag": "h3",
-          "content": "3. GDPR, PIPEDA, & Privacy Engineering"
+          "content": "3. Privacy, Security & Post-Launch Support"
         },
         {
           "tag": "p",
-          "content": "Operating in Berlin or Toronto? We build with 'Privacy by Design,' implementing secure user authentication and data encryption that aligns with local privacy regulations."
+          "content": "Operating across the USA, UK, Canada, and EU? We build with Privacy by Design, aligning with GDPR and PIPEDA standards, and provide training guides, security updates, and ongoing optimization long after launch day."
         }
       ],
       "strategy": {
-        "strategyTitle": "Technical Roadmap to Deployment",
-        "strategyDescription": "Full transparency engineering from code-base setup to international cloud deployment.",
+        "strategyTitle": "Our Web & SaaS Development Process",
+        "strategyDescription": "Transparent, milestone-driven delivery from Creative Brief and architecture to CI/CD launch and training.",
         "strategySteps": [
           {
-            "title": "1. Tech-Stack & API Strategy",
-            "description": "We select the stack (Next.js, Python, or Node.js) that best fits your regional launch goals, ensuring a technical architecture that is modular and secure."
+            "title": "1. Creative Brief & Technical Architecture",
+            "description": "We align on business outcomes, CMS/backend structure, and the right stack (Next.js, React, Python, Node.js, or custom WordPress) to hit your timeline without shortcuts."
           },
           {
-            "title": "2. High-Velocity Agile Sprints",
-            "description": "We operate in bi-weekly sprints. Your team in Toronto or the UK receives a full demo and code check-in every 14 days, ensuring constant momentum."
+            "title": "2. Bi-Weekly Agile Sprint Demos",
+            "description": "Your team receives live staging previews and sprint demos every 14 days, keeping feedback tight and progress completely visible."
           },
           {
-            "title": "3. Security & Global Performance Tuning",
-            "description": "We optimize server performance and perform load testing. This ensures users in Sydney experience the same sub-second speeds as users in Berlin."
+            "title": "3. QA, Accessibility & Speed Tuning",
+            "description": "We run cross-device QA, load testing, Core Web Vitals optimization, and security audits so users in New York, London, and Sydney experience sub-second performance."
           },
           {
-            "title": "4. Automated CI/CD Deployment",
-            "description": "We deploy via automated pipelines to AWS or Google Cloud, handing over the full repository and all IP rights to you upon project completion."
+            "title": "4. Launch, Training & Long-Term Support",
+            "description": "We manage automated CI/CD deployment, deliver team training videos/guides, transfer 100% of your GitHub IP, and remain available for ongoing growth and maintenance."
           }
         ]
       },
       "faqs": [
         {
-          "question": "Which tech stack do you recommend for most Western startups?",
-          "answer": "For performance and developer availability, we recommend Next.js/React with TypeScript on the frontend and Node.js or Python for a secure backend."
+          "question": "Do you build websites from templates or completely custom?",
+          "answer": "Everything we build is 100% custom to your brand and goals. We never start from generic themes, ensuring faster load times, cleaner code, and an authentic digital presence."
         },
         {
-          "question": "Who owns the code? Can our in-house team in Toronto take it over?",
-          "answer": "You own 100% of the commercial IP. We provide well-documented code via GitHub so your internal team in Canada or the US can step in at any point."
+          "question": "Which tech stack do you recommend for modern web apps and SaaS?",
+          "answer": "For speed, SEO, and long-term maintainability, we typically recommend Next.js and React with TypeScript on the frontend, paired with Node.js, Python/Django, or Laravel on the backend, or headless CMS / custom WordPress for content-driven sites."
         },
         {
-          "question": "How do you manage the difference between London and Sydney time zones?",
-          "answer": "We align our internal rotations to offer 2-4 hours of direct crossover with your working day, combined with robust asynchronous status updates via Slack."
+          "question": "Who owns the source code and repository?",
+          "answer": "You retain 100% commercial IP ownership. All code is documented and delivered directly into your organization's GitHub repository."
         },
         {
-          "question": "Is the development GDPR compliant for the European market?",
-          "answer": "Yes. We build-in GDPR compliance from the start, handling cookie consents, data encryption, and localized data storage options where necessary."
+          "question": "How do you handle GDPR, PIPEDA, and web accessibility?",
+          "answer": "We build privacy compliance, secure authentication, encrypted data flows, and WCAG accessibility best practices directly into the architecture from day one."
         },
         {
-          "question": "Can you build an MVP for our first seed round in Austin/NY?",
-          "answer": "This is our specialty. We build lean, scalable MVPs that pass technical audits from investors while preserving your capital runway."
+          "question": "Can you build a lean MVP for our upcoming fundraising or product launch?",
+          "answer": "Yes. We specialize in scoping and shipping high-impact MVPs that validate market demand and pass investor technical due diligence without blowing your runway."
         },
         {
-          "question": "Can your team work inside our existing project tools (Jira/GitHub)?",
-          "answer": "Yes. We often act as a white-label engineering arm, integrating directly into your Slack channels and Jira workflows to operate as part of your team."
+          "question": "What happens after our website or SaaS platform launches?",
+          "answer": "Launch is just the beginning of the partnership. We provide team training, documentation, and ongoing maintenance packages covering security updates, backups, and feature iterations."
         },
         {
-          "question": "Do you provide API integration with US-based tools?",
-          "answer": "Yes. We are experts at integrating CRM (Salesforce/HubSpot), payments (Stripe), and marketing automations common in the US/UK business ecosystem."
+          "question": "Can you integrate with our existing CRM, analytics, and payment tools?",
+          "answer": "Yes. We routinely integrate Stripe, HubSpot, Salesforce, Cal.com, analytics pipelines, and custom third-party APIs."
         }
       ]
     },
     {
       "id": 4,
-      "title": "Mobile App Engineering",
-      "subtitle": "Native & Cross-Platform Apps for Startups in Austin, Vancouver, & London",
-      "meta_title": "Mobile App Development Company | Austin, Vancouver & London",
-      "meta_description": "Top mobile app development agency building high-performance iOS, Android, and Flutter applications for innovative startups in the USA, UK, and Canada.",
+      "title": "Mobile App Development",
+      "subtitle": "End-to-End Mobile App Development for iOS, Android & Cross-Platform",
+      "meta_title": "Mobile App Development Company | iOS, Android, React Native & Flutter | Comsci",
+      "meta_description": "Full-cycle mobile app development agency building scalable iOS, Android, Flutter, and React Native apps, from user research and clickable prototypes to App Store launch.",
       "image": "/images/services/mobile-app.svg",
       "image_full": "/images/services/mobile-app-2.svg",
-      "shortDescription": "Turn your mobile vision into a market-leading product. We build scalable iOS and Android apps for the high-growth startup hubs of Austin, Vancouver, and beyond.",
-      "alt": "Top-tier iOS and Android Mobile App Development for North American and UK Startups - Comsci Technologies",
+      "shortDescription": "We develop high-performing iOS, Android, Flutter, and React Native applications with end-to-end support, from discovery and clickable prototypes to App Store launch and lifecycle growth.",
+      "alt": "Top-tier iOS and Android Mobile App Development for North American and UK Startups - Comsci",
       "button_text": "Launch Your Mobile Product",
       "link": "mobile-app-development-company-usa-uk-canada-australia",
       "chips": [
-        {
-          "name": "Startup App Specialist"
-        },
         {
           "name": "iOS Swift Development"
         },
@@ -409,13 +406,16 @@
           "name": "Flutter Cross-Platform"
         },
         {
-          "name": "React Native Engineering"
+          "name": "React Native Development"
         },
         {
-          "name": "On-Demand App Solutions"
+          "name": "Startup MVP Specialists"
         },
         {
-          "name": "Social & Gaming Platforms"
+          "name": "On-Demand & Marketplace Apps"
+        },
+        {
+          "name": "IoT & Hardware Sync"
         },
         {
           "name": "Fintech Mobile Security"
@@ -424,120 +424,116 @@
       "content": [
         {
           "tag": "p",
-          "content": "In the fast-moving tech corridors of Austin, Texas, and Vancouver, BC, mobile innovation is the primary driver of startup success. At Comsci Technologies, we bridge the gap between world-class mobile engineering and the entrepreneurial spirit of North America and the UK. We specialize in building high-performance iOS and Android applications that aren't just functional they are designed to top the App Store charts and secure your next round of funding."
+          "content": "Great mobile products feel effortless from the very first tap. At Comsci, we design and engineer native iOS, Android, React Native, and Flutter applications that pair refined mobile UX with resilient backend architecture, helping ambitious founders and enterprises launch faster, delight users, and scale across global markets."
         },
         {
           "tag": "p",
-          "content": "Whether you are disrupting the on-demand economy, building the next viral social platform, or engineering a secure mobile fintech wallet, our cross-platform and native experts provide the technical firepower you need. We leverage frameworks like Flutter and React Native to offer 'Silicon-Valley-grade' development speed with the global cost-efficiency of our offshore center, helping you stretch your startup's runway."
+          "content": "Every mobile build begins with understanding your users, business model, and core product goals before a single line of code is written. From clickable Figma prototypes and developer-ready handoffs to Agile sprint demos, device QA, and App Store / Google Play submissions, we support the entire product lifecycle."
         },
         {
           "tag": "h2",
-          "content": "Custom Mobile Solutions for Tier-1 Markets"
+          "content": "Mobile Capabilities Built for Scale & Reliability"
         },
         {
           "tag": "p",
-          "content": "Users in Vancouver, London, and Austin expect seamless performance and native-level responsiveness. We engineer apps that respect these expectations while utilizing the latest device features."
+          "content": "Whether launching a lean MVP or modernizing a complex enterprise platform, we select the architecture that maximizes speed, maintainability, and native responsiveness."
         },
         {
           "tag": "h3",
-          "content": "1. On-Demand & Marketplaces (Hyper-Growth)"
+          "content": "1. Native iOS & Android + Cross-Platform (Flutter & React Native)"
         },
         {
           "tag": "p",
-          "content": "We build real-time mobile architectures for delivery, service, and rental marketplaces. Our expertise includes complex GPS tracking, secure payment gateway integrations (Apple Pay/Stripe), and ultra-responsive real-time notifications."
+          "content": "We build platform-independent apps with React Native and Flutter for rapid dual-platform velocity, alongside native Swift and Kotlin Development for hardware-intensive, Bluetooth/IoT, or high-performance experiences."
         },
         {
           "tag": "h3",
-          "content": "2. Social & Community Platforms"
+          "content": "2. On-Demand, Marketplace & Community Platforms"
         },
         {
           "tag": "p",
-          "content": "Engage your audience with high-speed video processing, secure chat features, and gamified interaction models. We ensure your social app remains performant as your user base grows across time zones from New York to Sydney."
+          "content": "Our team engineers real-time mobile ecosystems featuring live GPS tracking, instant push notifications, in-app chat, media streaming, and seamless Stripe or Apple Pay checkout."
         },
         {
           "tag": "h3",
-          "content": "3. High-Security Fintech & Wallet Apps"
+          "content": "3. High-Security Fintech & Healthcare Mobile Apps"
         },
         {
           "tag": "p",
-          "content": "Banking on-the-go requires uncompromising security. We implement biometric authentication (FaceID/TouchID), high-level encryption at rest, and compliance-first data handling tailored for UK and Canadian fintech standards."
+          "content": "Security is engineered into every layer, biometric authentication (FaceID/TouchID), encrypted storage, secure APIs, and strict alignment with HIPAA, GDPR, and financial compliance standards."
         },
         {
           "tag": "h3",
-          "content": "4. MVP Development for Quick Fundraising"
+          "content": "4. Rapid MVP Development for Market Validation"
         },
         {
           "tag": "p",
-          "content": "Need a polished, functional prototype to show VCs in Austin? Our rapid mobile prototyping cycle allows you to launch a robust MVP on both iOS and Android stores in as little as 6-8 weeks."
+          "content": "Need a polished, investor-ready mobile product on both stores quickly? Our focused MVP sprints bring core hero features to life in 6–8 weeks so you can test with real users and raise with confidence."
         }
       ],
       "strategy": {
-        "strategyTitle": "Mobile-First Strategic Roadmap",
-        "strategyDescription": "A hyper-efficient engineering process optimized for cross-border startup collaboration.",
+        "strategyTitle": "Our End-to-End Mobile App Process",
+        "strategyDescription": "A transparent, Agile lifecycle from research and clickable prototypes to App Store release and iteration.",
         "strategySteps": [
           {
-            "title": "1. Product Definition & MVP Scope",
-            "description": "We identify your core 'Hero Features' and define the tech stack (Native vs. Flutter/React Native) that best suits your user base in markets like London or Austin."
+            "title": "1. Research, Knowledge Transfer & MVP Scope",
+            "description": "We benchmark industry comparables, define user roles, and prioritize your hero features and tech stack (Native vs. Flutter/React Native)."
           },
           {
-            "title": "2. High-Fidelity Mobile UX Design",
-            "description": "Our designers build clickable Figma prototypes that focus on 'thumb-reach' ergonomics and fluid animations, ensuring your app feels modern and premium."
+            "title": "2. Wireframing & Clickable Mobile Prototypes",
+            "description": "We validate system architecture and thumb-friendly UX with interactive Figma prototypes, refining user flows before development begins."
           },
           {
-            "title": "3. Scalable Feature Engineering",
-            "description": "Our developers write clean, maintainable code with a modular backend. This ensures your app is ready to scale from 1,000 to 1,000,000 users without a rebuild."
+            "title": "3. Agile Sprints & Bi-Weekly Demo Days",
+            "description": "Our engineers build modular frontend and API code in Scrum sprints, walking your team through live builds at every demo day."
           },
           {
-            "title": "4. QA & Multi-Platform Launch",
-            "description": "We run tests across various iPhone and Android hardware models. We handle the entire App Store (Apple) and Play Store (Google) submission process for you."
+            "title": "4. Device QA & Store Submissions",
+            "description": "We test thoroughly across iOS and Android hardware profiles and manage the complete Apple App Store and Google Play review process."
           },
           {
-            "title": "5. Lifecycle & Growth Support",
-            "description": "Post-launch, we provide continuous maintenance to ensure your app remains compatible with the latest OS versions (iOS 17+ and Android 14+)."
+            "title": "5. Post-Launch Iteration & OS Maintenance",
+            "description": "Once real users interact with your app, we support ongoing feature iterations, analytics tuning, and compatibility with new iOS and Android releases."
           }
         ]
       },
       "faqs": [
         {
-          "question": "Should I choose Native (Swift/Kotlin) or Cross-Platform (Flutter/React Native)?",
-          "answer": "For 90% of startups in Austin and Vancouver, Cross-Platform (Flutter or React Native) is the best choice it saves up to 40% in cost and offers a single codebase for both platforms with native performance. We only recommend Native if your app requires heavy hardware processing or complex AR features."
+          "question": "Should we build Native (Swift/Kotlin) or Cross-Platform (Flutter/React Native)?",
+          "answer": "For most startups and SaaS products, Flutter or React Native is ideal, delivering near-native performance from a single codebase while cutting development time and cost by up to 40%. We recommend Native Swift/Kotlin when deep hardware, AR, or specialized IoT integrations require it."
         },
         {
-          "question": "How do your costs compare to local agencies in Vancouver or Austin?",
-          "answer": "By utilizing our premium Indian engineering center, we provide the same quality as a boutique Austin agency at 50-60% of the cost. This allows you to allocate more capital toward user acquisition and marketing."
+          "question": "Do you validate the mobile UX before writing code?",
+          "answer": "Yes. We build clickable, high-fidelity Figma prototypes first so you can experience every screen and user flow, gather stakeholder feedback, and refine before Development starts."
         },
         {
-          "question": "Who owns the App Store accounts and the source code?",
-          "answer": "You do. We assist you in setting up your own Apple Developer and Google Play Console accounts. All source code is delivered via GitHub to your organization with full 100% intellectual property ownership."
+          "question": "Who owns the App Store accounts and source code?",
+          "answer": "You do. We help set up your own Apple Developer and Google Play Console accounts and deliver 100% of the documented source code to your GitHub organization."
         },
         {
-          "question": "Will my app be designed for global accessibility?",
-          "answer": "Yes. We design with WCAG compliance for USA and Canadian standards, ensuring high readability and navigation accessibility, which is essential for mainstream app success."
+          "question": "Are your mobile apps designed for accessibility?",
+          "answer": "Yes. We follow WCAG mobile accessibility guidelines alongside Apple and Google platform standards to ensure high legibility and inclusive navigation."
         },
         {
-          "question": "How do you handle backend integrations for mobile apps?",
-          "answer": "We develop secure Node.js or Python-based APIs that serve as the 'brain' of your mobile app, ensuring it can connect seamlessly to CRMs, payment gateways like Stripe, and data analytics tools."
+          "question": "Do you build the backend APIs and admin dashboards too?",
+          "answer": "Yes. We architect scalable Node.js, Python, or Laravel APIs and web admin portals so your mobile app connects seamlessly to databases, CRMs, and payment gateways."
         },
         {
-          "question": "What happens after the app is launched in the store?",
-          "answer": "The launch is just the beginning. We offer dedicated maintenance packages that cover bug fixes, OS updates, and periodic feature additions based on user feedback and reviews."
-        },
-        {
-          "question": "Do you help with mobile app monetization strategy?",
-          "answer": "Absolutely. We can integrate in-app purchases, subscription models (RevenueCat), or ad-networks (AdMob) depending on how you plan to generate revenue in the global market."
+          "question": "What support do you provide after the app launches?",
+          "answer": "We provide ongoing maintenance, crash/performance monitoring, OS version upgrades, and continuous feature sprints informed by real user feedback."
         }
       ]
     },
     {
       "id": 5,
       "title": "AI & Machine Learning",
-      "subtitle": "Next-Gen Predictive Solutions for Healthcare, Fintech & Enterprise AI",
-      "meta_title": "AI Development & Machine Learning | Boston & Amsterdam Specialists",
-      "meta_description": "Custom AI and machine learning development agency. We build predictive models, NLP solutions, and enterprise AI automation for high-growth tech startups.",
+      "subtitle": "Future-Ready AI Software, LLM Integrations & Predictive Systems",
+      "meta_title": "AI Software Development & Machine Learning Agency | Comsci",
+      "meta_description": "Custom AI and machine learning Development agency. We build intuitive AI product interfaces, custom LLM workflows, predictive analytics, and GDPR/HIPAA-compliant automation.",
       "image": "/images/services/ai-ml.svg",
       "image_full": "/images/services/ai-ml-2.svg",
-      "shortDescription": "Leverage high-fidelity predictive models and AI automation. We build custom intelligence for health-tech and data-heavy enterprises in Boston, Amsterdam, and Silicon Valley.",
-      "alt": "Advanced Custom AI Development and Machine Learning Solutions by Comsci Technologies",
+      "shortDescription": "Turn complex AI and machine learning models into reliable, intuitive products. We engineer custom LLM workflows, predictive analytics, and enterprise automation built with privacy by design.",
+      "alt": "Advanced Custom AI Development and Machine Learning Solutions by Comsci",
       "button_text": "Architect Your AI Strategy",
       "link": "custom-ai-solutions-boston-amsterdam",
       "chips": [
@@ -551,7 +547,7 @@
           "name": "Predictive Healthtech Models"
         },
         {
-          "name": "Amsterdam Data Standards"
+          "name": "AI Product UI/UX"
         },
         {
           "name": "Natural Language Processing"
@@ -560,121 +556,117 @@
           "name": "Enterprise AI Automation"
         },
         {
-          "name": "Computer Vision Engineering"
+          "name": "Computer Vision Development"
         },
         {
-          "name": "Boston Biotech AI Strategy"
+          "name": "GDPR & HIPAA Compliance"
         }
       ],
       "content": [
         {
           "tag": "p",
-          "content": "In the innovation-rich environments of Boston and Amsterdam, the goal isn't just to use AI, but to dominate your sector through predictive intelligence. At Comsci Technologies, we are an elite AI Development company specializing in translating complex business datasets into autonomous decision-making systems. From biotech startups in Cambridge, MA, to data-heavy fintechs in the Netherlands, we provide the offshore engineering depth required to build sophisticated, compliant, and highly accurate AI models."
+          "content": "Adopting AI is no longer about novelty, it is about solving real operational bottlenecks and building defensible product value. At Comsci, we design and engineer practical, production-grade AI software that translates complex datasets and machine learning models into clear, dependable user experiences for startups and enterprises worldwide."
         },
         {
           "tag": "p",
-          "content": "We bridge the gap between abstract academic research and practical commercial deployment. By utilizing the latest frameworks in Generative AI, Computer Vision, and Predictive Analytics, our team ensures your enterprise isn't just reacting to the market, but anticipating it. We deliver Indian engineering efficiency with a strict adherence to Western security and ethical AI standards, making us the preferred choice for startups scaling across the USA and Europe."
+          "content": "What sets our AI studio apart is the combination of deep machine learning Development and human-centered UI/UX. Whether you need custom LLM orchestration, predictive analytics, computer vision, or interactive AI product interfaces, we build secure, scalable systems engineered to meet strict North American and European data privacy standards."
         },
         {
           "tag": "h2",
-          "content": "Specialized AI Solutions for Competitive Global Verticals"
+          "content": "Specialized AI Solutions Built for Real-World Workflows"
         },
         {
           "tag": "p",
-          "content": "High-tier markets require domain-specific intelligence. Our engineering teams focus on high-impact sectors that lead today's digital economy:"
+          "content": "We tailor every model, API integration, and interface to the realities of your industry, prioritizing accuracy, explainability, and measurable ROI:"
         },
         {
           "tag": "h3",
-          "content": "1. Healthtech & Biotech (The Boston Hub Standard)"
+          "content": "1. Healthtech & Clinical Intelligence"
         },
         {
           "tag": "p",
-          "content": "Leveraging Boston's healthcare excellence, we build AI models for diagnostic support, genomic data analysis, and predictive patient monitoring. Our focus is on accuracy, data integrity, and strict HIPAA compliance design."
+          "content": "From contactless vital-sign scanning (such as our NuAI mobile health platform) to diagnostic decision support and patient monitoring, we build accurate, HIPAA-aligned healthtech intelligence."
         },
         {
           "tag": "h3",
-          "content": "2. Logistics & Data Analytics (The Amsterdam Advantage)"
+          "content": "2. Custom LLM Integrations & NLP Workflows"
         },
         {
           "tag": "p",
-          "content": "For the logistical hubs of Europe, we engineer predictive supply chain models and computer vision systems for warehouse automation. We ensure every AI system adheres to European GDPR privacy regulations."
+          "content": "We engineer private retrieval-augmented generation (RAG), intelligent document processing, and domain-specific conversational assistants that streamline enterprise workflows without leaking proprietary data."
         },
         {
           "tag": "h3",
-          "content": "3. NLP & Conversational Intelligence (Global SaaS)"
+          "content": "3. Predictive Analytics & Operations Automation"
         },
         {
           "tag": "p",
-          "content": "We build custom Large Language Model (LLM) integrations and high-precision Natural Language Processing (NLP) tools that automate complex customer workflows and sentiment analysis for global B2B software companies."
+          "content": "We turn historical operational, supply chain, and customer data into forecasting models and automated decision pipelines, engineered with full GDPR compliance."
         },
         {
           "tag": "h3",
-          "content": "4. Fraud Detection & Secure Fintech AI"
+          "content": "4. Intuitive AI Product Interfaces & Interactive Demos"
         },
         {
           "tag": "p",
-          "content": "Our machine learning models help secure the fintech corridors of London and New York. By identifying anomalous behavior patterns in real-time, we help platform founders mitigate risk and reduce transaction losses automatically."
+          "content": "Even the smartest model fails if users can't navigate it. We craft clean, trustworthy AI interfaces and live product demos that make complex capabilities immediately clear to buyers and investors."
         }
       ],
       "strategy": {
-        "strategyTitle": "An Agile ML Engineering Framework",
-        "strategyDescription": "From data feasibility to cross-border model deployment, our workflow is transparent and evidence-based.",
+        "strategyTitle": "Our Evidence-Based AI Development Process",
+        "strategyDescription": "From data feasibility and architecture to MLOps deployment and continuous model monitoring.",
         "strategySteps": [
           {
-            "title": "1. Data Audit & Feasibility",
-            "description": "We analyze your existing data structure (Common in Boston Biotech/Healthtech) to determine model feasibility and ROI before the first line of code is written."
+            "title": "1. Data Audit & ROI Feasibility",
+            "description": "Before writing model code, we evaluate your data quality, privacy boundaries, and business KPIs to confirm technical feasibility and expected impact."
           },
           {
-            "title": "2. Custom Model Architecture Design",
-            "description": "Our AI architects design a custom neural network or machine learning framework tailored to your specific goals, ensuring it remains performant as your platform scales."
+            "title": "2. Model & Interface Architecture",
+            "description": "Our AI architects and UX designers co-design the neural network, LLM pipeline, and human-in-the-loop interface so accuracy and usability evolve together."
           },
           {
-            "title": "3. Iterative Training & Performance Tuning",
-            "description": "We utilize GPU-accelerated cloud clusters to train models, refining parameters until we achieve the 'Golden Standard' of accuracy expected in the Amsterdam/US tech ecosystems."
+            "title": "3. Iterative Training & Evaluation",
+            "description": "We train, benchmark, and fine-tune models on GPU-accelerated cloud infrastructure against clear precision, latency, and safety thresholds."
           },
           {
-            "title": "4. MLOps Integration & Deployment",
-            "description": "We integrate your new AI into your existing app infrastructure (React, Python, or Mobile), setting up continuous monitoring to ensure the model learns and evolves over time."
+            "title": "4. MLOps Integration & Monitoring",
+            "description": "We deploy cleanly into your React, Python, or mobile stack via AWS, GCP, or Azure with automated observability and continuous improvement."
           }
         ]
       },
       "faqs": [
         {
-          "question": "How do you manage AI projects across USA and Europe timezones?",
-          "answer": "We maintain active crossover hours for live reviews. Using collaborative MLOps tools and automated testing pipelines, your data teams in Boston or Amsterdam can monitor model performance in real-time."
+          "question": "How do you manage AI collaboration across USA and European time zones?",
+          "answer": "We maintain overlapping working hours for live reviews and use shared MLOps dashboards, staging demos, and automated test metrics so your team stays informed in real time."
         },
         {
-          "question": "Who owns the intellectual property and the trained AI models?",
-          "answer": "You own 100% of the custom algorithms, trained model weights, and the code. We ensure that your data is handled via private secure servers so your proprietary information never leaves your ecosystem."
+          "question": "Who owns the custom code, prompts, and trained AI models?",
+          "answer": "You retain 100% ownership of all custom algorithms, pipelines, trained weights, and source code. All data is processed within private, isolated environments."
         },
         {
-          "question": "How do your costs compare to AI agencies in Boston or Amsterdam?",
-          "answer": "High-end AI talent is extremely scarce and expensive in the US/EU. We offer PhD-level engineering seniority at a significantly optimized cost-point, helping startups maintain a longer development runway while building superior tech."
+          "question": "Can you ensure our AI application is GDPR and HIPAA compliant?",
+          "answer": "Yes. Privacy by Design is core to our architecture, implementing data masking, encrypted transit, role-based access, and regional cloud storage protocols."
         },
         {
-          "question": "Can you ensure our AI model is GDPR or HIPAA compliant?",
-          "answer": "Absolutely. Security is part of our design philosophy. We implement data-masking, encrypted transit, and regional storage protocols to ensure compliance with European and North American data privacy laws."
+          "question": "Which technologies and frameworks do you use for AI & ML?",
+          "answer": "We build primarily with Python, PyTorch, TensorFlow, LangChain/OpenAI/Gemini APIs, and Hugging Face, deployed on AWS SageMaker, Google Cloud Vertex AI, or Azure."
         },
         {
-          "question": "Which tech stack do you use for Machine Learning?",
-          "answer": "We primarily work with Python, PyTorch, and TensorFlow, utilizing OpenAI integrations or Hugging Face for custom LLM projects. We deploy on AWS Sagemaker, Google Cloud Vertex AI, or Microsoft Azure."
-        },
-        {
-          "question": "Do we need huge datasets to start our AI project?",
-          "answer": "Not necessarily. We can use Transfer Learning or Synthetic Data generation techniques to build effective MVPs for startups that are still in their data-collection phase in Austin or Vancouver."
+          "question": "Do we need massive proprietary datasets before starting an AI project?",
+          "answer": "Not always. Using foundation models, RAG architectures, transfer learning, and structured synthetic evaluation, we can ship high-value AI MVPs while your proprietary dataset grows."
         }
       ]
     },
     {
       "id": 6,
-      "title": "Technical SEO & Search Performance",
-      "subtitle": "Foundational Organic Growth for E-commerce & Digital Media",
-      "meta_title": "Technical SEO Agency | Los Angeles, Barcelona & Global Markets",
-      "meta_description": "Boost organic search visibility with technical SEO. We build fast, schema-optimized websites that rank and convert across competitive global markets.",
+      "title": "Technical SEO Performance",
+      "subtitle": "Search-First Web Architecture, Core Web Vitals & Organic Growth",
+      "meta_title": "Technical SEO & Web Performance Agency | Comsci",
+      "meta_description": "Technical SEO and Core Web Vitals Development agency. We build fast, schema-rich, mobile-first web architectures designed to rank and convert across competitive global markets.",
       "image": "/images/services/seo.svg",
       "image_full": "/images/services/seo-2.svg",
-      "shortDescription": "We build the architectural foundation for search dominance. Our technical SEO ensures your site outranks competitors in high-competition markets like LA and Barcelona.",
-      "alt": "Advanced Technical SEO Foundation and Organic Performance Architecture - Comsci Technologies",
+      "shortDescription": "Rank higher with search-first Development. We optimize Core Web Vitals, structured schema markup, semantic HTML, and international SEO foundations built to capture high-intent organic traffic.",
+      "alt": "Advanced Technical SEO Foundation and Organic Performance Architecture - Comsci",
       "button_text": "Optimize Your Search Performance",
       "link": "technical-seo-services-los-angeles-barcelona",
       "chips": [
@@ -685,133 +677,125 @@
           "name": "E-commerce SEO Foundation"
         },
         {
-          "name": "Core Web Vitals Optmization"
+          "name": "Core Web Vitals Optimization"
         },
         {
           "name": "Schema Markup Architecture"
         },
         {
-          "name": "Media Platform Strategy"
+          "name": "Semantic HTML Hierarchy"
         },
         {
-          "name": "International SEO Setup"
+          "name": "International Hreflang Setup"
         },
         {
-          "name": "Barcelona Tech Compliance"
+          "name": "AI Search Readiness"
         },
         {
-          "name": "LA Digital Media Reach"
+          "name": "Conversion Rate Optimization"
         }
       ],
       "content": [
         {
           "tag": "p",
-          "content": "In high-traffic digital hubs like Los Angeles and Barcelona, ranking on the first page isn't just about keywords it’s about having a superior technical architecture. At Comsci Technologies, we bridge the gap between complex web development and organic visibility. We specialize in building 'Search-First' foundations for e-commerce brands and media platforms that need to handle millions of impressions from a global audience."
+          "content": "Great content cannot rank on a broken technical foundation. In competitive search landscapes across North America, the UK, and Europe, organic visibility starts with clean code, fast mobile rendering, and clear semantic hierarchy. At Comsci, we unite web Development with Technical SEO, building search-first architectures that search engines and AI discovery platforms understand effortlessly."
         },
         {
           "tag": "p",
-          "content": "Unlike generalist agencies, we focus on 'Infrastructure SEO.' We optimize your site’s code, speed, and mobile responsiveness from day one, ensuring Google’s crawlers prioritize your content. By delivering Silicon-Valley-level technical performance with a data-driven focus on your specific local markets, we prepare your brand to scale leads and revenue without the high cost of paid traffic."
+          "content": "From semantic H1–H4 structuring and JSON-LD schema markup to edge caching and Core Web Vitals tuning, we eliminate technical bottlenecks so every page you publish has the speed, crawlability, and authority to rank and convert."
         },
         {
           "tag": "h2",
-          "content": "Why Leading Media & E-commerce Hubs Partner with Us"
+          "content": "Infrastructure SEO Built for Modern Search & Conversion"
         },
         {
           "tag": "h3",
-          "content": "1. Los Angeles: Content & Media Dominance"
+          "content": "1. Semantic Structure & Rich Schema Markup"
         },
         {
           "tag": "p",
-          "content": "For the entertainment and creative industries of LA, your digital content is your brand. We implement sophisticated Schema Markups and high-speed delivery pipelines that ensure your videos and articles appear as rich snippets, capturing the lion's share of US search clicks."
+          "content": "We implement structured JSON-LD data (Organization, Service, Product, FAQ, Article, and Breadcrumb schemas) alongside clean heading hierarchies so your brand captures rich search real estate and AI-powered answer citations."
         },
         {
           "tag": "h3",
-          "content": "2. Barcelona: E-commerce & Direct-to-Consumer Growth"
+          "content": "2. E-Commerce & Multi-Region Architecture"
         },
         {
           "tag": "p",
-          "content": "Targeting the European digital consumer? We optimize your store's architecture for performance across Europe, ensuring multilingual URL structures and localized metadata that satisfy both search algorithms and diverse user expectations."
+          "content": "Scaling internationally? We engineer clean URL taxonomies, canonical rules, XML sitemaps, and multilingual hreflang configurations for Shopify, WooCommerce, WordPress, and Next.js platforms."
         },
         {
           "tag": "h3",
-          "content": "3. Speed & Performance (Core Web Vitals)"
+          "content": "3. Core Web Vitals & Mobile-First Speed"
         },
         {
           "tag": "p",
-          "content": "Google prioritizes speed. Our developers minify code, optimize asset delivery, and leverage edge-computing to ensure your site hits a 90+ Lighthouse score the critical competitive edge in the crowded markets of London and NYC."
+          "content": "Google evaluates your site mobile-first. We optimize asset delivery, bundle sizes, image formats, and rendering paths to push Lighthouse performance into the 90+ green zone, lifting both rankings and conversion rates."
         },
         {
           "tag": "h2",
-          "content": "Architecting Organic Success: Foundation is the first step to authority."
+          "content": "Strong technical foundations turn organic impressions into qualified pipeline."
         }
       ],
       "strategy": {
-        "strategyTitle": "Technical SEO Architecture Workflow",
-        "strategyDescription": "We treat SEO as an engineering problem, building a robust core for long-term search ranking.",
+        "strategyTitle": "Our Technical SEO Development Process",
+        "strategyDescription": "We treat organic search performance as a measurable Development discipline from day one.",
         "strategySteps": [
           {
-            "title": "1. Multi-Regional Competitor Audit",
-            "description": "We analyze your top competitors in LA and Europe to map out a technical blueprint that exploits their structural weaknesses."
+            "title": "1. Crawlability & Competitor Audit",
+            "description": "We audit your current site architecture, indexation, and top-ranking competitors to uncover high-leverage technical gaps."
           },
           {
-            "title": "2. High-Performance URL & Code Structuring",
-            "description": "We develop a logical, flat URL architecture and clean code structure that allows Google’s bots to crawl your site faster and with more precision."
+            "title": "2. Semantic HTML & URL Restructuring",
+            "description": "We establish logical, clean URL paths, canonical tags, and disciplined H1–H4 keyword placement across core landing and service pages."
           },
           {
-            "title": "3. On-Page Data Integration (Schema & Rich Snippets)",
-            "description": "We implement structured data for your products and services, allowing you to occupy more real estate on the Search Results Page with reviews, prices, and FAQs."
+            "title": "3. JSON-LD Schema & Rich Snippets",
+            "description": "We deploy tailored structured data across services, FAQs, projects, and articles to strengthen search visibility and AI discovery."
           },
           {
-            "title": "4. Performance Optimization (Lighthouse 90+)",
-            "description": "Through advanced caching and image compression, we ensure your site passes the 'Core Web Vitals' check, a major ranking factor in Tier-1 countries."
+            "title": "4. Core Web Vitals & Mobile Tuning",
+            "description": "Through asset optimization, code splitting, and caching, we bring LCP, INP, and CLS metrics into Google's top performance tier."
           },
           {
-            "title": "5. Handover & Post-Index Audit",
-            "description": "We provide a search-ready dashboard and monitor your initial indexing to ensure your technical foundation is yielding high organic momentum."
+            "title": "5. Indexing Verification & Analytics Handover",
+            "description": "We verify Search Console indexation, configure conversion analytics, and equip your team with clear reporting post-launch."
           }
         ]
       },
       "faqs": [
         {
-          "question": "Do you offer monthly SEO content writing?",
-          "answer": "No. Comsci Technologies specializes in Technical SEO Architecture. We build the engine; we ensure your code, site speed, and schema are perfect so that when you *do* hire content writers, your rankings skyrocket immediately."
+          "question": "How is Technical SEO different from monthly blog writing?",
+          "answer": "Technical SEO focuses on the underlying Development, site speed, mobile responsiveness, crawlability, semantic HTML, canonicals, and schema markup, so your site actually ranks and converts when you publish content or launch campaigns."
         },
         {
-          "question": "What is the benefit of a technical audit before launch?",
-          "answer": "Most agencies start with content, but if your site has slow code or broken tags, content won't rank. We fix the foundation, which is why startups in Los Angeles and Barcelona choose us for the technical edge."
+          "question": "Why run a technical SEO audit before a website redesign or launch?",
+          "answer": "Redesigns often accidentally drop traffic through broken redirects, missing meta tags, or heavy scripts. Auditing upfront preserves equity and ensures your new site launches stronger on Google from day one."
         },
         {
-          "question": "Will you set up our site for International markets (USA, EU, UK)?",
-          "answer": "Yes. We implement Hreflang tags and localized XML sitemaps to ensure Google shows the correct currency and language versions to users across the globe."
+          "question": "Can you configure our site for international markets (USA, UK, EU, Australia)?",
+          "answer": "Yes. We implement clean regional URL structures, hreflang tags, localized metadata, and segmented XML sitemaps for multi-region visibility."
         },
         {
-          "question": "Can you fix our site’s Google Lighthouse / Core Web Vitals score?",
-          "answer": "Absolutely. This is our technical specialty. We rewrite inefficient frontend code to move your performance score into the 90-100 green zone, directly influencing your ranking."
+          "question": "Can you improve our Google Lighthouse and Core Web Vitals scores?",
+          "answer": "Yes. Optimizing frontend rendering, images, fonts, and third-party scripts to reach 90+ Lighthouse scores is one of our core Development specialties."
         },
         {
-          "question": "Is Technical SEO included in the initial development cost?",
-          "answer": "Basic foundational SEO is part of every build. For advanced E-commerce schema and heavy media sites, we offer a dedicated Strategic Search Engineering package."
-        },
-        {
-          "question": "How long does it take to see organic results?",
-          "answer": "With a superior technical foundation, most brands in digital-heavy markets like LA see structural improvements in crawling and initial indexing within 2 to 4 weeks."
-        },
-        {
-          "question": "How do you handle Google's AI-search updates?",
-          "answer": "By prioritizing clean data and Schema markup, we make it easy for AI-powered search engines to understand your site's intent, future-proofing your business against algorithm shifts."
+          "question": "How does clean schema markup help with AI search engines?",
+          "answer": "Structured JSON-LD and clear heading hierarchy make your services, capabilities, and FAQs machine-readable, helping both traditional search engines and AI search assistants surface your brand accurately."
         }
       ]
     },
     {
       "id": 7,
-      "title": "Video Production & Art Direction",
-      "subtitle": "Bespoke Visual Narratives for Luxury & Lifestyle Brands",
-      "meta_title": "Creative Art Direction & Video Production | Paris & Los Angeles",
-      "meta_description": "Creative agency specializing in fashion film, luxury branding, and motion graphics. High-end art direction for studios in Paris, London, and Los Angeles.",
+      "title": "Video Editing & Art Direction",
+      "subtitle": "Compelling Brand Films, Product Demos & Motion Graphics",
+      "meta_title": "Video Production, Motion Graphics & Art Direction | Comsci",
+      "meta_description": "Creative video production and art direction studio crafting brand story films, software product demos, explainer animations, and social campaigns for modern global brands.",
       "image": "/images/services/video-art.svg",
       "image_full": "/images/services/video-art-2.svg",
-      "shortDescription": "Cinematic visual storytelling crafted for the aesthetic capitals of the world. High-end art direction for luxury fashion and creative media startups.",
-      "alt": "Cinematic Video Production and High-End Art Direction for Luxury Fashion Brands - Comsci Technologies",
+      "shortDescription": "Tell visual stories that resonate. From brand anthems and SaaS product demos to 3D motion graphics and post-production, we craft cinematic narratives that elevate your brand.",
+      "alt": "Cinematic Video Production and High-End Art Direction for Luxury Fashion Brands - Comsci",
       "button_text": "Elevate Your Brand Aesthetics",
       "link": "video-art-direction-paris-la-creative",
       "chips": [
@@ -819,133 +803,121 @@
           "name": "Bespoke Art Direction"
         },
         {
-          "name": "Fashion Film Production"
+          "name": "Brand Story Films"
         },
         {
-          "name": "Paris Luxury Visuals"
+          "name": "Product Demo & Explainer Videos"
         },
         {
-          "name": "Hollywood Art Direction"
+          "name": "3D & Motion Graphics"
         },
         {
-          "name": "Motion Graphics Design"
+          "name": "Social Media Video Campaigns"
         },
         {
           "name": "Lifestyle Visual Identity"
         },
         {
-          "name": "Boutique Creative Studio"
+          "name": "Editing & Color Grading"
         },
         {
-          "name": "Cinematic Post-Production"
+          "name": "Sound Design & Post-Production"
         }
       ],
       "content": [
         {
           "tag": "p",
-          "content": "In the global hubs of style from the Parisian fashion districts to the high-concept studios of Los Angeles your brand’s visual narrative is its ultimate signature. At Comsci Technologies, our Video Production and Art Direction team crafts visceral, high-fidelity content designed to resonate with premium consumers. We help luxury startups and creative platforms bridge the gap between abstract art and commercial conversion."
+          "content": "Great video doesn't just look polished, it makes complex ideas clear and builds emotional trust within seconds. At Comsci, our Video Production and Art Direction team partners with tech startups, consumer brands, and creative studios to craft visual narratives, from product launch films and software explainers to motion graphics and high-impact social campaigns."
         },
         {
           "tag": "p",
-          "content": "We don’t just create videos; we architect a visual experience. Whether it's a moody fashion short in the streets of Paris or a high-energy motion design campaign for a creative studio in LA, our art direction ensures that every pixel aligns with your brand’s core heritage. By merging Indian post-production efficiency with European aesthetic standards, we deliver world-class media assets with a significant cost-advantage."
+          "content": "From early moodboards and storyboarding through motion design, editing, color grading, and sound design, every frame is intentionally aligned with your brand identity. Because our video directors sit alongside our brand and UI/UX teams, your motion assets integrate seamlessly across your website, pitch decks, product pages, and paid campaigns."
         },
         {
           "tag": "h2",
-          "content": "Creative Mastery for the Aesthetic Centers of the World"
+          "content": "Visual Storytelling Across Brand, Product & Motion"
         },
         {
           "tag": "h3",
-          "content": "1. Parisian Luxury & Fashion Storytelling"
+          "content": "1. Brand Anthems & Founder Stories"
         },
         {
           "tag": "p",
-          "content": "For the French market, elegance is non-negotiable. We develop bespoke visual styles that blend minimalism with emotional weight, ensuring your collection or luxury service feels native to the sophisticated Parisian palette."
+          "content": "Bring your company's mission, culture, and craft to life with narrative-driven brand films tailored for homepage hero sections, investor updates, and launch announcements."
         },
         {
           "tag": "h3",
-          "content": "2. LA-Driven Art Direction & Motion Graphics"
+          "content": "2. SaaS Product Demos & Explainer Animations"
         },
         {
           "tag": "p",
-          "content": "Influenced by Hollywood’s creative legacy, we produce bold motion graphics and high-value social media content that cut through the noise of the global creator economy, perfectly tailored for California-based media firms."
+          "content": "Simplify intricate software workflows with crisp UI animation, kinetic typography, and clear storytelling that helps buyers grasp your product's value immediately and accelerates purchase decisions."
         },
         {
           "tag": "h3",
-          "content": "3. Cinematic Brand Anthems"
+          "content": "3. Remote Post-Production, Color Grading & Motion Graphics"
         },
         {
           "tag": "p",
-          "content": "Every premium startup needs a visual heartbeat. We create cinematic anthems that tell your 'Why,' using professional color grading and sound design to build an immersive experience that moves investors and high-ticket customers."
+          "content": "Already have raw footage? Our post-production specialists handle narrative editing, custom 2D/3D motion graphics, cinema-grade color grading, and balanced sound design for studios and brands globally."
         },
         {
           "tag": "h2",
-          "content": "Visual Alchemy: Where creative vision meets global distribution."
+          "content": "Where art direction meets digital performance across every screen."
         }
       ],
       "strategy": {
-        "strategyTitle": "A High-Touch Creative Production Roadmap",
-        "strategyDescription": "A meticulous journey from conceptual mood boarding to cinematic distribution.",
+        "strategyTitle": "Our Video & Art Direction Process",
+        "strategyDescription": "A clear, three-phase production workflow from concept and storyboard to polished multi-platform delivery.",
         "strategySteps": [
           {
-            "title": "1. Visual Brand Discovery",
-            "description": "We define the aesthetic DNA of your project palette, mood, and pace to ensure alignment with Parisian luxury or LA energy standards."
+            "title": "1. Pre-Production: Concept, Script & Storyboard",
+            "description": "We define your visual DNA, narrative arc, script, and moodboards in Figma/Adobe, locking creative direction before production begins."
           },
           {
-            "title": "2. Mood boarding & Art Direction",
-            "description": "Our lead art directors build conceptual worlds in Figma/Adobe. We lock in the visual 'ruleset' before the cameras roll, ensuring complete creative consensus."
+            "title": "2. Production & Motion Design",
+            "description": "Our creative directors and motion designers produce live-action direction, UI animations, and 3D visual elements with meticulous brand consistency."
           },
           {
-            "title": "3. Bespoke Content Production",
-            "description": "Whether live-action fashion film or 3D motion graphics, our team executes the creative brief with technical precision, maintaining high production values across every frame."
+            "title": "3. Post-Production: Edit, Color & Sound",
+            "description": "We refine pacing, perform professional color grading, integrate custom motion graphics, and layer balanced sound design for maximum emotional impact."
           },
           {
-            "title": "4. Cinematic Post-Production & Edit",
-            "description": "We meticulously layer in sound design, professional color grading, and visual effects to ensure a 'Hollywood-grade' finish for your brand narrative."
-          },
-          {
-            "title": "5. Optimized Multi-Platform Delivery",
-            "description": "We render final assets for 4K broadcast, cinematic display, and optimized social media formats, ensuring your art looks stunning on every device from Sydney to New York."
+            "title": "4. Multi-Platform Asset Delivery",
+            "description": "We export optimized masters for 4K web hero backgrounds, product demos, pitch decks, and vertical/horizontal social formats."
           }
         ]
       },
       "faqs": [
         {
-          "question": "Do you work with luxury fashion brands in Europe?",
-          "answer": "Yes. Paris is a key hub for us. We understand the requirement for subtle, high-aesthetic visuals and use specialized art direction techniques that appeal to European luxury consumers."
+          "question": "What types of video and motion projects does Comsci produce?",
+          "answer": "We produce brand story films, SaaS product demos, explainer animations, launch teasers, social media campaigns, and custom UI/3D motion graphics."
         },
         {
-          "question": "What is the role of an Art Director in your process?",
-          "answer": "Our Art Director ensures 'Visual Coherence.' They ensure the color palettes, lighting, and pacing are consistent across your entire brand, not just a single video, ensuring a unified presence in the global market."
+          "question": "How does your Art Director keep video aligned with our brand identity?",
+          "answer": "Our video and motion team works directly alongside our brand and UI/UX designers, pulling exact typography, color tokens, and visual rules from your Brand Book."
         },
         {
-          "question": "Can we hire your team for remote Video Post-Production?",
-          "answer": "Absolutely. Many creative studios in Los Angeles send us their raw footage; we handle the editing, color grading, and motion graphics, offering elite quality at an offshore price-point."
+          "question": "Can we hire Comsci solely for remote editing, color grading, and post-production?",
+          "answer": "Yes. Many brands and creative studios send us raw footage for narrative editing, motion graphics, color grading, and sound design."
         },
         {
-          "question": "Which industries do you typically serve for Video Production?",
-          "answer": "We primarily serve Luxury Fashion, Beauty/D2C Ecommerce, Creative Media Platforms, and Tech Startups looking to establish a high-end visual brand."
+          "question": "Which tools do you use for production and motion design?",
+          "answer": "We work in Adobe Premiere Pro, After Effects, DaVinci Resolve, Cinema 4D/Blender, and Figma for storyboarding and UI motion prep."
         },
         {
-          "question": "What tools do you use for your Art Direction?",
-          "answer": "We use the Adobe Creative Cloud (Premiere, After Effects, DaVinci Resolve) for production, and Figma for early-stage mood boarding and UI/UX branding integration."
-        },
-        {
-          "question": "What is the typical timeline for a cinematic brand film?",
-          "answer": "For a high-end project with full Art Direction, timelines range from 3 to 6 weeks depending on whether we are handling full-service production or post-production."
-        },
-        {
-          "question": "How do you ensure our video assets align with our current branding?",
-          "answer": "Our video team works alongside our designers to pull exact color codes, typography tokens, and brand values from your 'Brand Book,' ensuring absolute visual unity across all digital assets."
+          "question": "What is the typical timeline for a brand or product demo video?",
+          "answer": "Depending on complexity and scope, most explainer videos, product demos, and post-production projects are completed within 2–5 weeks."
         }
       ]
     }
   ],
   "marquee": [
-    "Best MVP Developers",
-    "SaaS Platform Experts",
-    "21th Century Best Design",
-    "5 Star Rated Agency",
-    "Agile Process",
-    "Award Winning"
+    "Bespoke Brand Strategy",
+    "SaaS & AI Development",
+    "21st Century Best Design",
+    "5-Star Rated Agency",
+    "Follow-the-Sun Agile Process",
+    "Award-Winning Studio"
   ]
 }

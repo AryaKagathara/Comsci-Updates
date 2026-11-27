@@ -7,7 +7,7 @@ const BlogpageSection = ({ blogs }) => {
 				<div className="container">
 					<div className="blog_section">
 						<div className="blogpage_wrapper">
-							<h1 className="fadeInUp" style={{ fontSize: '2.5rem', fontWeight: '700', marginBottom: '1.5rem' }}>Digital Trends, Tech Insights & Agency News</h1>
+							<h1 className="fadeInUp" style={{ fontSize: '2.5rem', fontWeight: '700', marginBottom: '1.5rem' }}>Insights, Strategy &amp; Perspectives</h1>
 						</div>
 						<div className="bloglist_section">
 							<BlogListSection blogs={blogs} />

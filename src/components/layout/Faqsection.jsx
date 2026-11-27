@@ -4,7 +4,7 @@ import Accordion from 'react-bootstrap/Accordion';
 // import faqsData from '../../files/faqs.json';
 
 // Accept props: faqs, title, text
-const Faqsection = ({ faqs, title = "Frequently Asked Questions: Process, Pricing & Tech", text = "", isFaqPage = false }) => {
+const Faqsection = ({ faqs, title = "Comsci Agency FAQ", text = "Answers to common questions about our creative process, technical capabilities, timelines, and partnership model.", isFaqPage = false }) => {
 
 	// Ensure faqs is an array before mapping
 	const faqList = Array.isArray(faqs) ? faqs : [];

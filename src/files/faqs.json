@@ -1,38 +1,38 @@
 [
   {
-    "question": "What types of branding projects do you handle?",
-    "answer": "At Comsci Technologies, we offer comprehensive branding services, including logo design, brand identity development, brand guidelines, style guides, packaging design, and marketing collateral. We serve startups and established enterprises across the USA, UK, Europe, Australia, and worldwide."
+    "question": "What does Comsci specialize in?",
+    "answer": "Comsci is a full-service digital design and software Development agency. We specialize in Startup Branding & Identity, UI/UX & Digital Product Design, Custom Web & SaaS Application Development, Mobile App Development (iOS, Android, Flutter, React Native), AI & Machine Learning Software, Technical SEO Architecture, and Video Production & Art Direction, focused on clarity, craftsmanship, and measurable business ROI."
   },
   {
-    "question": "What's the difference between UI and UX design?",
-    "answer": "UX (User Experience) design focuses on the functional structure, user journey, and wireframing, while UI (User Interface) design crafts visual aesthetics, typography, and interactive components. Our UI/UX design agency seamlessly integrates both to deliver high-converting digital products."
+    "question": "Which industries and types of clients do you work with?",
+    "answer": "We partner with organizations that value design and Development as a strategic advantage, from VC-backed startups and founder-led SaaS companies to established enterprises across Healthcare, FinTech, Web3, Real Estate, E-Commerce, Education, Luxury & Hospitality, and Entertainment across the USA, UK, Europe, Canada, and Australia."
   },
   {
-    "question": "How long does custom web development take?",
-    "answer": "The timeline for custom web development typically ranges from 4 to 12 weeks depending on scope and complexity. We build scalable SaaS applications, web platforms, and custom software with modern frameworks like Next.js, React, Node.js, and Python."
+    "question": "How does your 'Follow-the-Sun' design and development process work?",
+    "answer": "Every project follows our defined five-stage methodology: 1) Discovery & Creative Brief to align on audience, goals, and KPIs; 2) Art Direction & UI/UX Prototyping in Figma with clickable flows; 3) Full-Stack & AI Development in transparent two-week Agile sprints; 4) QA, WCAG Accessibility, Core Web Vitals & GDPR/HIPAA/PIPEDA compliance testing; and 5) Seamless Launch, team training, and ongoing optimization."
   },
   {
-    "question": "What types of websites and web applications do you develop?",
-    "answer": "We develop bespoke digital solutions including SaaS platforms, AI-powered web applications, custom eCommerce stores, healthcare portals, Web3 platforms, FinTech tools, and corporate websites tailored for high-growth tech companies."
+    "question": "What should we have ready before starting a project with Comsci?",
+    "answer": "The smoothest projects begin with clarity on three things: the two or three business outcomes that define success for your website or product, who on your team owns final feedback and approvals, and any existing brand assets, visual references, or domain/CMS access you already have. During our discovery call, our custom Creative Brief turns those inputs into an actionable roadmap."
   },
   {
-    "question": "What AI software solutions and machine learning services do you provide?",
-    "answer": "Our AI software engineering services include custom LLM integration, generative AI applications, predictive analytics, automated workflows, intelligent chatbots, and computer vision models designed to scale business operations."
+    "question": "How long does custom web design, SaaS, or mobile app development take?",
+    "answer": "Brand identity engagements typically take 2–4 weeks, custom websites and MVPs take 4–8 weeks, and full-scale SaaS platforms or cross-platform mobile applications range from 6–12+ weeks depending on scope and integrations. We align milestones with your product launches, trade shows, or fundraising timelines."
   },
   {
-    "question": "Do you offer mobile app development for iOS and Android?",
-    "answer": "Yes, we specialize in cross-platform and native mobile app development using React Native, Flutter, Swift, and Kotlin. Our mobile engineering team delivers secure, performant apps with offline capability and intuitive user interfaces."
+    "question": "Do you design mobile-first websites with WCAG accessibility and technical SEO?",
+    "answer": "Yes. Every site and application we build is engineered mobile-first, cross-browser tested, and aligned with WCAG accessibility guidelines and Google Core Web Vitals (targeting 90+ Lighthouse scores). We bake clean semantic HTML, schema markup, and fast edge-ready architecture into every build, never relying on bloated generic templates."
   },
   {
-    "question": "Which global regions does Comsci Technologies serve?",
-    "answer": "We partner with founders, tech companies, and enterprises across the United States (San Francisco, NYC, LA, Austin), United Kingdom (London), Europe (Berlin, Paris, Amsterdam), Australia (Sydney, Melbourne), Canada, and Asia."
+    "question": "What AI software solutions and integrations do you build?",
+    "answer": "Our AI Development team builds custom LLM integrations, generative AI product interfaces, natural language processing (NLP) workflows, predictive analytics, computer vision systems, and intelligent automation, engineered with private data handling and strict GDPR/HIPAA compliance."
   },
   {
-    "question": "Can you optimize or redesign an existing website for SEO and speed?",
-    "answer": "Yes, we perform complete website redesigns, technical SEO audits, site speed optimization, Core Web Vitals improvements, and conversion rate optimization (CRO) to ensure maximum Google Search visibility and traffic."
+    "question": "Who owns the source code, designs, and intellectual property?",
+    "answer": "You retain 100% commercial ownership of all deliverables, including Figma design systems, brand guidelines, source code via GitHub, trained models, and App Store / cloud accounts upon project completion."
   },
   {
-    "question": "What is your approach to app security and data privacy?",
-    "answer": "We follow rigorous security protocols including OWASP guidelines, encrypted data transmission, secure API architectures, and compliance standards such as GDPR, CCPA, and HIPAA to safeguard application user data."
+    "question": "How do I start a project with Comsci?",
+    "answer": "Book a complimentary discovery call via our Contact page or email hello@comsci.tech. We'll discuss your brand, technical requirements, timeline, and success metrics, then deliver a tailored scope, milestone plan, and investment proposal."
   }
 ]

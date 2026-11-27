@@ -7,7 +7,7 @@ const ResultSection = () => {
 				<div className="container">
 					<div className="result_wrap">
 						<div className="result_content">
-							<ContentBox title="Our results in numbers" />
+							<ContentBox title="Proven Impact in Numbers" />
 						</div>
 						<div className="result_detail">
 							<div className="result_textbox">

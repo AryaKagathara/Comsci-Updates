@@ -79,27 +79,27 @@ export default function SocialMediaShowcase() {
 
 
     const customMeta = {
-        "title": "Social Media Design Portfolio | Comsci Technologies",
-        "description": "Explore our portfolio of high-impact social media designs. See creative campaigns crafted by Comsci Technologies to boost engagement and brand recall.",
+        "title": "Social Media Design Portfolio | Comsci",
+        "description": "Explore our portfolio of high-impact social media designs. See creative campaigns crafted by Comsci to boost engagement and brand recall.",
         "keywords": [
             "social media design portfolio", "digital marketing portfolio", "creative agency portfolio",
-            "social media creative agency India", "engaging social media posts", "Comsci Technologies portfolio",
+            "social media creative agency India", "engaging social media posts", "Comsci portfolio",
             "brand visual identity", "social media graphics", "Facebook post design", "Instagram post design"
         ],
         "robots": "index, follow",
-        "author": "Comsci Technologies",
+        "author": "Comsci",
         "canonical": pageUrl,
         "og": {
             "title": "Our Creative Work | Social Media Design Portfolio by Comsci",
             "description": "A showcase of our most engaging and visually stunning social media post designs. See how we help brands connect with their audience.",
             "type": "website",
             "url": pageUrl,
-            "site_name": metaData?.site_name || "Comsci Technologies",
+            "site_name": metaData?.site_name || "Comsci",
         },
         "twitter": {
             "card": "summary_large_image",
             "site": metaData?.twitter?.site || "@ComsciTech",
-            "title": "Comsci Technologies | Social Media Design Portfolio",
+            "title": "Comsci | Social Media Design Portfolio",
             "description": "Check out our portfolio of high-impact social media creative work. We build brands one post at a time. #SocialMediaMarketing #DesignPortfolio #CreativeAgency",
         },
     };
@@ -134,7 +134,7 @@ export default function SocialMediaShowcase() {
     const imageGallerySchema = {
         "@context": "https://schema.org",
         "@type": "ImageGallery",
-        "name": "Comsci Technologies Social Media Design Portfolio",
+        "name": "Comsci Social Media Design Portfolio",
         "url": pageUrl,
         "description": customMeta.description,
         "creator": organizationSchema,
@@ -142,7 +142,7 @@ export default function SocialMediaShowcase() {
             "@type": "ImageObject",
             "contentUrl": `${BASE_URL}/images/social/${file.replace(/ /g, '%20')}`,
             "name": `${file.split('.')[0]} - Social Media Design`,
-            "caption": `A social media creative for ${file.split('.')[0].replace(/-[0-9O]$/, '')} by Comsci Technologies.`,
+            "caption": `A social media creative for ${file.split('.')[0].replace(/-[0-9O]$/, '')} by Comsci.`,
             "creator": organizationSchema,
             "license": `${BASE_URL}/terms-of-service`
         }))

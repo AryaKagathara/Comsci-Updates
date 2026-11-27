@@ -190,6 +190,24 @@ export default function ProjectDetail({ project }) {
     // "dateModified": "YYYY-MM-DD"
   };
 
+  const productSchema = {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "@id": `${pageUrl}#product`,
+    "name": project.title,
+    "description": project.description || project.meta_description,
+    "url": pageUrl,
+    "image": Array.isArray(project.images) && project.images.length > 0
+      ? project.images.map(img => img.src?.startsWith('http') ? img.src : `${BASE_URL}${img.src}`).filter(Boolean)
+      : [fullImageUrl],
+    "brand": {
+      "@type": "Brand",
+      "name": "Comsci Technologies"
+    },
+    ...(project.industry && project.industry.length > 0 ? { "category": project.industry.join(', ') } : {}),
+    ...(keywordsString.length > 0 ? { "keywords": keywordsString } : {})
+  };
+
   // --- Breadcrumb Schema ---
   let breadcrumbSchema = null;
   // Check if breadcrumbItems exist and have more than 0 items
@@ -212,6 +230,7 @@ export default function ProjectDetail({ project }) {
     ...(organizationSchema ? [organizationSchema] : []), // Add org schema if available
     ...(websiteSchema ? [websiteSchema] : []),      // Add site schema if available
     pageSchema,         // The schema for the current project page
+    productSchema,      // Product schema for project/platform showcase pages
     ...(breadcrumbSchema ? [breadcrumbSchema] : []) // Add breadcrumb schema if generated
   ];
 

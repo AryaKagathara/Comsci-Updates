@@ -14,7 +14,7 @@ export default function Books() {
               <h2 style={{ fontSize: '2.2rem', fontWeight: 'bold', marginBottom: '1.5rem', color: '#000000' }}>Get your hands on Free Expert Guides & eBooks!</h2>
               <div className="text desktop-show">
                 <p className="p1">
-                  <i>Dive into the exciting realm of design and development with Comsci Technologies. Our expertly crafted eBooks offer valuable insights into everything from logos and color schemes to typography, branding, web design, and product packaging. We’re here to help businesses create memorable digital experiences.</i>
+                  <i>Dive into the exciting realm of design and development with Comsci. Our expertly crafted eBooks offer valuable insights into everything from logos and color schemes to typography, branding, web design, and product packaging. We’re here to help businesses create memorable digital experiences.</i>
                 </p>
               </div>
               <div className="learn_btn_3">

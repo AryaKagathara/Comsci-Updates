@@ -21,19 +21,19 @@ export default function Industries({ industriesData }) {
   const pageUrl = `${BASE_URL}${router.asPath}`;
 
   const customMeta = {
-    title: "Industries We Serve | Tailored Tech Solutions",
-    description: "Expert digital solutions tailored for your sector. From Fintech to Healthcare, discover how our domain expertise accelerates your growth.",
+    title: "Industries We Serve | Branding, Web & Software Solutions | Comsci",
+    description: "Tailored branding, UI/UX, and full-stack software solutions across Healthcare, Web3, Real Estate, Luxury & Hospitality, Education, Entertainment, E-Commerce, and FinTech.",
     keywords: [
-      "comsci industries served", "industries digital agency", "tech solutions by industry", "healthcare software solutions", "web3 development company", "real estate tech solutions", "ecommerce development agency", "fintech software company", "digital transformation by sector", "industry specific software", "tailored tech solutions", "digital services by industry"
+      "comsci industries served", "industries digital agency", "tech solutions by industry", "healthcare branding and software", "web3 branding and development", "real estate web design", "ecommerce development agency", "fintech software company", "hospitality digital solutions", "edtech platform development", "tailored tech solutions"
     ],
     og: {
       title: "Industries We Serve | Comsci",
-      description: "See how Comsci provides tailored web, app, and software solutions across various industries. Partner for business success.",
+      description: "Discover how Comsci crafts tailored branding, websites, and custom software across Healthcare, FinTech, Web3, Real Estate, E-Commerce, and beyond.",
       url: pageUrl,
     },
     twitter: {
       title: "Industries We Serve | Comsci",
-      description: "See how Comsci provides tailored web, app, and software solutions across various industries. Partner for business success.",
+      description: "Discover how Comsci crafts tailored branding, websites, and custom software across Healthcare, FinTech, Web3, Real Estate, E-Commerce, and beyond.",
       url: pageUrl,
     },
     author: "Comsci - Arya Kagathara",

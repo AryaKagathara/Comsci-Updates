@@ -9,8 +9,8 @@ const Technologies = () => {
         <div className="tech_section" data-scroll data-scroll-speed=".2">
           <div className="text_box fadeInUp">
             <ContentBox
-              title="Modern Tech Stack & Software Engineering Frameworks"
-              text="Our technical toolkit includes Next.js, React, Node.js, Python, Django, and PHP frameworks, alongside cross-platform mobile development tools and leading eCommerce platforms like Shopify and WordPress. This architecture guarantees fast, scalable, and secure digital products."
+              title="Modern Tech Stack &amp; Scalable Development Frameworks"
+              text="We combine bespoke design craft with battle-tested technology, building across Next.js, React, Node.js, Python, Django, Laravel, Flutter, React Native, Swift, Kotlin, headless CMS, Shopify, and WordPress to deliver fast, accessible, Core Web Vitals-optimized digital products."
             />
           </div>
           <div className="technologie_images">

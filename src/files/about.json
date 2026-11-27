@@ -1,18 +1,18 @@
 {
-    "title": "Our Mission",
-    "missionStatement": "Pioneering Transformation Through Innovative Digital Solutions",
-    "steps": [
-      {
-        "number": "01.",
-        "text": "Commitment to Excellence: We don’t settle for mediocrity. As your dedicated partner in design and development, we’re all about delivering top-notch quality. We maintain high standards and nurture exceptional talent in-house to ensure your project thrives, minimizing risks at every turn."
-      },
-      {
-        "number": "02.",
-        "text": "Collaborative Partnership: We know that strong, personal relationships lead to amazing results. Every member of the Comsci team is deeply invested in more than just the code; we prioritize a truly collaborative and customer-focused approach throughout the creative and development journey."
-      },
-      {
-        "number": "03.",
-        "text": "Purpose-Driven Innovation: What fuels our passion? The impact we make. From advanced software solutions to user-friendly UX/UI design, our work is grounded in understanding why it matters – providing solutions that are strategically aligned with your business goals."
-      }
-    ]
-  }
+  "title": "Our Philosophy",
+  "missionStatement": "Clarity, Craftsmanship, and Measurable Impact Across Every Build",
+  "steps": [
+    {
+      "number": "01.",
+      "text": "Design & Development Excellence: Every project is crafted with intention, never templates. Our multidisciplinary team unites brand strategy, mobile-first UI/UX, and clean full-stack architecture to build digital products that compete on the global stage."
+    },
+    {
+      "number": "02.",
+      "text": "Defined Process & Win-Win Partnership: Great work comes from structure and trust. Through our Follow-the-Sun workflow, transparent Creative Briefs, and overlapping global hours, we operate as an extension of your team, measuring our success by yours."
+    },
+    {
+      "number": "03.",
+      "text": "Future-Focused Innovation: We build with tomorrow in mind. From scalable Next.js SaaS platforms and cross-platform mobile apps to HIPAA- and GDPR-aligned AI software, every solution is engineered for accessibility, speed, and long-term growth."
+    }
+  ]
+}

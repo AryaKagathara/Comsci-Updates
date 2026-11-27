@@ -21,30 +21,29 @@ export default function ServicesPage({ servicesData }) {
   const pageUrl = `${BASE_URL}${router.asPath}`;
 
   const customMeta = {
-    title: "Full-Service Digital Agency: Design, Dev & AI | Comsci",
-    description: "Explore Comsci's expert services: Custom Web Development, UI/UX Design, Mobile Apps, and AI Solutions. Tailored for scalable business growth.",
+    title: "Full-Service Digital Design & Development Services | Comsci",
+    description: "Explore Comsci's creative and technical capabilities: Brand Identity, UI/UX Design, Custom Web & SaaS Development, Mobile Apps, AI Software, Technical SEO, and Art Direction.",
     keywords: [
       "comsci services",
-      "design development services",
-      "web design services",
+      "digital design agency services",
+      "web design and development services",
       "mobile app development services",
-      "custom software development",
-      "branding services",
-      "ux ui design services",
-      "artificial intelligence services",
-      "seo services digital",
-      "video production services",
-      "digital agency services",
+      "custom saas development",
+      "brand identity and strategy",
+      "ui ux design services",
+      "artificial intelligence software",
+      "technical seo services",
+      "video production and art direction",
       "full service digital agency"
     ],
     og: {
-      title: "Comsci Digital Services - Web, App, AI, Branding & More",
-      description: "Elevate your business with Comsci's expert services in web, mobile, software, branding, and AI solutions.",
+      title: "Full-Service Digital Design & Development Services | Comsci",
+      description: "Bespoke branding, mobile-first UI/UX, scalable SaaS & mobile Development, AI solutions, and technical SEO crafted for global growth.",
       url: pageUrl,
     },
     twitter: {
-      title: "Comsci Digital Services - Web, App, AI, Branding & More",
-      description: "Elevate your business with Comsci's expert services in web, mobile, software, branding, and AI solutions.",
+      title: "Full-Service Digital Design & Development Services | Comsci",
+      description: "Bespoke branding, mobile-first UI/UX, scalable SaaS & mobile Development, AI solutions, and technical SEO crafted for global growth.",
       url: pageUrl,
     },
     author: "Comsci - Arya Kagathara"
@@ -90,7 +89,7 @@ export default function ServicesPage({ servicesData }) {
       "itemListElement": servicesData.map((service, index) => ({
         "@type": "ListItem",
         "position": index + 1,
-        "name": service.metatitle,
+        "name": service.meta_title || service.title,
 
         "url": `${BASE_URL}/${service.link}`
       }))
