@@ -78,6 +78,15 @@ body {
   font-size: 14px;
   color: var(--primary-white);
   line-height: normal;
+  cursor: url('/images/Cursor.svg') 14 16, auto;
+}
+
+a,
+button,
+[role="button"],
+.nav-link,
+.accordion-button {
+  cursor: url('/images/Cursor.svg') 14 16, pointer;
 }
 
 input::-webkit-outer-spin-button,
